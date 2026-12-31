@@ -1,0 +1,2012 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>리몰딩 연구실 · 소녀전선2 망명</title>
+<style>
+:root{--ink:#172d42;--muted:#54697c;--blue:#1857c6;--line:#d9e1ea;--bg:#eff3f7;--mono:Consolas,"SFMono-Regular",monospace;--shadow:0 2px 5px #102a4210}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 "Segoe UI","Malgun Gothic","Apple SD Gothic Neo",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+button,select,input{color:inherit;font:inherit;border:1px solid #cbd6e1;border-radius:7px;background:white;padding:8px 12px;min-height:39px;max-width:100%}
+button,select{cursor:pointer}
+button{font-weight:600;transition:background-color .16s,border-color .16s}
+button:hover,select:hover{border-color:#7f9bb5;background-color:#f1f6fc}
+button:disabled{opacity:.6;cursor:default}
+:focus-visible{outline:3px solid #ee9e31;outline-offset:2px}
+button.primary{color:white;background:var(--blue);border-color:var(--blue)}
+button.primary:hover{background:#113e99}
+button.text{color:var(--blue);background:transparent;border:0;min-height:30px;padding:4px 6px}
+button.text:hover{text-decoration:underline}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,b,strong{letter-spacing:-.035em}
+h1{font-size:25px}
+h2{font-size:18px}
+h3{font-size:16px}
+small,.small{font-size:12px;color:var(--muted)}
+.mono,.num{font:600 13px var(--mono);letter-spacing:0}
+.mono{font-weight:400}
+.row,.between,.left,.actions,.mini,.chips,.filters,.tabbar,nav,.title,.brand,.blocklabel{display:flex;align-items:center;gap:10px}
+.between{justify-content:space-between}
+.row,.between,.chips,.filters,.actions{flex-wrap:wrap}
+.left{min-width:0}
+.actions{align-items:end}
+.wrap{width:min(1360px,96%);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line)}
+.tabbar{min-height:68px;gap:clamp(15px,3vw,48px)}
+.brand{font-weight:800;font-size:19px;letter-spacing:-.06em;line-height:1.12;white-space:nowrap}
+.brand small{display:block;font:600 10px var(--mono);letter-spacing:.08em;margin-top:5px}
+nav{align-self:stretch;gap:5px}
+nav button{border:0;border-radius:0;background:none;height:100%;padding:0 clamp(7px,1vw,17px);color:var(--muted);border-bottom:3px solid transparent;white-space:nowrap}
+nav button.on{color:var(--blue);border-bottom-color:var(--blue)}
+nav .num{font-size:12px;margin-left:4px;color:#62758d}
+.source{margin-left:auto;font-size:12px;white-space:nowrap}
+main{padding:18px 0 12px}
+.chips{gap:6px;color:var(--muted);font-size:13px}
+.chips button{padding:4px 10px;min-height:30px;border-radius:18px;font-size:13px;color:var(--ink)}
+.chips button.on{color:#124bac;background:#e0ebff;border-color:#95b4ef}
+.chips .sep{height:16px;width:1px;background:#bdc9d5;margin:0 5px}
+.toolbar{margin:16px 0;gap:12px;align-items:end}
+.toolbar label,.filters label{display:grid;gap:4px;font-size:12px;font-weight:600;color:var(--muted)}
+.toolbar select,.filters select,.toolbar input,.filters input{font-size:14px;color:var(--ink);font-weight:500;height:40px}
+#who{font-weight:700;font-size:20px;padding:2px 8px;color:var(--ink);width:218px}
+#level{width:82px;font:600 17px var(--mono)}
+#priority{width:184px}
+.focus{color:var(--blue);font-weight:650}
+.grid{display:grid;grid-template-columns:minmax(0,1.66fr) minmax(380px,1fr);gap:16px}
+.panel{background:white;border:1px solid var(--line);border-radius:13px;overflow:hidden;box-shadow:var(--shadow);min-width:0}
+.pad{padding:18px 20px}
+.title{justify-content:space-between;gap:8px;flex-wrap:wrap;padding:16px 19px}
+.title small{font-weight:400}
+.t1{--tone:#1670bd;--light:#72c0ff;--pale:#e8f4ff}
+.t2{--tone:#7b44b9;--light:#cba3ff;--pale:#f3ebff}
+.t3{--tone:#087958;--light:#65e1bc;--pale:#dff7ef}
+.t4{--tone:#bc3649;--light:#ff8695;--pale:#ffebef}
+.badge{font-size:12px;color:var(--tone,var(--muted));background:var(--pale,#edf2f7);border-radius:5px;padding:3px 7px;font-weight:650;white-space:nowrap}
+.dot{display:inline-block;width:8px;height:8px;border-radius:2px;transform:rotate(45deg);margin:0 4px 1px 2px;background:var(--tone)}
+.lab{display:flex;flex-direction:column}
+.diagram{background:radial-gradient(circle,#627e953f 1px,transparent 1px) 0 0/19px 19px,radial-gradient(ellipse at 50% 45%,#25465e,#142c40 66%,#112538);color:white;display:grid;grid-template-columns:36% 28% 36%;grid-template-rows:repeat(3,1fr);row-gap:12px;position:relative;flex:1;padding:20px;min-height:352px}
+.slot{display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:6px;text-align:left;border:1px solid #547089;border-left:3px solid var(--light);color:#f9fcff;background:#243d52eb;padding:11px 13px;position:relative;z-index:1;line-height:1.45;border-radius:7px;min-width:0}
+.slot:hover{background:#314f68;border-color:var(--light)}
+.slot .between{font:600 12px var(--mono);color:var(--light);gap:3px}
+.slot .name{font-weight:700;font-size:15px}
+.slot .opts{font-weight:400;font-size:12px;color:#daE7F3}
+.slot.empty{border-style:dashed;background:#10213177}
+.slot.empty:hover{background:#2d485e}
+.slot .pin{color:#ffe79e}
+.hub{grid-column:2;grid-row:1/4;display:flex;position:relative;align-items:center;justify-content:center}
+.hub svg{width:100%;height:100%;position:absolute;overflow:visible}
+.center{text-align:center;z-index:1;pointer-events:none}
+.center small{color:#c5dbed;font-size:12px}
+.center strong{display:block;font:700 clamp(22px,2.2vw,33px)/1.3 var(--mono);letter-spacing:-.06em}
+.center b{font-size:13px}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:14px 19px 16px}
+.metric .between{gap:4px}
+.metric b{color:var(--tone);font-size:13px}
+.metric strong{font:700 20px var(--mono)}
+.meter{height:5px;background:#e6edf4;margin-top:6px;border-radius:2px;overflow:hidden}
+.meter i{display:block;width:var(--fill);height:100%;background:var(--tone)}
+.note{font-size:12px;color:var(--muted);padding:0 19px 15px}
+.milestones{display:flex;flex-direction:column}
+.step{padding:10px 17px;border-top:1px solid #e4eaf0;display:flex;gap:10px;align-items:flex-start;flex:1}
+.step .info{flex:1;min-width:0}
+.step .between{gap:4px;line-height:1.45}
+.step p{color:#42576c;font-size:13px;line-height:1.5;margin-top:4px}
+.check{width:22px;height:22px;display:grid;place-content:center;background:#eaf0f6;color:var(--muted);border-radius:50%;flex:none;font:600 12px var(--mono)}
+.good{background:#def6ee;color:#076d52}
+.mini{gap:5px}
+.mini span{font:600 12px var(--mono);color:var(--tone);background:var(--pale);padding:3px 6px;border-radius:4px;white-space:nowrap}
+.mini .missing{outline:1px dashed currentColor;outline-offset:-1px}
+.miss{color:#9a5315;font-weight:600}
+.results{margin-top:16px}
+.effects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px;padding:0 20px 14px}
+.effect{padding:12px 0;border-top:1px solid #e3eaf1}
+.effect p{font-size:13px;color:var(--muted);margin-top:3px}
+footer{font-size:12px;color:var(--muted);padding:5px 0 24px}
+.filters{align-items:end;margin:20px 0 15px}
+.filters label:first-child{flex:1;min-width:200px}
+.scroll{overflow:auto;max-height:calc(100vh - 290px);min-height:220px}
+table{border-collapse:separate;border-spacing:0;text-align:left;width:100%;font-size:13px}
+td,th{padding:12px 15px;border-bottom:1px solid #e1e8ee}
+thead th{position:sticky;top:0;z-index:2;background:#e5ecf3;color:#375065;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#f5f9fd}
+td b{font-size:14px}
+.nowrap{white-space:nowrap}
+td .mono{font-size:12px;color:var(--muted)}
+td small{display:block}
+.tagline{font-size:13px;line-height:1.8}
+.emptymsg{text-align:center;padding:35px;color:var(--muted)}
+dialog{color:var(--ink);width:min(700px,95vw);padding:0;border:none;border-radius:14px;box-shadow:0 12px 80px #071b3655;max-height:90vh;overflow:auto}
+dialog::backdrop{background:#1525378c}
+.modalHead{position:sticky;top:0;z-index:4;background:white;border-bottom:1px solid var(--line);padding:15px 20px}
+.modalHead button{min-height:32px;padding:4px 10px}
+.content{padding:18px 20px}
+.content p,.content ul{margin:6px 0 15px}
+.content ul{padding-left:19px}
+.content h3{margin-top:12px}
+.content h3:first-child{margin:0}
+.content input[type=search]{width:100%;margin:12px 0}
+.candidate{display:block;width:100%;text-align:left;margin:7px 0;padding:11px 13px}
+.candidate.selected{border-color:var(--blue);background:#eff6ff}
+.candidate p{margin:4px 0 0;font-weight:400;font-size:13px}
+#toast{position:fixed;z-index:12;bottom:20px;left:50%;transform:translateX(-50%);width:max-content;max-width:94%;background:#172d42;color:white;padding:12px 19px;box-shadow:var(--shadow);border-radius:9px}
+#toast:empty{display:none}
+.spacing{margin-top:14px}
+#saved button{font-size:13px}
+a{color:var(--blue)}
+@media(max-width:1120px){
+.grid{grid-template-columns:minmax(0,1.45fr) minmax(340px,1fr);gap:12px}
+.tabbar{gap:13px}.diagram{padding:14px;row-gap:9px;grid-template-columns:37% 26% 37%}.slot{padding:9px}
+.effects{grid-template-columns:repeat(2,minmax(0,1fr))}
+.metrics{gap:12px}.metrics .dot{display:none}
+}
+@media(max-width:950px){
+.tabbar{flex-wrap:wrap;padding:12px 0 0;gap:8px}
+nav{order:3;width:100%;height:44px;overflow:auto;gap:4px}
+nav button{padding:0 14px}
+.grid{grid-template-columns:1fr}
+.diagram{grid-template-columns:36% 28% 36%;padding:20px}
+.center strong{font-size:27px}
+.slot{padding:13px}
+.metrics .dot{display:inline-block}
+}
+@media(max-width:640px){
+.wrap{width:94%}.brand{font-size:17px}.source{font-size:11px;padding:5px 7px;min-height:34px}
+nav{gap:0;justify-content:space-between}nav button{padding:0 3px;font-size:clamp(11px,3.25vw,14px);letter-spacing:-.04em}
+nav .num{display:none}
+main{padding-top:12px}.toolbar{margin:10px 0 14px}
+.actions{gap:7px}#who{width:176px;font-size:17px}#level{width:74px}#priority{width:148px}
+.chips{font-size:12px}.chips button{font-size:12px}
+.diagram{grid-template-columns:1fr 1fr;grid-template-rows:auto repeat(3,1fr);gap:8px;padding:12px}
+.hub{grid-row:1;grid-column:1/3;height:73px}
+.hub svg{display:none}.center strong{font-size:23px}.slot{grid-column:auto!important;grid-row:auto!important;padding:9px}
+.slot .name{font-size:13px}.slot .opts{font-size:11px}
+.slot .between{font-size:11px}
+.title{padding:14px}.metrics{gap:8px;padding:14px}.metric b{font-size:12px}.metric strong{font-size:17px}
+.metrics .dot{display:none}
+.effects{grid-template-columns:1fr;padding:0 14px 10px}.step{padding:10px 12px;gap:6px}
+.metric .between{flex-direction:column;align-items:start}.note{padding:0 14px 14px}
+.pad{padding:13px}.content{padding:14px}h1{font-size:22px}h2{font-size:17px}
+.filters{margin:12px 0;gap:6px}.filters label:first-child{min-width:100%}
+.scroll{max-height:65vh}table{min-width:650px}td,th{padding:10px}
+.filters label{max-width:100%}.title small{font-size:11px}
+.slot .opts{word-break:normal}.meter{min-width:24px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.mobileOnly{display:none}
+@media(max-width:960px){.mobileOnly{display:inline}}
+.quick .searchrow{display:grid;grid-template-columns:1fr minmax(110px,26%);gap:9px;margin:12px 0}
+.quick .go{width:100%;font-size:16px;min-height:47px}
+.quick .go:disabled{color:#54697c;background:#e7eef5;cursor:default;border-color:#dae2eb}
+.quick .brief{display:grid;grid-template-columns:1fr 1.3fr;background:#eef4f9;border-radius:9px;padding:14px;gap:9px 12px;font-size:13px;margin:15px 0}
+.quick .brief span{text-align:right;color:#40566c}
+#quickList{max-height:460px;overflow:auto;padding-right:5px}
+#quickList button:hover{border-color:#4883c9;background:#f5faff}
+.setup h3{font-size:15px;margin:14px 0 10px}
+.buildtitle,.gear{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.buildtitle{background:#e6f3f3;color:#125960;border-radius:7px;padding:12px}
+.gear{padding:8px 0;border-top:1px solid var(--line);font-size:13px}
+.gear span:last-child{text-align:right;max-width:62%}
+.gear span:last-child small,.kchoice small{display:block;margin-top:3px}
+.setup .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kchoice{padding:10px 12px;background:#f1f5fa;font-size:13px;border-radius:7px;margin-bottom:5px}
+@media(max-width:960px){.advice .advice-controls{grid-row:1}.advice-controls section:nth-child(2){display:none}.quick .brief{margin:9px 0;padding:9px;display:flex;flex-wrap:wrap;gap:3px 10px}.quick .brief b{display:none}.quick .brief b:first-child{display:inline}.quick .brief span:first-of-type{display:none}.advice-controls .panel p{font-size:12px;margin:5px 0}.advice-controls .panel button.text{min-height:26px;padding:2px}}
+@media(max-width:600px){.setup .pair{grid-template-columns:1fr;gap:0}.gear{font-size:12px}.buildtitle{flex-wrap:wrap}.gear span:last-child small{font-size:11px}}
+.tabbar{gap:clamp(10px,1.6vw,26px)}
+nav{gap:1px}
+nav button{padding:0 clamp(6px,.85vw,15px)}
+nav button.on{background:#f3f7ff}
+.combat .pagehead{margin:1px 0 16px}
+.combat .pagehead p{margin:3px 0}
+.combat p{line-height:1.65;color:var(--muted);margin:9px 0}
+.combat p.warn,.warn{padding:8px 12px;color:#774500;background:#fff5dc;border-radius:6px;font-size:13px}
+.roster{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:16px;gap:12px;background:radial-gradient(circle,#82b9ed24 1px,transparent 1px) 0 0/19px 19px,linear-gradient(110deg,#173552,#10283e);border-radius:14px;margin-bottom:16px}
+.unit{color:#fff;min-height:123px;text-align:left;background:#264961;border:1px solid #517189;display:flex;align-items:start;justify-content:center;flex-direction:column;gap:6px;font-size:13px;padding:13px 18px}
+.unit:hover,.unit.selected{background:#29536f;border-color:#86e7d3}
+.unit.selected{box-shadow:inset 0 -3px #79ead1}
+.unit strong{font-size:20px}
+.unit .mini{font:600 12px var(--mono);color:#ade6de}
+.unit.vacant{align-items:center;color:#cbdeee;background:#11283e64;border:1px dashed #6f879c;gap:8px}
+.unit.vacant:hover{background:#234962;border-color:#9addff;color:white}
+.plus{display:grid;place-content:center;font-size:21px;line-height:1;width:34px;height:34px;border:1px solid #688195;border-radius:50%}
+.arena,.keygrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(345px,1fr);gap:16px;align-items:start}
+.stack{display:grid;gap:16px;min-width:0}
+.combat .fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}
+.fields label,.combat .wide{display:grid;gap:5px;font-size:12px;min-width:0;font-weight:600;color:#4b6277}
+.combat .wide{margin:10px 0 6px}
+.combat input:not([type=checkbox]),.combat select,.ruleedit input,.ruleedit select{font-size:14px;color:var(--ink);font-weight:500;width:100%;min-width:0;min-height:39px;padding:8px 9px}
+.combat [data-preset]{width:min(100%,310px)}
+.combat .ticks{display:flex;gap:7px 16px;flex-wrap:wrap;margin:12px 0}
+.tick{display:inline-flex;gap:6px;align-items:center;font-size:13px;cursor:pointer;color:#294055}
+.tick input{min-height:16px;height:16px;width:16px;padding:0;margin:2px;accent-color:#1660c8;cursor:pointer;flex-shrink:0}
+.tick:has(input:checked){color:var(--blue);font-weight:650}
+.tick:has(input:disabled){opacity:.65}
+.combat details{border-top:1px solid var(--line);margin-top:10px}
+.combat summary{font-size:14px;padding:12px 0 5px;cursor:pointer;color:var(--ink);font-weight:600}
+.combat summary:hover{color:var(--blue)}
+.combat .fold{padding:7px 0}
+.fold .ticks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr))}
+.fold .ticks .tick{font-size:12.5px}
+.scorebox{padding:18px 20px}
+.scorebox>strong{font:700 34px/1.35 var(--mono);letter-spacing:-1px}
+.scorebox .share{display:grid;grid-template-columns:90px 1fr auto;align-items:center;gap:10px;margin:8px 0;font-size:13px}
+.share i{background:#e3ebf2;height:7px;border-radius:4px}
+.share em{background:#247d95;display:block;height:100%;border-radius:4px}
+.share span{font:600 14px var(--mono)}
+.run{display:flex;gap:7px;margin:14px 0 0}
+.run button:first-child{flex:1}
+.run button:disabled{background:#e3eaf1;color:#536a7d}
+.panelstat{display:grid;grid-template-columns:repeat(5,1fr);margin:14px 0;gap:4px;background:#eef4f8;padding:12px;border-radius:9px;text-align:center}
+.panelstat b{display:block;font:600 17px var(--mono);margin-top:4px}
+.mininav{display:flex;gap:6px;margin:16px 0;flex-wrap:wrap}
+.mininav button{font-size:13px;flex:1;min-width:max-content;border:0;border-radius:6px}
+.mininav .on,#keyRoster button.on{background:#e6effe;color:var(--blue)}
+.dollpick,.loadout{display:grid;gap:8px;grid-template-columns:repeat(3,minmax(0,1fr));margin:12px 0}
+.dollpick button{padding:9px;color:var(--ink);text-align:left}
+.dollpick small,.loadout small{display:block;margin-top:4px}
+.loadout>div{padding:10px;background:#f0f5fa;border-radius:6px;font-size:13px}
+.loadout .mono{font-size:11px}
+.keygrid{grid-template-columns:minmax(232px,.42fr) minmax(0,1fr)}
+.keygrid select{margin-top:8px}
+#keyRoster{max-height:65vh;overflow:auto;margin-top:10px}
+#keyRoster button{padding:10px 11px;background-color:transparent;display:flex;width:100%;justify-content:space-between;align-items:center;border:0}
+#keyRoster button:hover{background:#f2f7fb}
+#keyRoster button span{font-size:12px}
+.keyline,.ledger{display:flex;gap:8px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding:10px 0}
+.ledger{font-size:13px}
+.keyline button{min-width:max-content;font-size:13px}
+.rule{display:inline-block;color:#096451;font-size:12px;border-radius:5px;background:#e8f6f1;padding:4px 8px;margin:3px 5px 3px 0}
+.ruleedit{display:grid;grid-template-columns:1.35fr .7fr 1fr 1.4fr auto;gap:6px;align-items:center;margin:10px 0}
+#bar{width:100%;accent-color:#0e866c}
+@media(max-width:1190px){nav .num{display:none}.tabbar{gap:10px}.unit{padding:10px}.arena{grid-template-columns:minmax(0,1.4fr) minmax(328px,1fr)}}
+@media(max-width:960px){.arena{grid-template-columns:minmax(0,1fr)}.unit{font-size:12px}.unit strong{font-size:17px}.roster{padding:12px;gap:7px}.loadout{grid-template-columns:repeat(2,minmax(0,1fr))}.keygrid{grid-template-columns:235px minmax(0,1fr)}}
+@media(max-width:740px){
+  .keygrid{grid-template-columns:1fr}#keyRoster{max-height:164px}
+  .dollpick{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .roster{grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;padding:10px}
+  .unit{grid-column:span 2;min-height:84px;font-size:11px;padding:7px;gap:3px}
+  .unit:nth-child(n+4){grid-column:span 3}.unit strong{font-size:15px}.unit .mini{font-size:10px}
+  .plus{height:25px;width:25px;font-size:16px}
+  .ruleedit{grid-template-columns:1.5fr 1fr 1fr}
+  .ruleedit select:last-of-type{grid-column:span 2}
+}
+@media(max-width:640px){
+  nav{display:grid;grid-template-columns:repeat(4,1fr);height:auto;gap:2px}
+  nav button{font-size:12px;padding:0 3px;min-height:34px}
+  nav button:first-child{grid-column:span 2}
+  .combat .fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .panelstat b{font-size:14px}.panelstat{padding:10px 3px}.combat button{font-size:12px}
+  .mininav button{padding:4px;min-height:34px}.combat .pagehead .row{gap:5px}
+  .scorebox{padding:15px}.keyline{gap:5px}.combat .panel{min-width:0}
+}
+
+</style>
+</head>
+<body>
+<header><div class="wrap tabbar">
+<div class="brand"><svg width="39" height="42" viewBox="0 0 40 44" aria-hidden="true"><path fill="#173c65" d="M20 0 39 11V33L20 44 1 33V11Z"/><path d="m6 13 14 8 14-8M20 21v17" fill="none" stroke="#97d3ff" stroke-width="2"/><path d="m20 5 10 6-10 6-10-6Z" fill="#fff"/><path d="m24 24 10-6v12l-10 6Z" fill="#65e1bc"/></svg><div>리몰딩 연구실<small>소녀전선2 망명</small></div></div>
+<nav id="tabs" aria-label="조회 메뉴"></nav>
+<button class="source" data-act="source">자료 기준 · 2026.12.26</button>
+</div></header>
+<main class="wrap" id="main"></main>
+<footer class="wrap between"><span>보유 목록 2026.12.26　/　코어 규칙 2026.11.02　/　현재 장착 정보 미수집</span><button class="text" data-act="source">출처와 계산 방식</button></footer>
+<dialog id="dialog" aria-labelledby="dialogTitle"></dialog>
+<div role="status" id="toast"></div>
+<script type="application/json" id="db">/*data*/</script>
+<script>
+"use strict";
+function createSimulator(db, growth = db.inventory.growth_data) {
+  const keyed = (rows,key) => new Map(rows.map(r => [r[key],r]));
+  const parts = keyed(growth,"instance_id");
+  const skills = keyed(db.inventory.growth_skill_definitions,"skill_group_id");
+  const cores = keyed(db.remolding.cores,"doll_id");
+  const dolls = keyed(db.inventory.dolls,"doll_id");
+  const types = [1,2,3,4];
+  const blank = () => Array(6).fill(null);
+  function evaluate(id,level,ids,blocked = new Set()) {
+    const c=cores.get(id);
+    if (!c || !Number.isInteger(level) || level<1 || level>60 || !Array.isArray(ids) || ids.length!==6)
+      throw Error("인형이나 코어 레벨, 슬롯 수를 확인하세요.");
+    const seen = new Set(), sums = {}, points={1:0,2:0,3:0,4:0};
+    ids.forEach((uid,i) => {
+      if (uid === null) return;
+      const g=parts.get(uid);
+      if (!g || g.slot_type!==c.allowed_slot_types[i]) throw Error("슬롯에 맞지 않는 성장 데이터입니다.");
+      if (seen.has(uid) || blocked.has(uid)) throw Error("이미 배치한 성장 데이터입니다.");
+      seen.add(uid);
+      for (const o of g.options) {
+        const k=o.skill_group_id;
+        sums[k]=(sums[k]||0)+o.level;
+        points[skills.get(k).point_type]+=o.level;
+      }
+    });
+    const active=c.milestones.map(m=>m.required_core_level<=level &&
+      types.every(t=>points[t]>=m.required_points[t]));
+    const effects=Object.entries(sums).map(([key,raw])=>{
+      const s=skills.get(+key);
+      const effective=Math.min(s.maximum_level,raw);
+      return {id:+key, name:s.name, type:s.point_type, raw, effective, max:s.maximum_level,
+              description:s.levels[effective-1].description_plain};
+    });
+    return {points, active, count:active.filter(Boolean).length, effects};
+  }
+
+  // 0/1 knapsack within each slot type. Only points up to the highest reachable
+  // threshold affect milestones. Equal capped states keep the larger raw total.
+  function solve(id,level,priority=0,blocked=new Set(),fixed=blank()) {
+    const c=cores.get(id), base=evaluate(id,level,fixed,blocked);
+    if (priority && !skills.has(priority)) throw Error("옵션을 확인하세요.");
+    const gates=c.milestones.filter(m=>m.required_core_level<=level);
+    const cap=types.map(t=>Math.max(...gates.map(m=>m.required_points[t])));
+    cap.push(skills.get(priority)?.maximum_level || 0);
+    const start=types.map(t=>Math.min(cap[t-1],base.points[t]));
+    start.push(base.effects.find(e=>e.id===priority)?.effective||0);
+    const code=v=>(((v[0]*37+v[1])*37+v[2])*37+v[3])*37+v[4];
+    const sums={};
+    for(const e of base.effects) sums[e.id]=e.raw;
+    let states=new Map([[code(start),{v:start,total:0,prev:null,loss:0,levels:{...sums}}]]);
+    const needed=c.allowed_slot_types.filter((_,i)=>fixed[i]===null);
+    for (const t of new Set(needed)) {
+      const n=needed.filter(x=>x===t).length;
+      const dp=[states,...Array.from({length:n},()=>new Map())];
+      const candidates=growth.filter(g=>g.slot_type===t && !blocked.has(g.instance_id) && !fixed.includes(g.instance_id));
+      if (candidates.length<n) throw Error("사용 가능한 성장 데이터가 부족합니다. 다른 인형의 가상 배치를 비워 주세요.");
+      for (const g of candidates) {
+        const p=types.map(k=>g.point_contributions[k]);
+        p.push(g.options.reduce((a,o)=>a+(o.skill_group_id===priority?o.level:0),0));
+        for (let i=n;i>0;i--) {
+          for (const prev of dp[i-1].values()) {
+            const v=prev.v.map((x,k)=>Math.min(x+p[k],cap[k]));
+            const key=code(v), total=prev.total+g.point_cost;
+            const old=dp[i].get(key);
+            if (old && old.total>total) continue;
+            // Local tie-break only. Never trade away a stage or priority level.
+            let loss=prev.loss;
+            for (const o of g.options) {
+              const room=Math.max(0,o.maximum_effective_level-(prev.levels[o.skill_group_id]||0));
+              loss+=Math.max(0,o.level-room);
+            }
+            if (old && old.total===total && old.loss<=loss) continue;
+            const levels={...prev.levels};
+            for (const o of g.options) levels[o.skill_group_id]=(levels[o.skill_group_id]||0)+o.level;
+            dp[i].set(key,{v,total,prev,part:g,levels,loss});
+          }
+        }
+      }
+      states=dp[n];
+    }
+    let best, score=-1;
+    for (const s of states.values()) {
+      const active=gates.filter(m=>types.every(t=>s.v[t-1]>=m.required_points[t])).length;
+      const rank=(active*37+s.v[4])*37+s.total;
+      if (rank>score || rank===score && s.loss<best.loss) {best=s;score=rank}
+    }
+    const ids=fixed.slice();
+    for (let s=best;s.part;s=s.prev) {
+      const k=c.allowed_slot_types.findIndex((t,i)=>t===s.part.slot_type && ids[i]===null);
+      ids[k]=s.part.instance_id;
+    }
+    evaluate(id,level,ids,blocked);
+    return ids;
+  }
+  function examples() {
+    const plans=[], blocked=new Set();
+    const priorities={1079:24004,1044:23001,1070:24006};
+    for (const {doll_id:id} of db.account_keys.imprinted_dolls) {
+      const level=dolls.get(id).remolding_level;
+      const priority=priorities[id]||0;
+      const ids=solve(id,level,priority,blocked);
+      plans.push({id,level,priority,ids});
+      ids.forEach(x=>blocked.add(x));
+    }
+    return plans;
+  }
+  return {parts,skills,cores,dolls,types,blank,evaluate,solve,examples};
+}
+if (typeof module!=="undefined") module.exports=createSimulator;
+
+"use strict";
+// Percentages use points throughout. Conditions are names, never executable expressions.
+function battleRules() {
+  const stats={atk:"공격력",hp:"최대 체력",def:"방어력",cr:"치명률",cd:"치명피해",dmg:"피해",down:"방어 감소",ignore:"방어 무시",bonus:"추가 고정 피해(공격력)",fixed:"고정 피해 증가",weak:"중탄 약점",convert:"초기 체력 → 공격력",toHP:"초기 공격력 → 체력",panelAtk:"패널 공격 보너스",panelHp:"패널 체력 보너스",panelDef:"패널 방어 보너스",panelCr:"패널 치명률",panelCd:"패널 치명피해"};
+  const elements=["","연소","빙결","산성","탁류","전도","물리","공명"];
+  const flags={
+    fast:"이동력 ≥ 대상",burnStart:"턴 시작 시 연소 디버프 적 존재",higher:"적 현재 HP > 내 현재 HP",mark:"불스아이",large:"대형 적",burn:"연소 디버프",heat:"과열 연소",freeze:"빙결 디버프",acid:"산성 디버프",hydro:"탁류 디버프",volt:"전도 디버프",slow:"이동 디버프",armor:"방어 디버프",otherDebuff:"기타 디버프",low:"적 체력 50% 이하",hurt:"적 체력 100% 미만",fresh:"적 체력 100%",over:"불덩이",stationary:"적 이동 불가",defZero:"적 방어력 0 이하",ice:"냉기",enemyShield:"적 보호막",frigid:"혹한",stun:"마비",enemyTile:"적 탁류 타일",acidTile:"적 산성 타일",burnTile:"적 연소 타일",iceTile:"적 빙결 타일",voltTile:"적 전도 타일",
+    exposed:"적 노출 또는 안정 최대",alone:"적 주변에 다른 적 없음",lessHP:"적의 HP 비율이 더 낮음",lowerStability:"적 안정 지수가 더 낮음",strongDef:"내 방어력이 더 높음",negative:"음전하 적",repeat:"같은 적 재공격",summoned:"실체 소환물 존재",healthy:"내 체력 최대",half:"내 체력 50% 이하",positive:"내 안정 지수 양수",steady:"안정 지수 10 초과",shield:"내 보호막",buffs:"버프 2개 이상",burnUp:"연소계 버프",waterUp:"탁류계 버프",insight:"통찰",charge:"양전하",clean:"정화 후 버프",full:"지수 최대",notFull:"지수 최대 미만",empty:"지수 0 도달",applied:"디버프 부여 후",touched:"버프 수령",priorBasic:"일반공격 후",noHit:"피해 없는 스킬 후",allySkill:"아군에게 스킬 사용 후",first:"다음 공격 조건 충족",rapid:"전 턴 연소 피해 3회 이상",third:"3단계 타일 위",wet:"본체 탁류 타일",hasSpace:"3칸 내 다른 아군 없음",priorShield:"동상 보호막",guarded:"엄호 버프",
+    creed:"신조 · 시작 3턴 효과",gear:"크립터 S 또는 S+ 기어",pierce:"관통 버프 유지",echo:"해당 고유키의 특수 조건 충족",trigger:"무기 발동 조건 충족",brand:"아군 표식 조건 충족",moving:"이동함",moved4:"4칸 이상 이동",moved7:"7칸 이상 이동",cover:"적 근처 엄폐",broken:"안정 붕괴",boss:"보스",melee:"근접 피해",ammo:"탄종 피해",selfCover:"엄폐 상태",phaseDebuff:"위상 디버프",debuff:"적 디버프",active:"액티브 공격",skill:"액티브 스킬",basic:"일반공격",ult:"결전기",out:"턴 외",support:"지원 공격",counter:"반격",ambush:"매복",aoe:"범위",single:"단일",multi:"2기 이상 명중",one:"1기 명중",near:"3칸 이내",far:"5칸 밖",long:"6칸 밖",phase:"위상 피해",still:"이동 안 함",pair:"RF 또는 산성 인형 2기 이상",notBoss:"일반 적",open:"근처 엄폐 없음",self:"본체",summon:"실체 소환물 공격",always:"항상"
+  };
+  for(let i=1;i<=7;i++)flags["e"+i]=elements[i]+" 피해";
+  const eff=(stat,value,when="always",scope="self",group="")=>({stat,value,when,scope,group});
+  const dmg=(v,c,s,g)=>eff("dmg",v,c,s,g), atk=(v,c,s,g)=>eff("atk",v,c,s,g),cd=(v,c,s,g)=>eff("cd",v,c,s,g),cr=(v,c,s,g)=>eff("cr",v,c,s,g);
+  const down=(v,c,s)=>eff("down",v,c,s,"defdown"), pen=(v,c,s)=>eff("ignore",v,c,s), fixed=(v,c)=>eff("bonus",v,c);
+  const common={
+    1001:[dmg(5,"burnUp")],1015:[dmg(7,"fast")],1021:[dmg(7,"skill+multi")],1022:[dmg(7,"buffs")],
+    1023:[dmg(10,"phase+fast|phase+stationary")],1025:[dmg(7,"notFull")],1026:[dmg(7,"lowerStability")],1027:[dmg(7,"out")],1033:[dmg(7,"insight")],
+    1035:[dmg(10,"broken")],1037:[dmg(7,"hurt")],1038:[dmg(7,"armor")],1040:[dmg(10,"support+first","others","papasha")],
+    1041:[dmg(7,"slow")],1042:[dmg(5,"volt"),dmg(5,"volt+echo")],1043:[dmg(5,"near+e6","party","faye")],
+    1044:[atk(8,"burnStart")],1045:[dmg(10,"moving")],1048:[dmg(10,"out+e1")],1049:[dmg(10,"applied")],
+    1050:[cd(10,"first+active")],1051:[dmg(20,"basic")],1052:[dmg(10,"full+first+active+aoe")],1053:[dmg(10,"phase+repeat")],
+    1054:[dmg(10,"ammo")],1055:[cr(10,"waterUp")],1056:[dmg(7,"volt")],1057:[dmg(10,"shield+phase")],
+    1058:[dmg(10,"defZero")],1059:[dmg(10,"debuff+phase")],1060:[dmg(10,"empty")],1061:[eff("def",7,"always","summon")],
+    1062:[dmg(10,"ult")],1063:[dmg(10,"lessHP+phase")],1064:[atk(7,"always","summon")],1065:[dmg(10,"enemyShield+phase")],
+    1066:[dmg(10,"melee+e6")],1067:[dmg(10,"strongDef")],1068:[dmg(10,"aoe+debuff")],1069:[cr(10,"burnUp")],
+    1070:[dmg(10,"higher")],1071:[dmg(10,"phase+acidTile")],1072:[dmg(10,"always","summon")],1073:[dmg(10,"melee")],
+    1074:[eff("fixed",10)],1075:[dmg(10,"pair")],1076:[dmg(10,"phase+iceTile|phase+burnTile")],1077:[dmg(10,"wet")],
+    1078:[dmg(10,"third+aoe")],1079:[dmg(10,"fast","both")],1080:[dmg(10,"ult|echo")]
+  };
+  // Catalog index is the visible key slot, which can differ from the numeric skill suffix.
+  const unique={
+    10013:[dmg(10,"hasSpace")],10016:[cr(10,"moved4")],10081:[down(30,"active+echo")],
+    10131:[pen(15,"volt+echo")],10156:[fixed(15,"large+echo")],10171:[down(20,"echo")],
+    10214:[dmg(15,"echo")],10232:[dmg(20,"active+one+e2")],10234:[down(30,"echo")],
+    10265:[cd(10,"armor"),cr(10,"armor")],10266:[fixed(50,"echo")],10273:[down(30,"brand+active","party")],
+    10346:[atk(10,"echo")],10352:[pen(15,"volt+echo")],10355:[fixed(30,"volt+echo")],
+    10372:[pen(30,"alone")],10374:[cr(20,"hasSpace")],10375:[dmg(15,"healthy")],10384:[cr(15,"armor")],
+    10401:[dmg(20,"echo+large")],10402:[dmg(20,"echo")],10403:[atk(10,"always","summon")],10404:[dmg(10,"echo")],
+    10412:[dmg(10,"freeze")],10422:[fixed(10,"e5+broken+echo")],10432:[dmg(20,"one+echo")],
+    10444:[fixed(15,"large+active")],10495:[cr(20,"echo")],10501:[dmg(10,"hydro")],10502:[fixed(10,"one+echo")],
+    10522:[dmg(30,"one+ult")],10523:[dmg(15,"broken+echo")],10536:[dmg(10,"burn")],
+    10541:[cd(5,"echo")],10546:[atk(10,"echo")],10562:[dmg(7,"broken")],10571:[down(30,"brand+active","party")],
+    10586:[cd(5,"defZero")],10594:[dmg(30,"one+echo")],10601:[cr(20,"echo")],10603:[dmg(15,"one+active")],
+    10624:[dmg(15,"over"),down(30,"over+applied","party")],10634:[dmg(20,"boss+e3")],10643:[down(30,"applied","party")],
+    10663:[dmg(30,"notBoss")],10664:[dmg(20,"one+echo")],10666:[dmg(15,"ult+echo")],10672:[dmg(20,"boss+e2+basic")],
+    10693:[dmg(7,"e1+brand","party","ranger")],10705:[dmg(10,"mark"),eff("weak",1,"mark")],
+    10712:[dmg(7,"e3+brand","party","mist")],10721:[dmg(20,"echo","both")],10732:[down(30,"brand+active","party")],
+    10743:[dmg(20,"active+one")],10765:[dmg(10,"shield+e2|shield+e1")],10776:[dmg(10,"wet+echo")],
+    10781:[dmg(7,"hurt")],10791:[atk(10,"creed","both","kinetic"),cd(10,"creed","both","kinetic"),dmg(20,"creed+e4")],
+    10795:[down(30,"active","both")],10801:[dmg(10,"out+e6","party","asteria")],10806:[dmg(80,"ult+echo")]
+  };
+  const panelMap={"Attack Boost":"panelAtk","Health Boost":"panelHp","Defense Boost":"panelDef","Crit Rate":"panelCr","Crit DMG":"panelCd"};
+  function keyEffects(d,k){
+    if(k.s)return (unique[d*10+k.s]||[]).slice();
+    // The original line occupies one of the three slots. Max evolution replaces its starting amount.
+    const native=panelMap[k.base?.name];
+    if(!native)throw Error("공용키 기본 능력치 누락 "+d);
+    const lines=[...new Set([native,"panelAtk","panelCd","panelCr"])].slice(0,3);
+    return [...lines.map(stat=>eff(stat,5)),...(common[d]||[])];
+  }
+  function weaponEffects(w,b){
+    const id=w.template_id,rank=w.rank_display,n=b.stacks,step=10+(rank-1)*2;
+    const event="trigger",all="party";
+    switch(id){
+      case 10001:return [dmg(15,"healthy")];
+      case 10002:return [pen((4+rank)*Math.min(5,b.move))];
+      case 10003:return [dmg(15+3*(rank-1),"alone")];
+      case 10004:return [dmg(Math.min(3,b.nearby)*(4+rank))];
+      case 10005:return [dmg(15,"fresh|lessHP")];
+      case 10006:return [dmg(15+3*(rank-1),"still")];
+      case 10007:return [dmg(15+3*(rank-1),"exposed")];
+      case 10233:return [dmg(10,"insight"),dmg(5,"e2+active+freeze",all),dmg(5,"e2+active+freeze+frigid",all)];
+      case 10333:return [dmg(step,"phase"),dmg(step,"e5")];
+      case 10343:return [dmg(10,"e2"),dmg(10,"active+trigger")];
+      case 10362:return [dmg(15,"trigger+skill"),dmg(5,"trigger+skill+echo")];
+      case 10373:return [fixed(10,"active+hurt"),cd(20,"lessHP")];
+      case 10393:return [dmg(10,"e2",all)];
+      case 10403:return [dmg(30,"single","summon"),cr(10*Math.min(n,3),"active")];
+      case 10423:return [dmg(10,"e5",all),dmg(20,"charge+e5","both")];
+      case 10433:return [dmg(step,"e6"),dmg(step,"near")];
+      case 10443:return [dmg(10,"burn",all),dmg(10,"burn+e1",all),dmg(5,"heat+single+support",all)];
+      case 10473:return [dmg(5,"e4",all),eff("hp",15),atk(15,"brand",all,"attackUpII")];
+      case 10483:return [dmg(10+Math.min(5,n)*2,"e1")];
+      case 10493:return [dmg(25,"e3"),cd(5,"allySkill")];
+      case 10513:return [dmg(15,"priorBasic+e3"),dmg(10,"e3",all)];
+      case 10523:return [dmg(15,"aoe"),dmg(2*Math.min(n,5))];
+      case 10543:return [pen(10,"active+e6",all),pen(4*Math.min(5,n),"active+e6")];
+      case 10603:return [dmg(15,"e3"),cd(15,"noHit")];
+      case 10613:return [dmg(10,"armor",all),dmg(30,"always","summon")];
+      case 10623:return [dmg(15,"e1"),dmg(10,"rapid+e1")];
+      case 10643:return [dmg(10,"summon",all),dmg(10,"hydro+e4",all),dmg(10,"hydro+e4+counter",all)];
+      case 10653:return [cd(10,"e2",all),dmg(10,"shield+e2",all)];
+      case 10663:return [dmg(10,"e6"),pen(20,"e6")];
+      case 10693:return [dmg(5,"e1",all),dmg(20,"e1+trigger"),atk(15,"brand",all,"attackUpII")];
+      case 10733:return [cd(10,"e5|melee",all),dmg(10,"e5|melee",all)];
+      case 10743:return [dmg(20,"active"),atk(10,"noHit")];
+      case 10753:return [dmg(20,"e3"),cd(10,"support")];
+      case 10783:return [dmg(20,"e3+noHit"),dmg(5*Math.min(n,3),"e3"),dmg(4*Math.min(4,b.previous))];
+      case 10793:return [dmg(20,"e4","both"),eff("ignore",20,"active|pierce","both","piercing"),cd(5,"summon",all),cd(5,"always","both"),cd(5,"e4","both")];
+      case 11016:return [fixed(15,"skill"),dmg(10,"slow")];
+      case 11020:return [dmg(15,"skill+trigger"),dmg(10,"skill+aoe+trigger")];
+      case 11038:return [dmg(5*Math.min(8,n),"skill")];
+      case 11044:return [dmg(20),dmg(Math.min(n,4)*20,"support")];
+      case 11047:return [dmg(20,"steady")];
+      case 11049:return [dmg(10,"skill+applied"),dmg(10,"skill+applied+armor")];
+      case 11053:return [dmg(5*Math.min(2,Math.floor(b.move/3))),cd(10,"open")];
+      case 10382:return [dmg(5,"trigger+active"),dmg(5,"trigger+active+debuff")];
+      case 10412:return [dmg(2*Math.min(5,n))];
+      case 10442:return [dmg(5,"debuff"),dmg(5,"burn")];
+      case 10452:case 10512:return [dmg(5*Math.min(n,2))];
+      case 10582:return [dmg(10,"always","summon")];
+      case 10662:return [pen(20,"e6+active")];
+      case 10732:return [dmg(5,"e5"),dmg(5,"melee")];
+      case 10792:return [dmg(10,"waterUp","both")];
+      case 11021:return [dmg(5,event)];
+      case 11046:return [dmg(5,"skill+trigger"),dmg(5,"skill+trigger+healthy")];
+      case 10631:case 10671:case 11045:case 11015:return [];
+    }
+    const cond={10232:"iceTile",10332:"phaseDebuff",10342:"out+trigger",10372:"open",10402:"large",10422:"negative",10432:"armor",10482:"burn",10492:"out+e3",10522:"active+multi",10542:"active+e6",10562:"voltTile",10572:"out+e2",10592:"acid",10602:"e3+ult",10622:"active+e1",10652:"shield",10742:"basic",10782:"acidTile",10802:"ammo",11007:"moved7",11023:"trigger+skill",11026:"trigger+skill",11031:"trigger+skill+single",11037:"trigger+skill+single",11040:"trigger+skill",11043:"touched",11052:"trigger",11055:"trigger"};
+    if(cond[id])return [dmg(10,cond[id])];
+    if(w.rarity_raw===3)return [dmg(1)];
+    throw Error("미지원 무기 "+w.name);
+  }
+
+  function sets(s,b){
+    const cond={2:"open+single|cover+aoe",3:"phaseDebuff",7:"e6",8:"e1",9:"e2",10:"e3",11:"e5",12:"e4",13:"out"};
+    if(s===1)return [dmg(5*(1+Math.min(4,b.ultStacks)),"ult")];
+    if(s===15)return [dmg(12),dmg(24,"melee")];
+    if(s===16)return [dmg(20,"summoned|summon","both")];
+    return cond[s]?[dmg(({2:10,3:15,13:25})[s]||20,cond[s])]:[];
+  }
+  const stages={
+    10:[dmg(10,"broken")],20:[dmg(12,"one")],30:[dmg(12,"far")],40:[dmg(12,"multi")],50:[dmg(10,"low")],60:[dmg(12,"near")],
+    130:[eff("hp",12,"positive")],150:[dmg(12,"positive")],
+    10010:[dmg(8,"always","summon")],10020:[dmg(5,"support")],10030:[dmg(5,"armor")],10040:[dmg(5,"freeze")],
+    10050:[dmg(5,"burn")],10060:[dmg(5,"acid")],10070:[dmg(5,"volt")],10080:[dmg(5,"hydro")],
+    10090:[dmg(8,"ambush")],10110:[dmg(5,"repeat")],10120:[cd(5,"repeat")],10130:[dmg(5,"slow")],
+    10300:[dmg(3,"half")],10310:[dmg(5,"shield")],10340:[dmg(8,"melee")],10350:[dmg(5,"still")],
+    10360:[dmg(8,"active")],10370:[dmg(8,"enemyTile")],
+    20010:[atk(8)],20020:[eff("hp",8)],20030:[atk(4),eff("hp",4)],20050:[dmg(5,"e2")],20060:[dmg(5,"e1")],
+    20070:[dmg(5,"e3")],20080:[dmg(5,"e5")],20090:[dmg(5,"e4")],20100:[dmg(5,"e6")],20110:[eff("def",8)],20120:[dmg(5,"phase")]
+  };
+  const gr={
+    11001:["hp"],11002:["def"],12001:["cd"],12002:["cd","boss"],12003:["cd","single"],12004:["cd","aoe"],
+    13001:["atk","always","party"],13002:["hp","always","party"],13004:["atk"],14001:["atk"],14002:["dmg","boss"],14003:["dmg","single"],14004:["dmg","aoe"],
+    22007:["cd","active"],22008:["cd","out"],22010:["dmg","near"],23007:["convert"],23008:["toHP"],23011:["atk","clean"],
+    24007:["dmg","active"],24008:["dmg","out"],24009:["dmg","broken"],24010:["dmg","long"],24011:["cr"]
+  };
+  for(let i=1;i<=6;i++){
+    gr[22000+i]=["cd","e"+i];gr[23000+i]=["dmg","e"+i,"party"];gr[24000+i]=["dmg","e"+i];
+  }
+  const fixedStack={10231:["cr",5,6,"echo"],10244:["atk",3,5],10323:["cr",10,10],10436:["atk",4,5],10525:["dmg",10,9,"ult"],10654:["atk",3,6],10686:["atk",4,5],10722:["cr",5,12],10796:["atk",4,5,"gear","summon"],10805:["dmg",5,6,"echo"]};
+  return {stats,elements,flags,eff,keyEffects,weaponEffects,sets,stages,gr,fixedStack};
+}
+if(typeof module!=="undefined")module.exports=battleRules;
+
+"use strict";
+function createBattle(db,sim,R){
+  const {stats,elements,flags,eff}=R, {catalog}=db;
+  const weapons=new Map(db.inventory.weapons.map(w=>[w.instance_id,w])), mods=new Map(db.inventory.attachments.map(g=>[g.instance_id,g]));
+  const names=id=>sim.dolls.get(id)?.name;
+  const need=(ok,msg)=>{if(!ok)throw Error(msg||"데이터 형식을 확인하세요.")};
+  const valid=(v,low=0,high=1e9)=>Number.isFinite(v)&&v>=low&&v<=high;
+  const nr=(v,high)=>Number.isInteger(v)&&valid(v,0,high);
+  const labels={atk:"공격력",hp:"체력",def:"방어력",initial:"초기 공격력",initialHp:"초기 체력",initialDef:"초기 방어력"};
+  const scopes={self:"본체",summon:"자신의 소환물",both:"본체와 소환물",party:"파티",others:"다른 아군"};
+  const modes={basic:"일반공격",active:"액티브",ult:"결전기",support:"지원 공격",ambush:"매복",counter:"반격",out:"기타 턴 외"};
+  function initKeys(){
+    const records=[];
+    for(const [id,d] of Object.entries(catalog.data)){
+      const copied=db.account_keys.imprinted_dolls.find(k=>k.doll_id===+id);
+      for(const k of d.keys){
+        const instances=k.s?[]:Array.from({length:(copied?.copies||0)+1},(_,i)=>({id:"K"+id+"-"+i}));
+        records.push({doll_id:+id,skill_id:k.skill,slot:k.s,kind:k.s?"fixed":"common",name:k.ko||k.n,description:k.info,
+          unlocked:true,instances,effects:R.keyEffects(+id,k),source:"reference"});
+      }
+    }
+    return {schema_version:"gf2.keys.1",records};
+  }
+  const seed=initKeys();
+  function keyIndex(book){
+    const bySkill=new Map(),byItem=new Map();
+    for(const k of book.records){
+      bySkill.set(k.skill_id,k);
+      k.instances.forEach((it,i)=>byItem.set(it.id,{k,it,i}));
+    }
+    return {bySkill,byItem};
+  }
+  function importKeys(raw,previous=seed){
+    const rows=Array.isArray(raw)?raw:raw?.records??raw?.keys;
+    need(Array.isArray(rows)&&rows.length&&rows.length<=seed.records.length,"records 또는 keys 배열을 확인하세요.");
+    const book=structuredClone(previous), seen=new Set();
+    for(const row of rows){
+      need(row&&typeof row==="object");
+      const k=book.records.find(x=>row.skill_id!=null?x.skill_id===+row.skill_id:
+        x.doll_id===+row.doll_id && x.slot===+row.slot);
+      need(k&&!seen.has(k.skill_id)&&(!row.doll_id||k.doll_id===+row.doll_id)&&(!row.kind||k.kind===row.kind)
+        &&(row.slot==null||+row.slot===k.slot),"키 출처·슬롯·스킬 ID가 일치하지 않거나 중복됩니다.");
+      seen.add(k.skill_id);
+      const canonical=!k.slot&&seed.records.find(x=>x.skill_id===k.skill_id);
+      const oldJiangyu=k.doll_id===1035&&!k.slot&&row.source==="reference"&&row.name==="Echoes of the Stage";
+      if(oldJiangyu)Object.assign(k,{name:canonical.name,description:canonical.description,effects:structuredClone(canonical.effects),source:"reference"});
+      for(const field of ["name","description"]){
+        if(!oldJiangyu&&row[field]!==undefined){
+          need(typeof row[field]==="string"&&row[field].length<4000);
+          k[field]=row[field].replace(/<[^>]*>/g,"");
+        }
+      }
+      if(row.unlocked!==undefined){
+        need(typeof row.unlocked==="boolean");
+        k.unlocked=k.slot?true:row.unlocked;
+      }
+      if(!oldJiangyu&&row.effects!==undefined){
+        need(Array.isArray(row.effects)&&row.effects.length<=(k.slot?24:27));
+        k.effects=row.effects.map(e=>{
+          const {stat,value,when="always",scope="self",group=""}=e;
+          need(Object.hasOwn(stats,stat)&&valid(value,-1000,1000)&&Object.hasOwn(scopes,scope)&&
+            typeof when==="string"&&when.length<=150&&when.split(/[|+]/).every(c=>Object.hasOwn(flags,c))&&
+            typeof group==="string"&&/^[a-zA-Z0-9_-]{0,48}$/.test(group)&&
+            (!stat.startsWith("panel")||(scope==="self"&&when==="always")),"지원하지 않는 효과 코드나 수치입니다.");
+          return eff(stat,value,when,scope,group);
+        });
+        if(!k.slot){
+          // Old key and party files contain partial base stats and optional per-copy bonuses.
+          // Use the three canonical max lines exactly once, preserving the non-panel rules.
+          const effects=k.effects.filter(e=>!e.stat.startsWith("panel"));
+          need(effects.length<=24,"공용키 효과는 최대 24개입니다.");
+          k.effects=[...structuredClone(canonical.effects.filter(e=>e.stat.startsWith("panel"))),...effects];
+        }
+        k.source=["reference","edited"].includes(row.source)?row.source:"imported";
+      }
+      if(row.instances!==undefined){
+        need(Array.isArray(row.instances)&&row.instances.length<=(k.slot?0:4),"공용키 원본과 탁본은 최대 4개입니다.");
+        k.instances=row.instances.map(it=>{
+          need(typeof it.id==="string"&&it.id.length&&it.id.length<=120,"키 개체 ID를 문자열로 지정하세요.");
+          return {id:it.id};
+        });
+        if(!k.slot)k.unlocked=!!k.instances.length;
+      }
+      if(!k.slot&&!k.unlocked)k.instances=[];
+      if(!k.slot&&k.unlocked&&!k.instances.length)k.instances=[{id:"K"+k.doll_id+"-0"}];
+    }
+    const ids=book.records.flatMap(k=>k.instances.map(x=>x.id));
+    need(new Set(ids).size===ids.length,"공용키 개체 ID가 중복됩니다.");
+    return book;
+  }
+  const commonBook=book=>({schema_version:"gf2.common.1",evolution:"max",records:book.records.filter(k=>!k.slot)});
+  function importCommon(raw,previous=seed){
+    const rows=Array.isArray(raw)?raw:raw?.records??raw?.common_keys??raw?.keys;
+    need(Array.isArray(rows)&&rows.length>0,"공용키 배열을 확인하세요.");
+    const old=raw?.schema_version==="gf2.keys.1";
+    const list=rows.filter(k=>!old||k.kind!=="fixed").map(k=>{
+      need((k.slot==null||+k.slot===0)&&(!k.kind||k.kind==="common"),"공용키 파일에는 공용키만 넣어 주세요.");
+      const row={...k,slot:0,kind:"common"};
+      if(old&&k.unlocked===false&&!k.instances?.length){
+        delete row.unlocked;delete row.instances;
+      }
+      if(k.copies!==undefined){
+        const prior=previous.records.find(x=>!x.slot&&(k.skill_id!=null?x.skill_id===+k.skill_id:x.doll_id===+k.doll_id));
+        need(prior&&nr(k.copies,3)&&k.instances===undefined&&k.unlocked!==false,"탁본 수는 원본을 뺀 0~3개입니다. instances와 함께 입력할 수 없습니다.");
+        row.instances=Array.from({length:k.copies+1},(_,i)=>prior.instances[i]||{id:"K"+prior.doll_id+"-"+i});
+      }
+      return row;
+    });
+    return importKeys(list,previous);
+  }
+  const rounds={none:"탄종 없음",light:"경량탄",medium:"표준탄",heavy:"중량탄",shell:"산탄",melee:"근접"};
+  const circleLevels=["미적용","1-2 ~ 3","3-1 ~ 5","5-1 ~ 7","7-1 ~ 9","9-1 이상"];
+  const foe=()=>({def:5000,down:0,boss:true,broken:true,large:true,cover:false,flower:0,flags:[],atk:0,cr:0,cd:0,dmg:0,ignore:0,
+    compareHP:true,compareMove:false,currentHP:33105606,mobility:0,circle:5,aid:true});
+  function upgradeParty(old){
+    const next=structuredClone(old);
+    next.enemy=foe();
+    for(const b of next.team)for(const a of b.actions){
+      const preset=catalog.data[b.id]?.actions.find(s=>s.n===a.name);
+      a.targets=1;a.rounds=preset?.rounds||(a.melee?"melee":"none");
+      delete a.weak;delete a.baseWeakAmmo;delete a.ammo;
+    }
+    return next;
+  }
+  function action(id,n=0){
+    const d=catalog.data[id],s=d.actions[n];
+    return {name:s?.n||"직접 입력",mode:({"Basic Attack":"basic","Active":"active","Ultimate":"ult","Passive":"out"})[s?.kind]||"active",
+      el:s?.el>0?s.el:d.el,ratio:s?.ratio||100,scale:"atk",count:1,targets:1,aoe:!!s?.tags?.includes("AoE"),distance:4,rounds:s?.rounds||"none",cover:100,
+      fixed:false,canCrit:true,summon:false,melee:d.type===7,flags:[],dmg:0,atk:0,cd:0,cr:0,ignore:0,down:0,extra:0};
+  }
+  function member(id){
+    const d=catalog.data[id], [pow,def,hp]=d.stats;
+    return {id,pow,def,hp,crit:20,cd:120,pct:0,hpp:0,defp:0,panel:false,weapon:0,attachments:[],fixed:[],common:[],actions:[action(id)],
+      stacks:0,ultStacks:0,move:0,previous:0,nearby:0,phaseHits:0,keyStacks:0,imprint:0,armBonus:0,flags:[],
+      mobility:d.stats[3],petMobility:0,currentHP:0,received:0,
+      buffAtk:0,buffDmg:0,buffCd:0,buffCr:0,buffPen:0,summonRate:100,summonPow:0,summonCd:0,locked:false};
+  }
+  function validate(state,book){
+    const {team,enemy}=state,{bySkill,byItem}=keyIndex(book);
+    const used=new Set(),once=k=>{need(!used.has(k),"동일 개체를 중복 배치할 수 없습니다.");used.add(k)};
+    function shape(obj,base){
+      for(const [k,v] of Object.entries(base)){
+        need(Object.hasOwn(obj,k),k+" 항목이 없습니다.");
+        if(typeof v==="number")need(valid(obj[k],["atk","cr","cd","dmg","buffAtk","buffDmg","buffCd","buffCr"].includes(k)?-100:0),k+" 수치 오류");
+        else if(Array.isArray(v))need(Array.isArray(obj[k])&&obj[k].length<150);
+        else need(typeof obj[k]===typeof v && (typeof v!=="string"||obj[k].length<200));
+      }
+      need(obj.flags.every(f=>Object.hasOwn(flags,f)),"전투 조건을 확인하세요.");
+    }
+    need(Array.isArray(team)&&team.length<=5,"파티는 최대 5기입니다.");
+    shape(enemy,foe());need(nr(enemy.flower,2)&&nr(enemy.circle,5)&&enemy.boss&&enemy.large&&enemy.down<=100,"흙먼지 전선 대형 보스 조건을 확인하세요.");
+    for(const b of team){
+      need(sim.dolls.has(b.id),"인형 ID를 확인하세요.");once("d"+b.id);
+      shape(b,member(b.id));need(b.pow>0&&b.hp>0&&b.cd>=100&&b.crit>=0&&b.actions.length>=1&&b.actions.length<=20&&nr(b.imprint,2)&&nr(b.received,999),"기본 스탯 또는 행동 수 오류");
+      need(b.fixed.length<=3&&b.common.length<=3,"고유키와 공용키는 각각 최대 3개입니다.");
+      for(const id of b.fixed){const k=bySkill.get(id);need(k?.unlocked&&k.slot&&k.doll_id===b.id,"잠긴 고유키 또는 다른 인형의 키입니다.");once("f"+id)}
+      const kinds=new Set();
+      for(const id of b.common){
+        const k=byItem.get(id)?.k;need(k?.unlocked&&!kinds.has(k.skill_id),"동일 공용키 원본·탁본을 한 인형에 장착할 수 없습니다.");
+        kinds.add(k.skill_id);once("k"+id);
+      }
+      const w=weapons.get(b.weapon);
+      if(b.weapon){
+        need(w?.weapon_category_id===catalog.data[b.id].type,"무기 분류 오류");once("w"+b.weapon);
+      }
+      const mounts=new Set();
+      for(const uid of b.attachments){
+        const g=mods.get(uid);
+        need(w&&g&&g.weapon_category_id===w.weapon_category_id&&!mounts.has(g.mount_type_id),"부위 중복 또는 무기 불일치");
+        mounts.add(g.mount_type_id);once("a"+uid);
+      }
+      for(const a of b.actions){
+        shape(a,action(b.id));
+        need(Object.hasOwn(modes,a.mode)&&Object.hasOwn(labels,a.scale)&&nr(a.el,7)&&a.el>0&&Object.hasOwn(rounds,a.rounds)&&nr(a.count,999)&&a.targets===1&&a.cover<=100&&a.ratio<=10000&&a.extra<=10000&&a.distance<=200,"행동의 횟수, 약점, 배율 또는 대상 수 오류");
+      }
+    }
+  }
+  function base(b,refs){
+    const w=weapons.get(b.weapon),def=w&&catalog.weps[w.template_id], buffs=[], remarks=[];
+    const add=(name,effects)=>{for(const e of effects)if(e.value)buffs.push({...e,name})};
+    const raw={Pow:b.pow,MaxHp:b.hp,ShieldArmor:b.def,panelAtk:b.pct,panelHp:b.hpp,panelDef:b.defp,panelCr:b.crit,panelCd:b.cd};
+    const use=(k,v)=>raw[k]=(raw[k]||0)+v;
+    const setCounts={};
+    if(w){
+      const stat=w.level===60?def.pow:w.level===1?def.lv1:b.armBonus;
+      use(def.isHP?"MaxHp":"Pow",stat);
+      if(w.level!==1&&w.level!==60&&!b.panel&&!stat)remarks.push("무기 중간 레벨의 공격력을 직접 입력하세요.");
+      const k={"Attack Boost":"panelAtk","Crit Rate":"panelCr","Crit DMG":"panelCd"}[def.sub];
+      if(k)use(k,parseFloat(def.pct)||0);
+      add(w.name+" R"+w.rank_display,R.weaponEffects(w,b));
+      if(def.d===b.id&&b.imprint)add("각인 조건",[eff("dmg",2.5*b.imprint)]);
+      for(const uid of b.attachments){
+        const g=mods.get(uid);
+        for(const o of g.options)use(({PowPercent:"panelAtk",MaxHpPercent:"panelHp",Crit:"panelCr",CritMult:"panelCd"})[o.property_code]||o.property_code,o.value);
+        const id=g.specific_set_effect_id;
+        if(id)setCounts[id]=(setCounts[id]||0)+1;
+      }
+    }
+    const set=db.inventory.attachment_set_definitions.find(s=>setCounts[s.id]>=s.required_pieces);
+    if(set)add(set.name,R.sets(set.id,b));
+    for(const id of b.fixed){
+      const k=refs.bySkill.get(id);
+      add(k.name,k.effects);
+      const stack=R.fixedStack[b.id*10+k.slot];
+      if(stack&&k.source==="reference")add(k.name,[eff(stack[0],stack[1]*Math.min(stack[2],b.keyStacks),stack[3],stack[4])]);
+      if(!k.effects.length&&(!stack||k.source!=="reference"))remarks.push(k.name+" · 별도 행동/수동 효과 확인");
+    }
+    for(const id of b.common){
+      const {k,i}=refs.byItem.get(id);
+      add(k.name+(i?" 탁본 "+i:" 원본"),k.effects);
+    }
+    for(const e of buffs)if(e.stat.startsWith("panel"))use(e.stat,e.value);
+    const initial=b.panel?{atk:b.pow,hp:b.hp,def:b.def,cr:b.crit,cd:b.cd}:
+      {atk:ceil(raw.Pow*(1+raw.panelAtk/100)),hp:ceil(raw.MaxHp*(1+raw.panelHp/100)),def:ceil(raw.ShieldArmor*(1+raw.panelDef/100)),cr:raw.panelCr,cd:raw.panelCd};
+    return {initial,buffs:buffs.filter(e=>!e.stat.startsWith("panel")),set,setCounts,raw,remarks};
+  }
+  const ceil=x=>Math.ceil(x-1e-9), clamp=(x,l,h)=>Math.max(l,Math.min(h,x));
+  function hit(attack,defense,scale,ratio,dmg,cr,cd,weak,cover=100,fixed=false,fixedPct=0,canCrit=true){
+    const raw=scale*ratio/100*(fixed?Math.max(0,1+fixedPct/100):attack/Math.max(1,attack+defense)*Math.max(0,1+dmg/100)*(1+.1*weak)*cover/100);
+    const normal=ceil(raw),critical=(fixed||!canCrit)?normal:ceil(raw*Math.max(1,cd/100)),chance=canCrit&&!fixed?clamp(cr,0,100)/100:0;
+    return {normal,critical,expected:normal+(critical-normal)*chance};
+  }
+
+  const vals=new Map([...sim.skills].map(([id,s])=>[id,[0,...s.levels.map(x=>+(x.description_plain.match(/([0-9.]+)%/)?.[1]||0))]]));
+  function growth(id,p){
+    const c=sim.cores.get(id),g=sim.evaluate(id,p.level,p.ids), list=[],party=[];
+    for(const s of g.effects){
+      const x=R.gr[s.id];if(!x)continue;
+      const v=vals.get(s.id)[s.effective];
+      list.push({...eff(x[0],v,x[1],x[2],x[2]?"a"+s.id:""),name:s.name});
+      if(s.id===13004||s.id===23011)list.push({...eff("hp",v,x[1]),name:s.name});
+    }
+    g.active.forEach((on,i)=>{
+      if(!on)return;
+      const m=c.milestones[i],k=m.battle_skill_id-40000000;
+      for(const e of R.stages[k]||[])list.push({...e,name:m.name});
+      if(!R.stages[k])party.push(k);
+    });
+    const reflect=g.effects.find(e=>e.id===21011);
+    return {g,list,party,reflect:reflect?vals.get(21011)[reflect.effective]:0};
+  }
+  const checks=new Map();
+  function passes(when,f) {
+    if(when==="always")return true;
+    if(!checks.has(when))checks.set(when,when.split("|").map(c=>c.split("+")));
+    return checks.get(when).some(group=>group.every(k=>f[k]));
+  }
+  function compile(state,book){
+    validate(state,book);
+    return prepare(state,keyIndex(book));
+  }
+  function prepare(state,refs){
+    const {team,enemy}=state;
+    const profile=team.map(b=>base(b,refs));
+    const top=s=>team.map((_,i)=>i).sort((i,j)=>profile[j].initial[s]-profile[i].initial[s]).slice(0,2);
+    const atk2=top("atk"),def2=top("def");
+    const pair=team.filter(b=>catalog.data[b.id].el===3).length>=2||team.filter(b=>catalog.data[b.id].type===3).length>=2;
+    const actions=team.map((b,i)=>b.actions.map(a=>{
+      const f=Object.fromEntries([...enemy.flags,...b.flags,...a.flags].map(t=>[t,true]));
+      Object.assign(f,{always:true,pair,phase:a.el<=5,self:!a.summon,summon:a.summon,near:a.distance<=3,far:a.distance>5,long:a.distance>6,
+        basic:a.mode==="basic",skill:["active","ult"].includes(a.mode),active:["basic","active","ult"].includes(a.mode),ult:a.mode==="ult",
+        support:a.mode==="support",counter:a.mode==="counter",ambush:a.mode==="ambush",aoe:a.aoe,single:!a.aoe,multi:false,one:true,alone:true,
+        still:b.move===0,moving:b.move>0,moved4:b.move>3,moved7:b.move>6,broken:enemy.broken,cover:enemy.cover,open:!enemy.cover,boss:enemy.boss,notBoss:!enemy.boss,
+        large:enemy.large,melee:a.melee,ammo:a.rounds!=="none"});
+      f.out=!f.active;f["e"+a.el]=true;f.burn=!!(f.burn||f.heat||f.over);
+      if(enemy.compareMove)f.fast=Math.max(b.mobility,(f.summoned||f.summon)?b.petMobility:0)>=enemy.mobility;
+      if(enemy.compareHP)f.higher=enemy.currentHP>(b.currentHP||profile[i].initial.hp);
+      f.hurt=f.hurt||f.low;f.armor=f.armor||enemy.down>0||a.down>0;f.phaseDebuff=f.burn||f.hydro||f.acid||f.volt||f.freeze;
+      f.debuff=f.phaseDebuff||f.armor||f.slow||f.otherDebuff;
+      const permanent=[];
+      const add=(s,v,n,group="")=>{if(v)permanent.push({stat:s,value:v,name:n,group})};
+      const circle=enemy.circle>=4?40:enemy.circle?15:0;
+      for(const stat of ["atk","def","hp"])add(stat,circle,"서클 능력치");
+      if(!a.fixed){
+        if(enemy.circle>=(a.aoe?2:3))add("dmg",30,"서클 "+(a.aoe?"범위":"단일"));
+        if(enemy.circle===5)add("dmg",40,"서클 피해 증가");
+        if(enemy.aid&&(a.el===1||a.el===6)){
+          add("dmg",30,"34기 전선 지원");add("cr",30,"34기 전선 지원");
+        }
+        if(!enemy.broken)add("dmg",-80,"티폰 · 안정 유지");
+        else if(f.phase)add("dmg",20,"티폰 · 안정 붕괴");
+      }
+      for(const [stat,v] of Object.entries({atk:enemy.atk,cd:enemy.cd,cr:enemy.cr,dmg:enemy.dmg,ignore:enemy.ignore}))add(stat,v,"파티 보정");
+      for(const [stat,v] of Object.entries({atk:b.buffAtk,cd:b.buffCd,cr:b.buffCr,dmg:b.buffDmg,ignore:b.buffPen}))add(stat,v,"인형 보정");
+      for(const [stat,v] of Object.entries({atk:a.atk,cd:a.cd,cr:a.cr,dmg:a.dmg,ignore:a.ignore,bonus:a.extra}))add(stat,v,"행동 보정");
+      add("down",Math.max(enemy.down,a.down),"지정 방어 감소","defdown");
+      function matches(e,j){
+        const ok=e.scope==="party"||e.scope==="others"&&i!==j||j===i&&(e.scope==="both"||e.scope===(a.summon?"summon":"self"));
+        return ok&&passes(e.when,f);
+      }
+      // Defense debuffs applied before damage also enable other conditional effects.
+      profile.forEach((q,j)=>q.buffs.forEach(e=>{if(e.stat==="down"&&e.value>0&&matches(e,j))f.armor=f.debuff=true}));
+      profile.forEach((q,j)=>q.buffs.forEach(e=>{
+        if(matches(e,j))permanent.push({...e,name:names(team[j].id)+" · "+e.name});
+      }));
+      return {a,f,permanent,matches};
+    }));
+    function unit(i,p){return growth(team[i].id,p)}
+    function score(units,detail=false){
+      const shared=new Map(), results=[];
+      units.forEach((u,j)=>u.party.forEach(k=>{if(!shared.has(k))shared.set(k,[]);shared.get(k).push(j)}));
+      const flowers=Math.min(3,shared.get(80)?.length||0);
+      const flower=[[0,4,7,9],[0,4,6,6],[0,4,4,4]][enemy.flower][flowers];
+      const ramps={10170:2,10180:1,10190:3,10200:5,10210:4};
+      let total=0;
+      for(let i=0;i<team.length;i++){
+        const b=team[i],initial=profile[i].initial;
+        let subtotal=0,reflection=0;const rows=[];
+        for(const {a,f,permanent,matches} of actions[i]){
+          const agg={atk:0,hp:0,def:0,cd:0,cr:0,dmg:0,down:0,ignore:0,weak:0,convert:0,toHP:0,fixed:0,bonus:0};
+          const maxes=new Map(),lines=[];
+          function inc(e,owner=-1){
+            if(!e.value)return;
+            if(e.group){
+              const key=e.group+":"+e.stat;
+              if((maxes.get(key)?.e.value??-Infinity)<e.value)maxes.set(key,{e,owner});
+            }else push(e,owner);
+          }
+          function push(e,owner){
+            agg[e.stat]+=e.value;
+            if(detail)lines.push({stat:e.stat,value:e.value,name:(owner>=0?names(team[owner].id)+" · ":"")+e.name});
+          }
+          for(const e of permanent)inc(e);
+          for(let j=0;j<units.length;j++)for(const e of units[j].list)if(matches(e,j))inc(e,j);
+          for(const {e,owner} of maxes.values())push(e,owner);
+          const party=(stat,value,name)=>{if(value)push({stat,value,name},-1)};
+          party("dmg",flower,"서포트 꽃봉오리 ×"+flowers);
+          if(!a.summon&&shared.has(110)&&atk2.includes(i))party("atk",3,"초기 공격력 상위 2기");
+          if(!a.summon&&shared.has(170)&&def2.includes(i))party("def",3,"초기 방어력 상위 2기");
+          if(shared.has(10220)&&catalog.data[b.id].el===6)party("ignore",5,"물리 인형 방어 무시");
+          if(shared.has(10320)&&a.summon)party("dmg",4,"아군 실체 소환물");
+          if(shared.has(10380)&&f.e6&&f.ammo)party("dmg",5,"탄종 물리 피해");
+          if(shared.has(10160)&&f.priorShield)party("def",5,"동상 보호막");
+          if(shared.has(10230)&&f.guarded)party("def",5,"엄호");
+          if(shared.has(10330)&&(f.summoned||a.summon||team.some(t=>t.flags.includes("summoned"))))party("def",5,"아군 소환물 존재");
+          for(const [k,owners] of shared)if(ramps[k]===a.el)
+            party("dmg",Math.min(3,Math.max(...owners.map(j=>team[j].phaseHits))),elements[a.el]+" 선행 피해");
+          const rate=a.summon?b.summonRate/100:1;
+          const start=initial.atk*rate+(a.summon?b.summonPow:0), hp0=initial.hp*rate, def0=initial.def*rate;
+          const atk=Math.max(0,ceil(start*(1+agg.atk/100)+hp0*agg.convert/100));
+          const hp=Math.max(0,ceil(hp0*(1+agg.hp/100)+start*agg.toHP/100));
+          const def=Math.max(0,ceil(def0*(1+agg.def/100)));
+          const cr=clamp(initial.cr+agg.cr,0,100),cd=Math.max(100,initial.cd+agg.cd+(a.summon?b.summonCd:0));
+          const defense=Math.max(0,ceil(enemy.def*(1-(agg.ignore+agg.down)/100)));
+          const scale={atk,hp,def,initial:start,initialHp:hp0,initialDef:def0}[a.scale];
+          const weak=a.fixed?0:Number(a.el===1||a.el===4)+Number(a.rounds==="light"||a.rounds==="medium"||!!agg.weak);
+          const value=hit(atk,defense,scale,a.ratio,agg.dmg,cr,cd,weak,a.cover,a.fixed,agg.fixed,a.canCrit);
+          // Attached fixed hits roll and round separately.
+          const bonus=a.fixed?0:agg.bonus===0?0:fixedExtras(permanent,units,matches,atk,agg.fixed);
+          const amount=(value.expected+bonus)*a.count;
+          if(!a.summon && !reflection && b.received && units[i].reflect)
+            reflection=ceil(Math.min(atk,hp*units[i].reflect/100)*Math.max(0,1+agg.fixed/100))*b.received;
+          if(detail)rows.push({name:a.name,amount,atk,hp,def,defense,cd,cr,weak,bonus,lines,agg,...value});
+          subtotal+=amount;
+        }
+        subtotal+=reflection;total+=subtotal;
+        if(detail)results.push({id:b.id,subtotal,reflection,rows,...profile[i],g:units[i].g});
+      }
+      return detail?{total,results,flowers}:total;
+    }
+    function units(plans){
+      const seen=new Set();
+      return team.map((b,i)=>{
+        const p=plans.get(b.id)||empty(b.id);
+        for(const uid of p.ids)if(uid!==null){need(!seen.has(uid),"성장 데이터 중복");seen.add(uid)}
+        return unit(i,p);
+      });
+    }
+    return {unit,units,score,run:plans=>score(units(plans),true)};
+  }
+  // The advisor mutates only already-filtered candidate IDs between scoring calls.
+  // All accepted plans pass through compile() again for full cross-party validation.
+  function compareEquipment(state,book,units){
+    validate(state,book);
+    const refs=keyIndex(book);
+    return ()=>prepare(state,refs).score(units);
+  }
+  function fixedExtras(permanent,units,matches,atk,pct){
+    let total=0;const groups=new Map();
+    for(const e of permanent)if(e.stat==="bonus"){
+      if(e.group)groups.set(e.group,Math.max(groups.get(e.group)||0,e.value));
+      else total+=Math.max(0,ceil(atk*e.value/100*Math.max(0,1+pct/100)));
+    }
+    for(const v of groups.values())total+=ceil(atk*v/100*Math.max(0,1+pct/100));
+    return total;
+  }
+  const empty=id=>({id,level:sim.dolls.get(id).remolding_level,ids:sim.blank(),priority:0});
+
+  // Deterministic multistart hill climb. Every accepted change is evaluated on all attacks.
+  async function optimize(state,book,plans,target=0,progress=async()=>{},alternate=null){
+    const c=compile(state,book), team=state.team;
+    const other=alternate&&compile(alternate,book);
+    const baseScore=Math.max(1,c.score(c.units(plans)));
+    const altScale=other?baseScore/Math.max(1,other.score(other.units(plans))):0;
+    const scoreAll=units=>other?(c.score(units)+other.score(units)*altScale)/2:c.score(units);
+    const open=team.map((b,i)=>i).filter(i=>!team[i].locked&&(!target||team[i].id===target));
+    need(open.length,"최적화할 인형을 선택하세요. 고정된 배치는 유지합니다.");
+    const original=team.map(b=>structuredClone(plans.get(b.id)||empty(b.id)));
+    const before=c.run(plans);
+    const idsIn=new Set(team.map(t=>t.id)),reserved=new Set([...plans.values()].filter(p=>!idsIn.has(p.id)).flatMap(p=>p.ids.filter(Boolean)));
+    const candidates=sim.types.map(t=>[...sim.parts.values()].filter(g=>g.slot_type===t&&!reserved.has(g.instance_id)).map(g=>g.instance_id));
+    const types=team.map(b=>sim.cores.get(b.id).allowed_slot_types);
+    let best=structuredClone(original), bestScore=before.total, tested=0;
+    let bestSize=best.flatMap(p=>p.ids.filter(Boolean)).length;
+    const register=(ps,score)=>{
+      tested++;
+      if(score<bestScore)return;
+      const size=ps.reduce((n,p)=>n+p.ids.filter(Boolean).length,0);
+      if(score>bestScore||size>bestSize){bestScore=score;best=structuredClone(ps);bestSize=size}
+    };
+    for(let seed=0;seed<3;seed++){
+      const ps=structuredClone(original);
+      const order=seed===2?open.slice().reverse():open;
+      if(seed)for(const i of open)ps[i].ids=sim.blank();
+      const blocked=new Set(reserved);
+      for(const p of ps)for(const uid of p.ids)if(uid)blocked.add(uid);
+      for(const i of order){
+        const p=ps[i], d=catalog.data[p.id];
+        if(seed||p.ids.includes(null)){
+          for(const k of p.ids)if(k)blocked.delete(k);
+          const priority=seed===1?0:seed===2?([1,2,3,4,5,6].includes(d.el)?24000+d.el:14001):p.priority;
+          p.ids=sim.solve(p.id,p.level,priority,blocked,seed?sim.blank():p.ids);
+          for(const uid of p.ids)blocked.add(uid);
+        }
+      }
+      const units=ps.map((p,i)=>c.unit(i,p));
+      let score=scoreAll(units);register(ps,score);
+      for(let pass=0;pass<3;pass++){
+        let moved=false;
+        for(const i of order){
+          await progress({seed,pass,i,tested,bestScore});
+          const p=ps[i];
+          for(let k=0;k<6;k++){
+            const old=p.ids[k];let choice=old, top=score, pick=units[i];
+            for(const uid of candidates[types[i][k]-1]){
+              if(blocked.has(uid))continue;
+              p.ids[k]=uid;units[i]=c.unit(i,p);
+              const sc=scoreAll(units);tested++;
+              if(sc>top){top=sc;choice=uid;pick=units[i]}
+            }
+            p.ids[k]=choice;units[i]=pick;
+            if(choice!==old){blocked.delete(old);blocked.add(choice);score=top;moved=true}
+          }
+        }
+        // Swaps between party members can release pieces that single-slot changes cannot.
+        for(const i of open)for(const j of open)if(i<j){
+          for(let k=0;k<6;k++)for(let l=0;l<6;l++)if(types[i][k]===types[j][l]){
+            const u=units[i],v=units[j],a=ps[i].ids,b=ps[j].ids;
+            [a[k],b[l]]=[b[l],a[k]];
+            units[i]=c.unit(i,ps[i]);units[j]=c.unit(j,ps[j]);
+            const sc=scoreAll(units);tested++;
+            if(sc>score){score=sc;moved=true}
+            else{[a[k],b[l]]=[b[l],a[k]];units[i]=u;units[j]=v}
+          }
+        }
+        register(ps,score);
+        if(!moved)break;
+      }
+    }
+    const next=new Map(plans);
+    best.forEach((p,i)=>{if(open.includes(i))next.set(p.id,p)});
+    return {before,after:c.run(next),next,tested,changed:best.map((p,i)=>p.ids.filter((v,k)=>v!==original[i].ids[k]).length)};
+  }
+  return {seed,initKeys,keyIndex,importKeys,importCommon,commonBook,upgradeParty,rounds,circleLevels,compareEquipment,validate,base,foe,member,action,compile,optimize,hit,labels,scopes,modes,weapons,mods,empty};
+}
+if(typeof module!=="undefined")module.exports=createBattle;
+
+"use strict";
+// Compare full parties. The two snapshots share the same inventory and core levels.
+function createAdvisor(db,sim,B,R){
+  const cat=db.catalog.data;
+  function preset(id){
+    const b=B.member(id),d=cat[id];
+    const list=d.actions.map((s,n)=>({s,n})).filter(({s})=>s.ratio&&["Ultimate","Active"].includes(s.kind)&&s.el>0);
+    const weight=s=>(s.el===d.el?1000:0)+(s.tags?.includes("Targeted")?15:0)+s.ratio;
+    list.sort((x,y)=>weight(y.s)-weight(x.s));
+    if(list.length)b.actions.push(B.action(id,list[0].n));
+    for(const a of b.actions){
+      a.distance=d.type===7?1:d.type===3?7:4;
+      a.aoe=!!d.actions.find(s=>s.n===a.name)?.tags?.some(t=>/^aoe$/i.test(t));
+    }
+    return b;
+  }
+  const preferred={1079:[1,5,3],1044:[4,6,2],1070:[5,6,3],1052:[2,3,1]};
+  function utility(k){
+    const text=k.description;
+    const pref=preferred[k.doll_id]?.indexOf(k.slot)??-1;
+    if(pref>=0)return [100-pref,"단일 보스용 우선 후보"];
+    if(/when .*?(dies|is killed)|kills? (its |an |the )?(enemy|main target)|after killing|after .*?dies|non-boss|at least [23] (enemy|targets)/i.test(text))return [-50,"다른 적 또는 처치 필요"];
+    if(/only one enemy|only hits 1|only 1 target|large target|against boss/i.test(text))return [75,"단일 대상 조건"];
+    if(/Defense Down|ignores? .*defense/i.test(text))return [70,"방어 관련 조건"];
+    if(/support attack|emergency support|additional attack|extra action|counterattack|another attack/i.test(text))return [65,"추가 행동 후보"];
+    if(/damage (dealt|multiplier)|increases? .*?damage|critical (rate|damage)|attack is increased|fixed damage/i.test(text))return [60,"공격 보조 후보"];
+    if(/confectance|cooldown/i.test(text))return [50,"스킬 순환 보조"];
+    if(/cleanses? \d+ buff|removes? \d+ buff/i.test(text))return [35,"적 버프 해제"];
+    if(/healing|restores?|shield|lethal/i.test(text))return [30,"유지력 보조"];
+    return [10,"보조 후보"];
+  }
+  function scenarios(input,open){
+    const main=structuredClone(input);
+    // Unlocked builds are suggestions from scratch, independent of manual combat inputs.
+    for(const i of open)main.team[i]=preset(main.team[i].id);
+    main.enemy=B.foe();main.enemy.circle=input.enemy.circle;
+    const burn=main.team.some(b=>b.id===1044);
+    if(burn)main.enemy.flags.push("burn","burnStart");
+    for(const i of open){
+      const p=main.team[i];
+      p.flags.push("fast");
+      if(p.id===1079)p.flags.push("creed");
+      if(p.id===1070)p.flags.push("mark");
+    }
+    const other=structuredClone(main);
+    other.enemy.broken=false;other.enemy.down=30;other.enemy.flags=[];
+    for(const i of open)other.team[i].flags=[];
+    return {main,other};
+  }
+  async function suggest(input,book,plans,progress=async()=>{}){
+    B.validate(input,book);
+    const open=input.team.map((b,i)=>b.locked?-1:i).filter(i=>i!==-1);
+    if(!open.length)throw Error("추천할 인형을 추가하거나 세팅 고정을 해제하세요.");
+    const {main,other}=scenarios(input,open),team=main.team;
+    const refs=B.keyIndex(book);
+    const units=B.compile(main,book).units(plans);
+    const measures=[main,other].map(s=>B.compareEquipment(s,book,units));
+    const anchors=measures.map(fn=>Math.max(1,fn()));
+    const sync=()=>{for(const i of open){
+      const b=team[i];
+      Object.assign(other.team[i],{weapon:b.weapon,attachments:b.attachments,fixed:b.fixed,common:b.common});
+    }};
+    let count=0;
+    function score(){
+      sync();count++;
+      return measures[0]()/anchors[0]+measures[1]()/anchors[1];
+    }
+    const reasons={};
+    const used=(field,skip)=>new Set(team.flatMap((p,i)=>i===skip?[]:p[field]));
+    await progress("고유키와 무기 비교");
+    for(const i of open){
+      const b=team[i],pool=book.records.filter(k=>k.doll_id===b.id&&k.slot);
+      const ranked=pool.map(k=>{
+        b.fixed=[k.skill_id];const val=score();b.fixed=[];
+        const [prior,reason]=utility(k);
+        return {k,val,prior,reason};
+      });
+      const flat=score();
+      ranked.sort((x,y)=>y.val-x.val||y.prior-x.prior||x.k.slot-y.k.slot);
+      for(const {k,val,reason} of ranked.slice(0,3)){
+        b.fixed.push(k.skill_id);reasons[k.skill_id]=val>flat+1e-10?"비교 조건에서 효과 적용":reason;
+      }
+    }
+    // Allocate contested weapons by team gain, then compare compatible alternatives with their passives.
+    const weapons=[...B.weapons.values()].filter(w=>w.level===60||w.level===1);
+    const free=new Set(open);
+    while(free.size){
+      let best=null;
+      const blocked=used("weapon",-1);
+      for(const i of free){
+        const b=team[i];
+        for(const w of weapons){
+          if(blocked.has(w.instance_id)||w.weapon_category_id!==cat[b.id].type)continue;
+          b.weapon=w.instance_id;const val=score();b.weapon=0;
+          const affinity=Number(db.catalog.weps[w.template_id].d===b.id);
+          if(!best||val>best.val||val===best.val&&affinity>best.affinity)best={i,val,affinity,id:w.instance_id};
+        }
+      }
+      if(!best)break;
+      team[best.i].weapon=best.id;free.delete(best.i);
+    }
+    await progress("무기 파츠 세트 비교");
+    // Try the best loose pieces, then complete each possible three-piece set as a group.
+    for(const i of open){
+      const b=team[i];if(!b.weapon)continue;
+      const taken=used("attachments",i);
+      const choices=[...B.mods.values()].filter(m=>m.weapon_category_id===cat[b.id].type&&!taken.has(m.instance_id));
+      const mounts=[...new Set(choices.map(x=>x.mount_type_id))].sort((a,b)=>a-b);
+      const ranked=choices.map(m=>{b.attachments=[m.instance_id];return {m,val:score()}}).sort((x,y)=>y.val-x.val);
+      const pick=(mount,id)=>ranked.find(x=>x.m.mount_type_id===mount&&(!id||x.m.specific_set_effect_id===id))?.m.instance_id;
+      b.attachments=mounts.map(m=>pick(m));
+      let top=score(),ids=b.attachments;
+      for(const set of db.inventory.attachment_set_definitions){
+        const forced=mounts.map(m=>pick(m,set.id));
+        if(forced.filter(Boolean).length<set.required_pieces)continue;
+        b.attachments=forced.map((id,j)=>id||pick(mounts[j]));
+        const val=score();if(val>top){top=val;ids=b.attachments}
+      }
+      b.attachments=ids;
+      for(let j=0;j<mounts.length;j++){
+        let chosen=ids[j];
+        for(const m of choices)if(m.mount_type_id===mounts[j]){
+          ids[j]=m.instance_id;const val=score();
+          if(val>top){chosen=ids[j];top=val}
+        }
+        ids[j]=chosen;
+      }
+    }
+    await progress("공용키와 탁본 배분");
+    const allocated=used("common",-1);
+    for(let n=0;n<open.length*3;n++){
+      let best=null;
+      const base=score();
+      for(const i of open){
+        const b=team[i];if(b.common.length>=3)continue;
+        const taken=new Set(b.common.map(uid=>refs.byItem.get(uid).k.skill_id));
+        for(const [uid,{k}] of refs.byItem){
+          if(allocated.has(uid)||taken.has(k.skill_id))continue;
+          b.common.push(uid);const val=score();b.common.pop();
+          if(val>base+1e-10&&(!best||val>best.val))best={i,uid,val};
+        }
+      }
+      if(!best)break;
+      allocated.add(best.uid);team[best.i].common.push(best.uid);
+      if(n%3===2)await progress("공용키와 탁본 배분");
+    }
+    sync();
+    await progress("리몰딩 패턴 탐색");
+    const opt=await B.optimize(main,book,plans,0,async x=>{
+      if(x.pass===0&&x.i===open[0])await progress("리몰딩 패턴 비교 "+(x.seed+1)+" / 3");
+    },other);
+    const check=[main,other].map(s=>{
+      const c=B.compile(s,book);return {before:c.run(plans).total,after:c.run(opt.next).total};
+    });
+    return {state:main,plans:opt.next,reasons,checks:check,trials:count+opt.tested};
+  }
+  return {suggest,preset,utility,scenarios};
+}
+if(typeof module!=="undefined")module.exports=createAdvisor;
+
+</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const db=JSON.parse($("db").textContent), inv=db.inventory, sim=createSimulator(db);
+const {parts,skills,cores,dolls,types,blank,evaluate,solve}=sim;
+const imprints=db.account_keys.imprinted_dolls;
+const roles=["",...db.remolding.roles.map(r=>r.name)], weapon=db.weapon_categories;
+const tabs=["리몰딩","인형","무기","무기 파츠","성장 데이터","공용키","세팅 추천"];
+const lists=[[],inv.dolls,inv.weapons,inv.attachments,inv.growth_data];
+const planMap=plans=>new Map(plans.map(p=>[p.id,p]));
+let plans=new Map(), current=imprints[0].doll_id, tab=6, timer;
+const E=v=>String(v).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
+const option=(v,label,sel)=>`<option value="${E(v)}" ${String(v)===String(sel)?"selected":""}>${E(label)}</option>`;
+const btn=(act,label,val="",cls="")=>`<button class="${cls}" data-act="${act}" data-val="${E(val)}">${label}</button>`;
+const role=t=>`<span class="badge t${t}">${roles[t]}</span>`;
+const mark=t=>`<i class="dot t${t}"></i>`;
+const byName=(a,b)=>a.name.localeCompare(b.name,"ko");
+const owned=()=>[...plans.values()].filter(p=>p.ids.some(Boolean));
+const taken=(except)=>new Map(owned().filter(p=>p.id!==except).flatMap(p=>p.ids.filter(Boolean).map(uid=>[uid,p.id])));
+const points=(vals,available)=>`<span class="mini">${types.filter(t=>vals[t]).map(t=>`<span class="t${t} ${available&&available[t]<vals[t]?"missing":""}" title="${roles[t]} ${vals[t]}">◆ ${vals[t]}</span>`).join("")}</span>`;
+const growthText=g=>g.options.map(o=>E(o.name)+" "+o.level).join(" · ");
+const attachText=g=>g.options.map(o=>E(o.label)+" "+o.value+(o.unit==="%"?"%":"")).join("　");
+const isKey=id=>book.records.some(k=>k.doll_id===id&&!k.slot&&k.instances.length>1);
+const currentCopies=()=>[...dolls.values()].filter(d=>isKey(d.doll_id)).sort((a,b)=>{
+  const order=id=>imprints.findIndex(k=>k.doll_id===id);
+  return (order(a.doll_id)<0?99:order(a.doll_id))-(order(b.doll_id)<0?99:order(b.doll_id));
+});
+const keyCount=id=>book.records.filter(k=>k.slot&&k.unlocked&&(!id||id===k.doll_id)).length;
+function notify(msg){
+  $("toast").textContent=msg; clearTimeout(timer);
+  timer=setTimeout(()=>$("toast").textContent="",3200);
+}
+function modal(title,body) {
+  const el=$("dialog");
+  el.innerHTML=`<div class="between modalHead"><h2 id="dialogTitle">${title}</h2>${btn("close","닫기")}</div><div class="content">${body}</div>`;
+  if(!el.open)el.showModal();
+  el.scrollTop=0;
+}
+function plan(){
+  if(!plans.has(current))plans.set(current,{id:current,level:dolls.get(current).remolding_level,priority:0,ids:blank()});
+  return plans.get(current);
+}
+function drawHub(c,x,p) {
+  const lit=x.active;
+  const spokes=c.allowed_slot_types.map((t,i)=>{
+    const left=i<3,y=[-104,0,104][i%3];
+    return `<path class="t${t}" d="M${left?-48:48} ${y*.36} L${left?-77:77} ${y} H${left?-111:111}" stroke="var(--light)" opacity="${p.ids[i] ? .8 : .2}" fill="none" stroke-width="1.5"/>`;
+  }).join("");
+  const arcs=lit.map((on,i)=>`<circle r="75" fill="none" stroke="${on?"#7be6c4":"#516b81"}" stroke-width="6" stroke-dasharray="71.4 400" transform="rotate(${i*60-87})"/>`).join("");
+  return `<div class="hub"><svg viewBox="-110 -160 220 320" aria-hidden="true">${spokes}<circle r="89" fill="#16344c" stroke="#6d8ca2" stroke-dasharray="1 5"/><circle r="66" fill="#102b42" stroke="#436178"/>${arcs}</svg><div class="center"><small>현상 이미지</small><strong>${x.count} / 6</strong><b>Lv.${p.level}</b></div></div>`;
+}
+function simulator() {
+  const d=dolls.get(current), c=cores.get(current), p=plan();
+  const x=evaluate(current,p.level,p.ids), cap=c.milestones.filter(m=>m.required_core_level<=p.level).at(-1);
+  const slotHtml=[0,3,1,4,2,5].map(i=>{
+    const t=c.allowed_slot_types[i], g=parts.get(p.ids[i]);
+    return `<button style="grid-row:${i%3+1};grid-column:${i<3?1:3}" class="slot t${t} ${g?"":"empty"}" data-act="slot" data-val="${i}" title="${g?E(g.instance_id):"선택"}">
+      <span class="between"><span>0${i+1}　${roles[t]}</span><span>${g?g.point_cost+" pt":"＋"}</span></span>
+      <span class="name">${g?E(g.name):"성장 데이터 선택"}</span>
+      <span class="opts">${g?growthText(g):"이 슬롯에 배치"}</span></button>`;
+  }).join("");
+  const steps=c.milestones.map((m,i)=>{
+    const met=x.active[i], lock=m.required_core_level>p.level;
+    const need=types.filter(t=>m.required_points[t]>x.points[t]).map(t=>roles[t]+" "+(m.required_points[t]-x.points[t]));
+    return `<div class="step"><span aria-label="${met?"활성":"비활성"}" class="check ${met?"good":""}">${met?"✓":i+1}</span>
+      <div class="info"><div class="between"><div><b>${E(m.name)}</b>　<small class="${lock?"miss":""}">Lv.${m.required_core_level}${lock?" 필요":""}</small></div>${points(m.required_points,x.points)}</div>
+      <p>${E(m.description_plain)}</p>${need.length?`<small class="miss">${need.join(" · ")} 부족</small>`:""}</div></div>`;
+  }).join("");
+  const metrics=types.map(t=>`<div class="metric t${t}"><div class="between"><b>${mark(t)} ${roles[t]}</b><div><strong>${x.points[t]}</strong><small> / ${cap.required_points[t]}</small></div></div>
+    <div class="meter"><i style="--fill:${cap.required_points[t]?Math.min(100,x.points[t]/cap.required_points[t]*100):0}%"></i></div></div>`).join("");
+  const effects=x.effects.sort((a,b)=>(b.id===p.priority)-(a.id===p.priority)||a.type-b.type||a.id-b.id).map(e=>`<div class="effect">
+    <div class="between"><b>${mark(e.type)} ${E(e.name)}${e.id===p.priority?' <small class="focus">우선</small>':""}</b><span>${e.raw>e.max?`<small class="miss">합계 ${e.raw} → </small>`:""}<b class="num">Lv.${e.effective}</b> <small>/ ${e.max}</small></span></div>
+    <p>${E(e.description)}</p></div>`).join("");
+  const sorted=[...dolls.values()].sort(byName);
+  const choices=types.map(t=>`<optgroup label="${roles[t]}">${[...skills.values()].filter(s=>s.point_type===t).sort(byName).map(s=>option(s.skill_group_id,s.name,p.priority)).join("")}</optgroup>`).join("");
+  $("main").innerHTML=`
+    <div class="between">
+    <div class="chips"><span class="focus">고유키 ${keyCount()}/378 해금</span><span class="sep"></span>탁본 ${currentCopies().map(k=>btn("pick",E(k.name),k.doll_id,k.doll_id===current?"on":"")).join("")||"없음"}</div>
+    <span class="small">가상 배치 · 실제 장착 상태는 수집되지 않았습니다.</span></div>
+    <div class="between toolbar">
+     <div class="actions"><label>인형 선택<select id="who">${sorted.map(d=>option(d.doll_id,d.name,current)).join("")}</select></label>
+     <label>코어 레벨<input type="number" id="level" min="1" max="60" value="${p.level}"></label>
+     ${btn("levelReset","보유 Lv."+d.remolding_level,"","text")}</div>
+     <div class="actions"><label>자동 배치 우선 옵션<select id="priority">${option(0,"지정 안 함",p.priority)+choices}</select></label>
+     ${btn("solve","자동 배치","","primary")}${btn("clear","비우기")}</div>
+    </div>
+    <div class="grid">
+     <section class="panel lab">
+      <div class="title"><div class="left"><h2>${E(d.name)}</h2>${role(c.role)}<small>돌파 ${d.fortification}${isKey(current)?" · 탁본":""}</small></div>
+      <small>슬롯을 눌러 파츠 교체</small></div>
+      <div class="diagram">${drawHub(c,x,p)}${slotHtml}</div>
+      <div class="metrics">${metrics}</div>
+      <div class="note">현상 인자 합계 / Lv.${cap.required_core_level} ${cap.name} 요구량　·　${c.match==="catalog_name"?"11월 규칙표에서 이름으로 연결":"11월 장착 기록과 코어 규칙 일치"}</div>
+     </section>
+     <section class="panel milestones"><div class="title"><h2>현상 이미지 <span class="focus num">${x.count}/6</span></h2><small>단계별 요구 인자</small></div>${steps}</section>
+    </div>
+    <section class="panel results" id="saved"><div class="pad"><div class="between"><h2>가상 배치 <span class="num">${owned().length}기 · ${taken().size}개 사용</span></h2>
+      <div class="row">${btn("example","탁본 3기 예시","","text")}${btn("reset","전체 비우기","","text")}${btn("import","불러오기")}${btn("export","배치 저장")}</div></div>
+      <div class="chips">${owned().map(s=>btn("pick",E(dolls.get(s.id).name)+" "+evaluate(s.id,s.level,s.ids).count+"/6",s.id,current===s.id?"on":"")).join("")}</div>
+      <p class="small spacing">다른 인형에 배치한 파츠는 중복 사용할 수 없습니다. 배치를 유지하려면 창을 닫기 전에 파일로 저장하세요.</p>
+    </div></section>
+    <section class="panel results"><div class="title"><h2>적용 옵션 <span class="num">${x.effects.length}</span></h2><small>같은 옵션은 합산 후 상한 적용 · 인자 합계에는 상한 없음</small></div>
+    ${effects?`<div class="effects">${effects}</div>`:'<div class="emptymsg">성장 데이터를 배치하면 효과가 표시됩니다.</div>'}</section>
+    <input id="file" type="file" accept=".json" hidden>`;
+  $("who").onchange=e=>pick(+e.target.value);
+  $("level").onchange=e=>{p.level=Math.min(60,Math.max(1,Math.round(+e.target.value||d.remolding_level)));simulator()};
+  $("priority").onchange=e=>{p.priority=+e.target.value;notify("자동 배치를 누르면 선택한 옵션을 우선합니다.")};
+  $("file").onchange=e=>loadPlans(e.target.files[0]);
+}
+function slot(i) {
+  const p=plan(), t=cores.get(current).allowed_slot_types[i], takenIds=taken(current);
+  const old=parts.get(p.ids[i]);
+  const rows=[...parts.values()].filter(g=>g.slot_type===t && !takenIds.has(g.instance_id)
+    && (!p.ids.includes(g.instance_id)||g.instance_id===p.ids[i])).sort((a,b)=>(b===old)-(a===old)||b.point_cost-a.point_cost);
+  modal(`슬롯 0${i+1}　${role(t)}`,`<div class="between">${old?btn("remove","이 슬롯 비우기",i):"<b>파츠 선택</b>"}<small>사용 가능 ${rows.length}개 · 다른 슬롯 사용분 제외</small></div>
+    <input type="search" id="partSearch" placeholder="이름, 옵션 또는 ID 검색" aria-label="장착 후보 검색"><div id="candidates"></div>`);
+  const update=()=>{
+    const q=$("partSearch").value.trim().toLowerCase();
+    $("candidates").innerHTML=rows.filter(g=>(g.display_label+" "+g.instance_id).toLowerCase().includes(q)).map(g=>{
+      const ids=p.ids.slice();ids[i]=g.instance_id;
+      const x=evaluate(current,p.level,ids);
+      return btn("place",`<span class="between"><b>${E(g.name)} ${g===old?"· 선택됨":""}</b>${points(g.point_contributions)}</span>
+       <p>${growthText(g)}</p><span class="between"><small class="mono">${g.instance_id}</small><small>${g.locked?"잠금 · ":""}배치 시 ${x.count}/6 활성</small></span>`,i+"-"+g.instance_id,"candidate"+(g===old?" selected":""));
+    }).join("")||'<p class="emptymsg">선택 가능한 파츠가 없습니다.</p>';
+  };
+  $("partSearch").oninput=update;update();$("partSearch").focus();
+}
+
+
+function inventory() {
+  const isRole=tab===1||tab===4;
+  const extra=["","코어 레벨","재련","세트","인자 합계"][tab];
+  const detail=[[],[1,20,30,45,60],[1,2,3,4,5,6],["특화 파츠",...inv.attachment_set_definitions.map(s=>s.name)],[3,4,5,6]][tab];
+  const kind=isRole?roles.slice(1):Object.values(weapon);
+  const info=["",`고유키 ${keyCount()}/378 해금 · 탁본 ${currentCopies().length}기 · 인형을 선택하면 가상 배치로 이동합니다.`,"99종 · 같은 무기도 개체별로 표시합니다.","세트 파츠 298개 · 특화 파츠 87개 · 옵션 1,242개","옵션 558개 · 스킬 60종 · ID는 원본 19자리입니다."][tab];
+  const headers=[[],["인형","유형","돌파","코어 Lv.","슬롯 순서","고유키 · 공용키","가상 배치"],
+    ["개체 ID","무기","분류","희귀도","레벨","재련","잠금"],
+    ["ID","무기 파츠","세트","현재 옵션","잠금"],
+    ["성장 데이터","슬롯","인자","보유 옵션","잠금","가상 배치"]][tab];
+  $("main").innerHTML=`<div class="between"><h1>${tabs[tab]} <span class="focus" id="count"></span></h1><span class="small">${info}</span></div>
+    <div class="filters"><label>검색<input type="search" id="q" placeholder="${["","인형명, ID, 탁본","무기명, ID","파츠명, 부위, 옵션, ID","이름, 옵션, ID"][tab]}"></label>
+      <label>${isRole?"코어 유형":"무기 분류"}<select id="kind">${option("","전체")+kind.map(k=>option(k,k)).join("")}</select></label>
+      <label>${extra}<select id="extra">${option("","전체")+detail.map(n=>option(n,n)).join("")}</select></label>
+      <label>${tab===1?"공용키":"잠금"}<select id="lock">${option("","전체")+(tab===1?option("1","탁본 완료"):option("1","잠금")+option("0","잠금 해제"))}</select></label>
+      ${btn("filters","초기화")}</div>
+    <div class="panel scroll"><table><thead><tr>${headers.map(s=>"<th>"+s+"</th>").join("")}</tr></thead><tbody id="inventory"></tbody></table></div>
+    <p class="small spacing">${["","코어 규칙은 2026년 11월 2일 자료입니다. 일반 레벨은 수집되지 않았습니다.","재련은 게임 표시값을 유지했습니다.","세트 이름을 눌러 3개 장착 효과를 확인할 수 있습니다.","이름을 눌러 효과와 인자를 확인하세요. 잠금 파츠도 가상 배치가 가능합니다."][tab]}</p>`;
+  const assigned=taken();
+  const render=()=>{
+    const q=$("q").value.trim().toLowerCase().split(/\s+/), k=$("kind").value, v=$("extra").value, flag=$("lock").value;
+    const rows=lists[tab].filter(g=>{
+      const cat=tab===1?roles[cores.get(g.doll_id).role]:tab===4?roles[g.slot_type]:weapon[g.weapon_category_id];
+      const e=[null,g.remolding_level,g.rank_display,g.set_effect?.name,g.point_cost][tab];
+      const l=tab===1?isKey(g.doll_id):g.locked;
+      if(k&&cat!==k||v&&String(e)!==v||flag&&String(+l)!==flag)return false;
+      const s=[cat,g.name,g.doll_id,g.instance_id,g.template_id,g.category?.name,g.set_effect?.name,g.display_label,
+        tab===1&&l?"탁본":"",tab===3?attachText(g):""].join(" ").toLowerCase();
+      return q.every(w=>s.includes(w));
+    });
+    if(tab===1)rows.sort((a,b)=>b.remolding_level-a.remolding_level||byName(a,b));
+    if(tab===2)rows.sort((a,b)=>b.level-a.level||b.rank_display-a.rank_display||byName(a,b));
+    if(tab===4)rows.sort((a,b)=>b.point_cost-a.point_cost||a.slot_type-b.slot_type);
+    $("count").textContent=rows.length+" / "+lists[tab].length;
+    $("inventory").innerHTML=rows.map(g=>{
+      const id=g.instance_id,locked=g.locked?"잠금":"해제";
+      let cells;
+      if(tab===1){
+        const did=g.doll_id,c=cores.get(did), pp=plans.get(did);
+        cells=[btn("pick",E(g.name),did,"text")+`<small class="mono">#${did}</small>`,role(c.role),g.fortification,g.remolding_level,
+          `<span class="nowrap" title="${c.allowed_slot_types.map(t=>roles[t]).join(" · ")}">${c.allowed_slot_types.map(t=>mark(t)).join(" ")}</span>`,
+          keyCount(did)+"/6"+(isKey(did)?' <b class="focus">공용키 탁본</b>':""),pp?.ids.some(Boolean)?evaluate(did,pp.level,pp.ids).count+"/6":"—"];
+      }else if(tab===2)cells=["#"+id,"<b>"+E(g.name)+"</b>",weapon[g.weapon_category_id],g.rarity_raw,g.level,g.rank_display,locked];
+      else if(tab===3)cells=["#"+id,`<b>${E(g.name)}</b><small>${E(g.category.name)}</small>`,
+        g.specific_set_effect_id?btn("set",E(g.set_effect.name),g.specific_set_effect_id,"text nowrap"):"특화 파츠",`<span class="tagline">${attachText(g)}</span>`,locked];
+      else cells=[btn("growth",E(g.name),id,"text")+`<small class="mono">${id}</small>`,role(g.slot_type),points(g.point_contributions),
+        growthText(g),locked,assigned.has(id)?btn("pick",E(dolls.get(assigned.get(id)).name),assigned.get(id),"text"):"—"];
+      return "<tr>"+cells.map(v=>"<td>"+v+"</td>").join("")+"</tr>";
+    }).join("")||`<tr><td class="emptymsg" colspan="${headers.length}">일치하는 항목이 없습니다. 필터를 초기화해 보세요.</td></tr>`;
+  };
+  $("q").oninput=render;
+  for (const id of ["kind","extra","lock"])$(id).onchange=render;
+  render();
+}
+function render(){
+  $("tabs").innerHTML=[6,0,5,1,2,3,4].map(i=>btn("tab",tabs[i]+(i>0&&lists[i]?`<span class="num">${lists[i].length}</span>`:""),i,i===tab?"on":"")).join("");
+  if(tab===6)combatPage();else if(tab===5)keyPage();else if(tab===0)simulator();else inventory();
+}
+function pick(id){
+  current=id;tab=0;render();window.scrollTo(0,0);
+}
+function save(){
+  const pack={scope:"hypothetical",inventory_date:inv.captured_at,plans:owned()};
+  const url=URL.createObjectURL(new Blob([JSON.stringify(pack,null,2)],{type:"application/json"}));
+  const a=document.createElement("a");a.href=url;a.download="리몰딩_가상배치.json";a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+async function loadPlans(file){
+  if(!file)return;
+  try{
+    const pack=JSON.parse(await file.text());
+    if(pack.scope!=="hypothetical"||pack.inventory_date!==inv.captured_at||!Array.isArray(pack.plans))throw Error();
+    const used=new Set(), valid=new Map();
+    for(const {id,level,ids,priority} of pack.plans){
+      if(valid.has(id)||!dolls.has(id)||!(priority===0||skills.has(priority)))throw Error();
+      evaluate(id,level,ids,used);
+      ids.filter(Boolean).forEach(k=>used.add(k));
+      valid.set(id,{id,level,priority,ids});
+    }
+    if(confirm("현재 가상 배치를 파일의 "+valid.size+"기 배치로 교체할까요?")){
+      plans=valid;pick([...valid.keys()][0]||current);
+    }
+  } catch {notify("배치 파일의 자료 날짜, 중복 ID, 슬롯 유형을 확인하세요.")}
+  $("file").value="";
+}
+function showSource(){
+  modal("자료 기준과 계산 방식",`
+    <h3>보유 목록 · 2026년 12월 26일</h3>
+    <p>인형 63기, 무기 102개, 무기 파츠 385개, 성장 데이터 232개입니다. 장착 중인 장비도 포함합니다. 일반 레벨과 실제 장착 정보는 수집되지 않았고, 게임 화면 수량과의 대조는 진행하지 않았습니다.</p>
+    <h3>코어 규칙 · 2026년 11월 2일</h3>
+    <p>산성·흙먼지 계산자료의 규칙표에서 63기의 코어를 연결했습니다. 콜레다, 아스테리아, 네메시스는 이름으로 연결했습니다. 나머지 60기는 11월 당시 장착 기록으로 포인트와 360개 단계 판정을 검증했습니다. 이후 코어 규칙 변경 여부는 확인되지 않았습니다.</p>
+    <h3>가상 배치</h3>
+    <ul>
+      <li>세팅 추천은 빈 편성에서 시작합니다. 리몰딩 탭의 탁본 3기 예시는 각자 탁류 강화, 연소 협동, 물리 강화를 우선합니다.</li>
+      <li>자동 배치는 선택한 인형의 6칸을 교체합니다. 활성 단계 수, 우선 옵션의 적용 레벨, 전체 인자 합계 순으로 최대화합니다. 다른 인형이 사용 중인 개체는 제외합니다.</li>
+      <li>슬롯 유형과 인자 색상은 별도로 계산합니다. 같은 옵션은 레벨을 더하고 상한을 적용합니다. 각 단계는 코어 레벨과 인자 4종의 요구량을 모두 충족해야 활성화됩니다.</li>
+      <li>세팅 추천에서 인형을 모두 고른 뒤 편성 추천을 누르세요. 상세 설정에서는 키와 무기, 파츠, 행동을 지정해 성장 데이터만 비교할 수도 있습니다. 리몰딩 탭의 자동 배치는 단계와 옵션을 우선합니다.</li>
+    </ul>
+    ${combatSources()}
+    <p>모든 계산은 이 파일에서 실행됩니다. 실제 게임이나 드라이브의 원본은 바뀌지 않습니다.</p>
+    <p>공개 예제와 개인용 데이터의 편성 파일은 구분해 주세요.</p>`);
+}
+document.addEventListener("click",event=>{
+  const b=event.target.closest("button[data-act]");if(!b)return;
+  const v=b.dataset.val, p=plan();
+  switch(b.dataset.act){
+    case "tab":tab=+v;if(tab===6)advanced=false;render();break;
+    case "filters":inventory();break;
+    case "pick":pick(+v);break;
+    case "slot":slot(+v);break;
+    case "remove":p.ids[+v]=null;$("dialog").close();simulator();break;
+    case "place":{
+      const [idx,uid]=v.split("-");p.ids[+idx]=uid;$("dialog").close();simulator();break;
+    }
+    case "levelReset":p.level=dolls.get(current).remolding_level;simulator();break;
+    case "clear":p.ids=blank();simulator();break;
+    case "solve":{
+      try{
+        p.ids=solve(current,p.level,p.priority,new Set(taken(current).keys()));
+        simulator();
+        const x=evaluate(current,p.level,p.ids), lv=x.effects.find(e=>e.id===p.priority)?.effective||0;
+        notify("현상 이미지 "+x.count+"단계 활성"+(p.priority?" · "+skills.get(p.priority).name+" Lv."+lv:""));
+      }catch(err){notify(err.message)}
+      break;
+    }
+    case "example":if(confirm("현재 가상 배치를 탁본 3기 예시로 교체할까요?")){plans=planMap(sim.examples());pick(imprints[0].doll_id)}break;
+    case "reset":if(confirm("모든 인형의 가상 배치를 비울까요?")){plans.clear();simulator()}break;
+    case "import":$("file").click();break;
+    case "export":save();break;
+    case "close":$("dialog").close();break;
+    case "source":showSource();break;
+    case "growth":{
+      const g=parts.get(v);
+      modal(E(g.name),`<div class="between">${role(g.slot_type)} ${points(g.point_contributions)}<small class="mono">${v}</small></div><p class="small">희귀도 ${g.rarity} · ${g.locked?"잠금":"잠금 해제"} · 현상 인자 ${g.point_cost}개</p>`+
+      g.options.map(o=>`<h3>${mark(o.point_type)} ${E(o.name)} <span class="num">Lv.${o.level}/${o.maximum_effective_level}</span></h3><p>${E(skills.get(o.skill_group_id).levels[o.level-1].description_plain)}</p>`).join(""));break;
+    }
+    case "set":{
+      const s=inv.attachment_set_definitions.find(s=>s.id===+v);
+      modal(E(s.name),`<h3>${s.required_pieces}개 장착 효과</h3><p>${E(s.description.replace(/<[^>]*>/g,""))}</p>`);break;
+    }
+  }
+});
+
+"use strict";
+function quickPage(){
+  const {team,enemy}=state,b=actor(),items=B.keyIndex(book).byItem;
+  const copies=items.size-B.commonBook(book).records.filter(k=>k.instances.length).length;
+  const cards=Array.from({length:5},(_,i)=>{
+    const u=team[i],d=u&&C.data[u.id];
+    return btn(u?"member":"addDoll",u?`<span class="mini">0${i+1}　${weapon[d.type]} · ${EN[d.el]}</span><strong>${dn(u.id)}</strong><span>${u.locked?"세팅 고정":u.weapon?E(B.weapons.get(u.weapon).name):"코어 Lv."+(plans.get(u.id)?.level||dolls.get(u.id).remolding_level)}</span>`:
+      '<span class="plus">＋</span>인형 추가',i,"unit "+(u?(i===active?"selected":""):"vacant"));
+  }).join("");
+  const allLocked=team.every(u=>u.locked);
+  const hasBuild=b&&(b.weapon||b.common.length||b.fixed.length||plans.get(b.id)?.ids.some(Boolean));
+  $("main").innerHTML=`<div class="combat quick">
+    <div class="between pagehead"><div><h1>세팅 추천</h1><p class="small">흙먼지 전선 · 단일 보스　/　보유 인형으로 최대 5기까지 편성하세요.</p></div>
+      <div class="row">${btn("partyLoad","편성 불러오기")}${btn("partySave","편성 저장")}${b?btn("teamClear","편성 비우기","","text"):""}</div></div>
+    <div class="roster">${cards}</div>
+    <div class="arena advice"><div class="stack advice-body">
+    ${b?`<section class="panel pad"><div class="between"><div class="left"><h2>${dn(b.id)}</h2>${role(cores.get(b.id).role)}<small>돌파 ${dolls.get(b.id).fortification} · 코어 Lv.${plans.get(b.id)?.level||dolls.get(b.id).remolding_level}</small></div>
+      <div class="row">${check("p","locked","세팅 고정")}${btn("drop","편성 제외","","text")}</div></div>
+      ${hasBuild?setupView(b,state,plans):'<p>편성을 마치고 <b>편성 추천</b>을 누르면 이곳에서 선택한 인형의 세팅을 확인할 수 있습니다.</p>'}
+      </section>`:""}
+    ${team.length<5?`<section class="panel pad"><div class="between"><h2>${team.length?"파티원 추가":"인형 선택"}</h2><small id="availableN"></small></div>
+      <div class="searchrow"><input type="search" id="quickQuery" aria-label="보유 인형 검색" placeholder="인형명 또는 무기 분류 검색">
+      <select id="quickElement" aria-label="속성 필터">${option("","전체 속성")+EN.slice(1).map((n,i)=>option(i+1,n)).join("")}</select></div>
+      <div id="quickList" class="dollpick"></div></section>`:""}
+    </div><div class="stack advice-controls">
+      <section class="panel pad"><div class="between"><h2>추천 조건</h2><span class="focus">${team.length} / 5기</span></div>
+        <div class="brief"><b>티폰 Lv.60</b><span>대형 보스 1기</span><b>서클</b><span><span class="mobileOnly">서클 </span>${B.circleLevels[enemy.circle]}</span><b>공용키</b><span>최대 진화 · 원본 ${items.size-copies} · 탁본 ${copies}</span></div>
+        <button class="primary go" data-act="recommend" ${allLocked?"disabled":""}>편성 추천</button>
+        <p class="small">${allLocked&&b?"고정을 해제한 인형만 새로 추천합니다.":"고유키·공용키, 무기와 파츠, 리몰딩 패턴을 함께 추천합니다. 같은 개체는 한 번만 배정합니다."}</p>
+        ${b?'<p class="small">고정한 인형의 세팅과 편성 밖의 리몰딩 배치는 유지합니다. 편성이 바뀌면 추천을 다시 실행하세요.</p>':""}
+        <div class="between">${btn("tab","공용키 관리",5,"text")}${btn("advanced","상세 설정 →",0,"text")}</div>
+      </section>
+      <section class="panel pad"><h2>추천 기준</h2><p class="small">기본 공격과 대표 스킬을 기준으로 안정 붕괴와 안정 유지 두 상황을 비교합니다. 장비와 파티 효과는 편성 전체에 반영합니다.</p>
+        <p class="small">공격 기여도 중심의 추천입니다. 회복·생존·추가 행동은 실제 운용에 맞춰 조정하세요.</p>
+        ${btn("source","계산 가정과 출처","","text")}</section>
+    </div></div><input type="file" id="partyFile" accept=".json" hidden></div>`;
+  $("partyFile").onchange=()=>importFile($("partyFile").files[0],true);
+  if(!$("quickList"))return;
+  const list=()=>{
+    const q=$("quickQuery").value.toLowerCase().trim(),el=+$("quickElement").value;
+    const pool=[...dolls.values()].filter(x=>{
+      const d=C.data[x.doll_id];
+      return !team.some(u=>u.id===x.doll_id)&&(!el||d.el===el)&&(x.name+weapon[d.type]).toLowerCase().includes(q);
+    }).sort(byName);
+    $("availableN").textContent=pool.length+"기";
+    $("quickList").innerHTML=pool.map(x=>{
+      const d=C.data[x.doll_id];
+      return btn("join",`<b>${E(x.name)}</b><small>${EN[d.el]} · ${weapon[d.type]}　Lv.${x.remolding_level} 코어</small>`,x.doll_id);
+    }).join("")||"<p>검색 결과가 없습니다.</p>";
+  };
+  $("quickQuery").oninput=list;$("quickElement").onchange=list;list();
+}
+function setupView(b,s,map,reasons=null){
+  const refs=B.keyIndex(book),p=map.get(b.id)||B.empty(b.id),g=evaluate(b.id,p.level,p.ids);
+  const w=B.weapons.get(b.weapon),r=B.base(b,refs),core=cores.get(b.id);
+  const stages=core.milestones.filter((m,i)=>g.active[i]);
+  const main=EN[C.data[b.id].el],totalCommon=refs.byItem.size;
+  const equipped=s.team.reduce((n,p)=>n+p.common.length,0);
+  const highlight=g.effects.slice().sort((a,b)=>b.effective-a.effective).slice(0,4).map(o=>E(o.name)+" "+o.effective).join(" · ");
+  return `<div class="setup">
+    <div class="between"><h3>무기 · 무기 파츠</h3><small>${b.attachments.length} / 4</small></div>
+    ${w?`<div class="buildtitle"><b>${E(w.name)}　Lv.${w.level} · R${w.rank_display}</b><small>#${w.instance_id} ${C.weps[w.template_id].d===b.id?" · 전용 각인 일치":""}</small></div>
+      <p class="small">${r.set?`<b>${E(r.set.name)} ${r.set.required_pieces}세트</b>　${E(r.set.description.replace(/<[^>]*>/g,""))}`:"혼합 파츠 · 개별 옵션 반영"}</p>
+      ${b.attachments.map(id=>{const a=B.mods.get(id);return `<div class="gear"><span>${E(a.name)} <small>#${id}</small></span><span>${E(a.set_effect?.name||"특화 파츠")}<small>${attachText(a)}</small></span></div>`}).join("")}
+      ${fold("weaponNotes"+b.id,"무기 패시브와 발동 조건",describe(R.weaponEffects(w,b))+'<p class="small">'+E(C.weps[w.template_id].info||"")+'</p>')}`:"<p>배정된 무기가 없습니다.</p>"}
+    <div class="pair">
+      <div><h3>고유키　${b.fixed.length}/3</h3>${b.fixed.map(id=>{
+        const k=refs.bySkill.get(id);
+        return `<div class="kchoice"><b>${keyLabel(k)}　${E(k.name)}</b><small>${E(reasons?.[id]||Advisor.utility(k)[1])}</small></div>`;
+      }).join("")||"<p>미장착</p>"}</div>
+      <div><h3>공용키　${b.common.length}/3</h3>${b.common.map(uid=>{
+        const {k,i}=refs.byItem.get(uid);
+        return `<div class="kchoice"><b>${dn(k.doll_id)} · ${i?"탁본 "+i:"원본"}</b><small>${E(k.name)} · 최대 진화</small>
+          <small>${k.effects.map(e=>E(R.stats[e.stat]+" +"+num(e.value)+(e.stat==="weak"?"":"%")+(e.when!=="always"?" (조건부)":""))).join(" · ")||"기본 수치 확인 필요"}</small></div>`;
+      }).join("")}${b.common.length<3?`<small>${totalCommon===equipped?"가용 개체가 모두 배정되었습니다.":"추가 이득이 확인된 개체만 추천합니다."}</small>`:""}</div>
+    </div>
+    ${fold("keyNotes"+b.id,"키별 효과 확인",[...b.fixed.map(id=>refs.bySkill.get(id)),...b.common.map(id=>refs.byItem.get(id).k)].map(k=>'<p><b>'+E(k.name)+'</b></p>'+describe(k.effects)+'<p class="small">'+E(k.description)+'</p>').join(""))}
+    <div class="between spacing"><h3>리몰딩 패턴 · ${main}</h3><b class="focus">${g.count}/6단계 활성</b></div>
+    <p class="small">${stages.map(m=>E(m.name)).join(" → ")||"활성 단계 없음"}</p>
+    ${highlight?'<b class="small">'+highlight+'</b>':""}
+    ${fold("stageNotes"+b.id,"활성 효과와 옵션 보기",stages.map(m=>'<p class="small"><b>'+E(m.name)+'</b>　'+E(m.description_plain)+'</p>').join("")+g.effects.map(e=>'<p class="small"><b>'+E(e.name)+' Lv.'+e.effective+'</b>　'+E(e.description)+'</p>').join(""))}
+    ${partList(b.id,map)}
+    ${reasons?"":`<div class="between">${btn("pick","리몰딩 슬롯 편집",b.id,"text")}${btn("advanced","장비·키 편집",2,"text")}</div>`}
+  </div>`;
+}
+async function runAdvice(){
+  if(busy)return;
+  const token=++job;busy=true;proposal=null;
+  modal("편성에 맞는 세팅 추천",'<p id="adviceStep">보유 개체 확인</p><progress id="bar"></progress>');
+  try{
+    const check=()=>{if(token!==job||!$("dialog").open||!$("adviceStep"))throw Error("취소")};
+    const next=await Advisor.suggest(state,book,plans,async label=>{
+      check();$("adviceStep").textContent=label;
+      await new Promise(resolve=>setTimeout(resolve,12));check();
+    });
+    check();proposal=next;
+    const team=next.state.team;
+    const changed=next.checks.every(v=>v.after>=v.before);
+    modal("추천 세팅 미리보기",`<div class="combat">
+      <div class="between"><b>흙먼지 전선 · ${team.length}기</b>${btn("acceptAdvice","추천 적용","","primary")}</div>
+      <p class="small">${changed?"두 비교 조건 모두에서 기존 리몰딩 배치 이상인 조합입니다.":"두 조건의 평균을 우선해 일부 조건에서는 기존 리몰딩 배치가 더 유리합니다."} 같은 장비와 키를 기준으로 비교했습니다.</p>
+      ${team.map((b,i)=>fold("advice"+i,`${dn(b.id)}${b.locked?" · 고정":""}　${E(B.weapons.get(b.weapon)?.name||"무기 없음")} · ${E(B.base(b,B.keyIndex(book)).set?.name||"혼합 파츠")}`,setupView(b,next.state,next.plans,next.reasons),i===active)).join("")}
+      <p class="small">적용하면 고정하지 않은 인형의 가상 장비, 키, 행동과 리몰딩 배치가 바뀝니다. 상세 설정은 추천의 안정 붕괴 조건으로 맞춥니다. 게임과 드라이브에는 저장되지 않습니다.</p>
+      <div class="between">${btn("close","기존 세팅 유지")}${btn("acceptAdvice","추천 적용","","primary")}</div></div>`);
+  }catch(e){if(e.message!=="취소")modal("추천 조건 확인",E(e.message))}
+  finally{busy=false}
+}
+
+"use strict";
+const R=battleRules(), B=createBattle(db,sim,R), C=db.catalog, Advisor=createAdvisor(db,sim,B,R);
+let advanced=false, proposal=null, busy=false;
+let state={team:[],enemy:B.foe()}, book=B.initKeys(), active=0, part=0, keyOwner=1079, compare=null, job=0;
+const num=x=>x.toLocaleString("ko-KR",{maximumFractionDigits:1});
+const dn=id=>E(dolls.get(id).name),actor=()=>state.team[active], EN=R.elements;
+const choices=(obj,v)=>Object.entries(obj).map(([k,n])=>option(k,n,v)).join("");
+function combatSources(){
+  return `<h3>전투 계산 기준</h3>
+  <p>고유키 378종 전체 해금, 콜레다·벡터·샤이엔 공용키는 원본과 탁본 각 1개로 시작합니다. 보유 인형의 공용키 63종은 모두 원본을 보유합니다. 동일 인형은 같은 공용키를 중복 장착할 수 없습니다. 원본과 탁본은 모두 최대 진화를 가정합니다. 기본 능력치를 유지하고 서로 다른 3개 항목을 각각 5%로 적용합니다.</p>
+  <p>편성 추천은 고정하지 않은 인형의 세팅을 처음부터 비교합니다. 기본 공격과 주 속성 우선 대표 공격 한 번을 사용합니다. 일부 인형은 기본 공격만 비교합니다. 사거리는 근접 1칸, RF 7칸, 나머지 4칸으로 가정합니다.</p>
+  <p>흙먼지 전선 34기 티폰 1기, 방어 5,000, 연소·탁류와 경량탄·표준탄 약점, 물리·연소 피해와 치명률 +30을 기준으로 합니다. 안정 붕괴 시 위상 피해 +20%, 안정 유지 시 피해 −80%를 증감에 합산합니다. 서클 9-1 이상은 공격·체력·방어 +40%, 단일 또는 범위 피해 +30%, 피해 +40%로 비교합니다.</p>
+  <p>추천은 안정 붕괴와 안정 유지 두 조건의 상대 점수를 평균합니다. 전자는 기본 방어 감소 0%, 이동력 우위·콜레다 신조·샤이엔 불스아이와 벡터 편성 시 연소를 가정합니다. 후자는 방어 감소 30%를 가정하고 이 선택 조건을 뺍니다. 장비와 키도 조건별로 추가 적용합니다. 일일 지원과 보스 행동 순서는 제외합니다.</p>
+  <p><a href="https://wiki.gfl.tsuncloud.com/gunsmoke" target="_blank" rel="noopener">흙먼지 전선 시즌 수치</a> · <a href="https://namu.moe/w/소녀전선2:%20망명/서클" target="_blank" rel="noopener">서클 보너스</a></p>
+  <p>한 행동의 일반 피해는 기준 능력치 × 스킬 배율 × 공격력 ÷ (공격력 + 유효 방어) × 피해 보정 × (1 + 약점 수 × 0.1) × 엄폐·안정 배율입니다. 방어 감소와 무시는 합산하며 같은 방어 감소는 큰 쪽만 사용합니다. 치명·비치명을 별도로 올림한 뒤 치명률로 가중합니다. 고정 피해는 방어·약점·일반 피해 증가·치명을 적용하지 않습니다.</p>
+  <p>범위 공격도 한 대상에 대한 행동별 피해 × 횟수로 합산합니다. 같은 협동 옵션은 최고 레벨만 채택합니다. 서포트 꽃봉오리의 중첩 계수, 소환물 계승, 버프 시점은 가정에 따라 달라집니다. 다른 행동이 발생하면 항목을 추가하세요. 모든 행동의 조건은 직접 지정하며 돌파에 따른 연계와 적 행동을 자동 재생하지 않습니다.</p>
+  <p>탐색은 3가지 시작 배치에서 개별 파츠 교체와 파티원 간 교환을 반복합니다. 전체 조합의 최댓값은 보장하지 않습니다. 편성 외 인형의 가상 배치도 사용 중인 개체로 처리합니다.</p>
+  <p>공개 참조 자료　<a href="https://github.com/Infernal-Crack-LED/gfl2-team-builder/tree/main/data" target="_blank" rel="noopener">Refitting Room 효과표</a> · <a href="https://wiki.gfl.tsuncloud.com/weapons" target="_blank" rel="noopener">무기 레벨과 재련</a> · <a href="https://wiki.gfl.tsuncloud.com/dolls" target="_blank" rel="noopener">인형 Lv.60 스탯</a> · <a href="https://steamcommunity.com/app/3347400/allnews/" target="_blank" rel="noopener">공용키 탁본 안내</a> · <a href="https://namu.moe/w/소녀전선2:%20망명/파생키" target="_blank" rel="noopener">정향 진화 규칙</a></p>`;
+}
+function src(path){
+  const [type,idx]=path.split(".");
+  return type==="e"?state.enemy:type==="p"?actor():actor().actions[+idx];
+}
+function field(path,k,name,max=100000,min=0,step=1){
+  return `<label>${E(name)}<input type="number" data-field="${path}" data-key="${k}" min="${min}" max="${max}" step="${step}" value="${src(path)[k]}"></label>`;
+}
+function selectF(path,k,name,values,numeric=false){
+  return `<label>${name}<select data-field="${path}" data-key="${k}" ${numeric?"data-num":""}>${choices(values,src(path)[k])}</select></label>`;
+}
+const check=(path,k,name)=>`<label class="tick"><input type="checkbox" data-field="${path}" data-key="${k}" ${src(path)[k]?"checked":""}>${name}</label>`;
+const checked=(path,arr)=>`<div class="ticks">${arr.map(k=>`<label class="tick"><input type="checkbox" data-field="${path}" data-flag="${k}" ${src(path).flags.includes(k)?"checked":""}>${R.flags[k]}</label>`).join("")}</div>`;
+const fold=(id,title,body,open=false)=>`<details id="${id}" ${open?"open":""}><summary>${title}</summary><div class="fold">${body}</div></details>`;
+const edFlags="burnStart burn heat over hydro freeze acid volt armor slow otherDebuff low hurt fresh exposed enemyShield frigid ice stun enemyTile acidTile burnTile voltTile iceTile stationary negative defZero".split(" ");
+const myFlags="fast higher mark creed gear pierce summoned positive shield healthy half steady buffs burnUp waterUp insight charge clean full notFull empty applied touched priorBasic noHit allySkill first rapid third wet hasSpace priorShield guarded lessHP lowerStability strongDef brand trigger echo".split(" ");
+const ruleText=e=>E(({"party":"파티 ","others":"타 아군 ","summon":"소환물 ","both":"본체·소환물 "}[e.scope]||"")+R.stats[e.stat]+(e.value>=0?" +":"")+num(e.value)+(e.stat==="weak"?"":"%")+(e.when!=="always"?" · "+e.when.split("|").map(s=>s.split("+").map(t=>R.flags[t]).join(" & ")).join(" 또는 "):""));
+const describe=rules=>rules.filter(e=>e.value).map(e=>`<span class="rule">${ruleText(e)}</span>`).join("")||'<small>현재 직접 피해 보정 없음</small>';
+function repaint(){
+  const opened=new Map([...document.querySelectorAll("#main details")].map(t=>[t.id,t.open]));
+  const y=scrollY;render();
+  for(const [id,on] of opened)if($(id))$(id).open=on;
+  window.scrollTo(0,y);
+}
+function combatPage(partial=false){
+  if(!advanced)return quickPage();
+  const {team,enemy}=state;
+  const b=actor(),refs=B.keyIndex(book);
+  const result=B.compile(state,book).run(plans);
+  const line=Array.from({length:5},(_,i)=>{
+    const u=team[i],d=u&&C.data[u.id],g=result.results[i];
+    return btn(u?"member":"addDoll",u?`<span class="mini">0${i+1}　${weapon[d.type]} · ${EN[d.el]}</span><strong>${dn(u.id)}</strong><span>${num(g.subtotal)}　·　${g.g.count}/6 ${u.locked?"고정":""}</span>`:
+      `<span class="plus">＋</span>인형 추가`,i,"unit "+(u?(i===active?"selected":""):"vacant"));
+  }).join("");
+  const condition=`<p class="small">34기 티폰 Lv.60 · 대형 보스 1기 · 연소, 탁류, 경량탄, 표준탄 약점</p><div class="fields">
+    ${field("e","def","방어력",1000000)}${field("e","down","방어 감소 %",100,0,.1)}
+    ${selectF("e","circle","서클 레벨",B.circleLevels,true)}
+    ${selectF("e","flower","꽃봉오리 1~3중첩 %",["4 / 7 / 9","4 / 6 / 6","4 / 4 / 4"],true)}
+    </div><div class="ticks">${check("e","broken","안정 붕괴")}${check("e","aid","물리·연소 전선 지원")}${check("e","cover","근처 엄폐")}</div>
+    <p class="small">키와 무기의 방어 감소·무시는 자동으로 합산합니다. 동일 방어 감소는 큰 값만 적용합니다. 결과는 피해 계산 내역에서 확인하세요.</p>
+    ${fold("keyCompare","탁본 조건 자동 판정",`<p class="small">수치 판정을 켜면 해당 수동 체크보다 우선합니다. 샤이엔 키는 현재 체력의 절댓값을 비교합니다. 벡터 키는 턴 시작 시점의 연소 상태만 확인합니다.</p>
+    <div class="ticks">${check("e","compareMove","킬링 비전 · 이동력 비교")}${check("e","compareHP","사랑은 그리운 재회 · 체력 비교")}</div>
+    <div class="fields">${field("e","mobility","대상 이동력",200)}${field("e","currentHP","대상 현재 체력",33105606)}</div>${checked("e",["burnStart"])}`)}
+    ${fold("foe","대상 상태와 디버프",checked("e",edFlags.filter(k=>k!=="burnStart")))}
+    ${fold("ally","파티 추가 버프",`<p class="small">자동 반영되지 않은 버프만 입력하세요.</p><div class="fields">${["atk","dmg","cr","cd","ignore"].map(s=>field("e",s,R.stats[s]+" %",2000,s==="ignore"?0:-100,.1)).join("")}</div>`)}`;
+  const summary=`<div class="scorebox"><div class="between"><b>파티 기대 피해</b>${btn("source","계산 기준","","text")}</div>
+    <strong>${team.length?num(result.total):"—"}</strong>
+    ${team.map((u,i)=>`<div class="share"><b>${dn(u.id)}</b><i><em style="width:${result.total?result.results[i].subtotal/result.total*100:0}%"></em></i><span>${num(result.results[i].subtotal)}</span></div>`).join("")}
+    <p class="small">${team.length?"입력한 행동의 합계 · 전투 조건에 따른 추정치":"인형을 추가하면 행동별 피해를 합산합니다."}</p>
+    <div class="run">${team.length?btn("opt","파티 전체 최적화",0,"primary"):'<button disabled>파티 전체 최적화</button>'}${b?btn("opt","선택 인형만",b.id):""}</div>
+    ${b?btn("breakdown","피해 계산 내역 보기","","text"):""}</div>`;
+  const settings=`<section class="panel pad combat"><div class="between"><h2>전투 조건</h2>${btn("resetEnemy","초기화","","text")}</div>${condition}</section>`;
+  const markup=`<div class="combat">
+    <div class="between pagehead"><div><h1>상세 설정</h1>${btn("quick","← 세팅 추천으로","","text")}<p class="small">파티의 예상 총피해를 기준으로 성장 데이터를 배치합니다.</p></div>
+     <div class="row">${btn("partyLoad","편성 불러오기")}${btn("partySave","편성 저장")}${team.length?btn("teamClear","편성 비우기","","text"):""}</div></div>
+    <div class="roster">${line}</div>
+    <div class="arena"><div class="stack">
+      ${b?memberEditor(b,result.results[active],refs):settings}
+      ${b?`<section class="panel pad"><div class="between"><h2>성장 데이터 · ${result.results[active].g.count}/6 활성</h2>${btn("pick","슬롯 직접 편집",b.id,"text")}</div>
+      ${partList(b.id,plans)}<p class="small">다른 인형에 배치된 개체는 제외합니다. 현재 편성 밖의 배치도 리몰딩 탭에서 확인할 수 있습니다.</p></section>`:""}
+    </div><div class="stack"><section class="panel">${summary}</section>
+      ${b?settings:`<div class="panel pad"><h2>계산 전 확인</h2><p>인형을 추가하고 능력치, 무기, 키와 행동을 설정하세요. 공개 Lv.60 기본값은 실제 보유 패널과 다를 수 있습니다.</p>
+        <p>활성화할 조건과 공격 횟수를 지정한 뒤 최적화 결과를 비교하세요. 창을 닫기 전에 편성을 저장하면 모든 입력을 복원할 수 있습니다.</p>
+        ${btn("tab","공용키와 탁본 확인",5,"text")}</div>`}
+    </div></div><input type="file" id="partyFile" accept=".json" hidden></div>`;
+  if(partial){
+    const box=document.createElement("div");box.innerHTML=markup;
+    for(const css of [".roster",".panelstat",".scorebox",".passive"]){
+      const a=document.querySelector("#main "+css),n=box.querySelector(css);
+      if(a&&n)a.replaceWith(n);
+    }
+    for(const h of box.querySelectorAll("details[id] > summary")){
+      const v=$(h.parentElement.id);if(v)v.firstElementChild.textContent=h.textContent;
+    }
+    return;
+  }
+  $("main").innerHTML=markup;
+  $("partyFile").onchange=()=>importFile($("partyFile").files[0],true);
+}
+function partList(id,map){
+  const p=map.get(id)||B.empty(id);
+  return `<div class="loadout">${p.ids.map((uid,i)=>{const g=parts.get(uid);
+    return `<div>${mark(cores.get(id).allowed_slot_types[i])} <b>${i+1}. ${g?E(g.name):"빈 슬롯"}</b>${g?`<small>${growthText(g)}</small><small class="mono">${uid}</small>`:""}</div>`
+  }).join("")}</div>`;
+}
+function memberEditor(b,r,refs){
+  const d=C.data[b.id],p=plans.get(b.id)||B.empty(b.id);
+  const panel=r.initial;
+  const tabs=["능력치","무기·파츠","키 장착","행동 설정"];
+  return `<section class="panel pad"><div class="between"><div class="left"><h2>${dn(b.id)}</h2>${role(cores.get(b.id).role)}<small>돌파 ${dolls.get(b.id).fortification} · 코어 Lv.${p.level}</small></div>
+   <div class="row">${check("p","locked","배치 고정")}${btn("drop","편성 제외","","text")}</div></div>
+   <div class="panelstat">${[["공격",panel.atk],["체력",panel.hp],["방어",panel.def],["치명률",num(panel.cr)+"%"],["치명피해",num(panel.cd)+"%"]].map(([s,v])=>`<div><small>${s}</small><b>${v}</b></div>`).join("")}</div>
+   <div class="mininav">${tabs.map((v,i)=>btn("section",v,i,i===part?"on":"")).join("")}</div>
+   ${[baseEditor,weaponEditor,keysEditor,actionEditor][part](b,d,r,refs)}
+   ${r.remarks.map(t=>`<p class="warn">${E(t)}</p>`).join("")}
+  </section>`;
+}
+function baseEditor(b,d){
+  return `<div class="between"><h3>기초 수치</h3>${btn("restoreBase","공개 Lv.60 기본값","","text")}</div>
+  ${check("p","panel","장비·키 포함 최종 패널을 직접 입력")}
+  <p class="small">${b.panel?"무기·파츠·키의 패널 수치를 다시 더하지 않습니다. 조건부 패시브와 세트 효과는 적용합니다.":"무기·파츠·공용키를 빼고 입력합니다. 초기값은 공개 Lv.60 기본 스탯과 치명률 20%, 치명피해 120% 가정입니다. 호감도·뉴럴·코어 보너스는 직접 보정하세요."}</p>
+  <div class="fields">${field("p","pow","공격력",1000000,1)}${field("p","hp","최대 체력",1e7,1)}${field("p","def","방어력")}
+  ${field("p","crit","치명률 %",500,0,.1)}${field("p","cd","치명피해 %",2000,100,.1)}
+  ${b.panel?"":field("p","pct","공격 보너스 %",500,0,.1)+field("p","hpp","체력 보너스 %",500,0,.1)+field("p","defp","방어 보너스 %",500,0,.1)}</div>
+  ${fold("extraStats","인형별 전투 버프와 소환물",`<div class="fields">${["buffAtk","buffDmg","buffCr","buffCd","buffPen","summonRate","summonPow","summonCd"].map((k,i)=>field("p",k,["공격 %","피해 %","치명률 %","치명피해 %","방어 무시 %","소환물 계승 %","소환물 추가 공격","소환물 추가 치피 %"][i],1e5,i<4?-100:0,.1)).join("")}</div>
+    <p class="small">소환물은 지정한 비율로 초기 공격·체력·방어를 계승합니다. 본체의 리몰딩 효과는 소환물 대상 효과와 아군 효과만 전달합니다.</p>`)}
+  ${fold("frames","인형 상태와 발동 조건",`<div class="fields">${field("p","mobility","본체 이동력",200)}${field("p","petMobility","소환물 이동력",200)}${field("p","currentHP","현재 체력 (0은 초기 체력)",1e7)}</div>${checked("p",myFlags)}`)}
+  ${fold("skillRef","공개 기본 스킬 설명",d.actions.map(s=>`<h3>${E(s.n)}</h3><p>${E(s.info)}</p>`).join(""))}
+  <a class="small" target="_blank" rel="noopener" href="${E(d.stats_url)}">기본 능력치 출처 ↗</a>`;
+}
+function weaponEditor(b,d,r){
+  const usedW=new Set(state.team.filter(t=>t!==b).map(u=>u.weapon));
+  const usedA=new Set(state.team.filter(t=>t!==b).flatMap(u=>u.attachments));
+  const ws=inv.weapons.filter(w=>w.weapon_category_id===d.type&&!usedW.has(w.instance_id)).sort((a,b)=>b.level-a.level||b.rank_display-a.rank_display);
+  let html=`<label class="wide">${weapon[d.type]} 무기 선택<select id="arm">${option(0,"장착 안 함")+ws.map(w=>option(w.instance_id,w.name+" · Lv."+w.level+" · 재련 "+w.rank_display+" · #"+w.instance_id,b.weapon)).join("")}</select></label>`;
+  if(!b.weapon)return html+'<p class="small">선택한 인형에 맞는 보유 무기만 표시됩니다.</p>';
+  const w=B.weapons.get(b.weapon),info=C.weps[w.template_id];
+  const mounts=new Map(inv.attachments.filter(g=>g.weapon_category_id===d.type).map(g=>[g.mount_type_id,g.category.name]));
+  html+=`<p><b>${E(w.name)}</b>　${info.isHP?"체력":"공격"} ${w.level===60?info.pow:w.level===1?info.lv1:b.armBonus}　${E(info.sub||"")} ${E(info.pct||"")}</p><div class="passive">${describe(R.weaponEffects(w,b))}</div>
+    ${fold("weaponInfo","패시브 원문 · 재련 1 기준",`<p>${E(info.info)}</p><small>${E(info.mark)}</small><p class="small">위 자동 계산 수치는 보유 재련 단계 기준입니다. 별도 무기 특성은 체르노보그의 치명피해만 추가 적용합니다. 누락된 특성은 인형별 보정에 입력하세요.</p>`)}
+    <div class="fields">${w.level!==1&&w.level!==60?field("p","armBonus","현재 무기 공격력"):""}
+    ${field("p","stacks","패시브 중첩",20)}${field("p","previous","이번 턴 선행 공격",99)}${field("p","nearby","근처 아군 수",20)}
+    ${info.d===b.id?field("p","imprint","각인 충족 수 (각 2.5%)",2):""}</div>
+    ${checked("p",["trigger","pierce","brand"])}<p class="small">원문에 나온 조건을 만족한 경우에만 체크하세요. 관통 유지는 체르노보그의 본체 공격 이후 소환물에도 적용됩니다.</p>
+    <div class="between"><h3>무기 파츠</h3>${btn("unmod","파츠 해제","","text")}</div>`;
+  for(const [mount,name] of mounts){
+    const opts=inv.attachments.filter(g=>g.weapon_category_id===d.type&&g.mount_type_id===mount&&!usedA.has(g.instance_id)).sort((a,b)=>a.set_effect.name.localeCompare(b.set_effect.name,"ko"));
+    const g=opts.find(o=>b.attachments.includes(o.instance_id));
+    html+=`<label class="wide">${E(name)}<select data-mount="${mount}">${option(0,"장착 안 함")+opts.map(a=>option(a.instance_id,"#"+a.instance_id+" "+a.set_effect.name+" · "+a.name+" · "+attachText(a),g?.instance_id)).join("")}</select></label>
+      ${g?`<small>${attachText(g)}</small>`:""}`;
+  }
+  return html+`<p>${r.set?`<b class="focus">${E(r.set.name)} 발동</b> · ${E(r.set.description.replace(/<[^>]*>/g,""))}`:"같은 세트 파츠 3개를 장착하면 효과가 활성화됩니다."}</p>${r.set?.id===1?field("p","ultStacks","결전 추진 추가 중첩",4):""}`;
+}
+
+
+function keysEditor(b,d,r,refs){
+  const ownedElse=new Set(state.team.filter(x=>x!==b).flatMap(x=>x.common));
+  const used=new Set(b.common.map(k=>refs.byItem.get(k).k.skill_id));
+  const list=book.records.filter(k=>k.doll_id===b.id&&k.slot);
+  return `<div class="between"><h3>고유키 · ${b.fixed.length}/3</h3><small>보유 인형 · 6종 모두 해금</small></div>
+    ${list.map(k=>`<div class="keyline"><label class="tick"><input type="checkbox" data-fixed="${k.skill_id}" ${b.fixed.includes(k.skill_id)?"checked":!k.unlocked||b.fixed.length>=3?"disabled":""}>${keyLabel(k)} · ${E(k.name)}</label>
+        ${btn("keyDetail","상세",k.skill_id,"text")}</div>${b.fixed.includes(k.skill_id)?describe(k.effects):""}`).join("")}
+    <div class="between spacing"><h3>공용키 · ${b.common.length}/3</h3>${btn("toKeys","공용키 관리",b.id,"text")}</div>
+    ${b.common.map((id,i)=>{const {k,i:n}=refs.byItem.get(id);
+      return `<div class="keyline"><b>${dn(k.doll_id)} · ${E(k.name)} · ${n?"탁본 "+n:"원본"}</b>${btn("removeKey","해제",i,"text")}</div>${describe(k.effects)}`}).join("")}
+    ${b.common.length<3?`<label class="wide">장착 가능한 공용키<select id="commonKey">${option("","공용키 추가")+[...refs.byItem].filter(([uid,q])=>!ownedElse.has(uid)&&!used.has(q.k.skill_id)).map(([uid,q])=>option(uid,dolls.get(q.k.doll_id).name+" · "+q.k.name+" · "+(q.i?"탁본 "+q.i:"원본"))).join("")}</select></label>`:""}
+    <p class="small">같은 공용키는 인형마다 한 개만 장착할 수 있습니다. 다른 인형이 쓰는 개체는 후보에서 빠집니다.</p>
+    <div class="fields">${field("p","keyStacks","고유키 중첩 수",20)}</div>
+    ${checked("p",["creed","gear","mark","fast","higher","echo"])}<p class="small">특수 조건은 키 설명과 일치하는 행동에만 켜세요. 공격이 추가되는 키는 행동 설정에서 횟수를 직접 지정합니다.</p>`;
+}
+function actionEditor(b,d){
+  return `<div class="fields">${field("p","move","이동한 칸",100)}${field("p","phaseHits","협동용 선행 속성 타격 수",3)}${field("p","received","피격 횟수 · 눈에는 눈",999)}</div>
+    <p class="small">한 행은 조건이 같은 공격입니다. 피해 계수가 다르면 행을 나누세요. 스킬 프리셋은 기본형의 첫 공격만 사용하므로 돌파, 추가타와 지속 피해는 별도로 입력하세요.</p>
+    ${b.actions.map((a,i)=>{
+      const p="a."+i;
+      return fold("act"+i,`${i+1}. ${E(a.name)} · ${a.ratio}% × ${a.count}회 × ${a.targets}기`,`<div class="between">
+      <select data-preset="${i}" aria-label="기본 스킬에서 불러오기">${option("","기본 스킬 불러오기")+d.actions.map((s,j)=>s.ratio?option(j,s.n+" · "+s.ratio+"%"):"").join("")}</select>
+      <div>${btn("cloneAction","복제",i,"text")}${b.actions.length>1?btn("removeAction","삭제",i,"text"):""}</div></div>
+      <label class="wide">행동 이름<input data-field="${p}" data-key="name" maxlength="100" value="${E(a.name)}"></label>
+      <div class="fields">${selectF(p,"mode","공격 방식",B.modes)}${selectF(p,"el","피해 속성",Object.fromEntries(EN.slice(1).map((n,i)=>[i+1,n])),true)}
+      ${selectF(p,"scale","계수 기준",B.labels)}${field(p,"ratio","배율 %",10000,0,.1)}${field(p,"count","횟수",999)}${selectF(p,"rounds","탄종",B.rounds)}
+      ${field(p,"distance","거리 (칸)",200)}${field(p,"cover","추가 엄폐 적용 후 %",100,0,.1)}</div>
+      <div class="ticks">${[["aoe","범위 피해"],["fixed","고정 피해"],["canCrit","치명 가능"],["summon","실체 소환물"],["melee","근접"]].map(([k,n])=>check(p,k,n)).join("")}</div>
+      ${fold("flags"+i,"이 행동의 추가 조건",checked(p,["repeat",...myFlags,...edFlags]))}
+      ${fold("more"+i,"추가 피해와 행동별 보정",`<div class="fields">${["atk","dmg","cd","cr","ignore","down","extra"].map((s,j)=>field(p,s,["공격력 %","피해 %","치명피해 %","치명률 %","방어 무시 %","방어 감소 %","공격력 비례 고정 추가 %"][j],5000,j<4?-100:0,.1)).join("")}</div>`)}
+      `,i===0);
+    }).join("")}
+    <div class="row spacing">${btn("addAction","＋ 공격 추가")}${b.fixed.includes(10440906)?btn("supportAction","벡터 긴급 지원 추가"):""}</div>`;
+}
+const keyLabel=k=>k.slot?["","2-01","2-03","4-01","4-03","6-01","6-03"][k.slot]:"공용키";
+function keyPage(){
+  const common=B.commonBook(book).records;
+  const known=common.filter(k=>k.instances.length), extra=known.reduce((s,k)=>s+k.instances.length-1,0);
+  const order=[...dolls.values()].sort((a,b)=>isKey(b.doll_id)-isKey(a.doll_id)||byName(a,b));
+  $("main").innerHTML=`<div class="combat"><div class="between pagehead"><div><h1>공용키 보유 현황</h1>
+    <p class="small">등록 ${known.length} / ${common.length}종　·　원본 ${known.length}개　·　탁본 ${extra}개　·　장착 ${state.team.flatMap(b=>b.common).length}개</p></div>
+    <div class="row">${btn("keySave","공용키 JSON 저장")}${btn("keyLoad","공용키 JSON 불러오기","","primary")}</div></div>
+    <p class="small">공용키 원본과 탁본 모두 최대 진화입니다. 고유키는 보유 인형마다 6종 모두 해금됩니다.</p>
+    <div class="keygrid"><section class="panel pad">
+    <input type="search" id="keyQuery" placeholder="인형명, 키 이름, 스킬 ID" aria-label="키 검색">
+    <select id="keyFilter" aria-label="키 보유 필터">${choices({all:"전체 인형",copy:"탁본 보유",have:"공용키 등록",miss:"공용키 수량 미확인"},"all")}</select>
+    <div id="keyRoster"></div></section><section id="keyContent" class="panel pad"></section></div>
+    <input id="keyFile" type="file" accept=".json" hidden></div>`;
+  const list=()=>{
+    const q=$("keyQuery").value.toLowerCase().trim(),f=$("keyFilter").value;
+    const rows=order.filter(d=>{
+      const id=d.doll_id,ks=common.filter(k=>k.doll_id===id),n=ks[0].instances.length;
+      return [d.name,id,...ks.flatMap(k=>[k.name,k.skill_id])].join(" ").toLowerCase().includes(q)&&
+        (f==="all"||f==="copy"&&n>1||f==="have"&&n||f==="miss"&&!n);
+    });
+    if(rows.length&&!rows.some(d=>d.doll_id===keyOwner))keyOwner=rows[0].doll_id;
+    $("keyRoster").innerHTML=rows.map(d=>{
+      const n=common.find(k=>k.doll_id===d.doll_id).instances.length;
+      return btn("keyOwner",`<b>${E(d.name)}</b><span>${n>1?'<span class="focus">원본 + 탁본 '+(n-1)+'</span>':n?"원본 1":"미등록"}</span>`,d.doll_id,d.doll_id===keyOwner?"on":"");
+    }).join("")||"<p>검색 결과가 없습니다.</p>";
+    if(rows.length)keyContent();else $("keyContent").innerHTML="";
+  };
+  $("keyQuery").oninput=list;$("keyFilter").onchange=list;
+  $("keyRoster").onclick=e=>{const t=e.target.closest("button");if(t){keyOwner=+t.dataset.val;list()}};
+  $("keyFile").onchange=()=>importFile($("keyFile").files[0],false);list();
+}
+function keyContent(){
+  const c=book.records.find(k=>!k.slot&&k.doll_id===keyOwner);
+  $("keyContent").innerHTML=`<div class="between"><h2>${dn(keyOwner)} · ${E(c.name)}</h2>${btn("keyDetail","효과 상세·편집",c.skill_id)}</div>
+    <p class="small">공용키 #${c.skill_id}　·　${c.source==="reference"?"공개 자료":c.source==="edited"?"직접 수정":"가져옴"}</p>
+    ${describe(c.effects)}
+    <p class="small">기본 능력치를 포함해 3종 모두 5%로 적용합니다. 공격·치명피해·치명률을 우선하고 체력이나 방어가 고정된 키는 치명률 대신 해당 능력치를 유지합니다.</p>
+    <label class="wide">보유 수량<select id="copies" data-skill="${c.skill_id}">${["미등록","원본 1개","원본 + 탁본 1개","원본 + 탁본 2개","원본 + 탁본 3개"].map((v,i)=>option(i,v,c.instances.length)).join("")}</select></label>
+    ${c.instances.map((it,i)=>`<div class="keyline"><div><b>${i?"탁본 "+i:"원본"}　·　${E(dolls.get(state.team.find(t=>t.common.includes(it.id))?.id)?.name||"가상 미장착")}</b></div><span class="rule">최대 진화</span></div>`).join("")}
+    <p class="small">공용키 JSON은 스킬 ID 또는 인형 ID로 갱신합니다. 파일에 없는 키는 유지됩니다.</p>`;
+}
+function keyDialog(id){
+  const k=book.records.find(k=>k.skill_id===id);
+  modal(E(k.name),`<div class="combat"><div class="between"><span>${dn(k.doll_id)} · ${keyLabel(k)} · ${id}</span>
+  ${k.slot?"자동 해금":"최대 진화 · 능력치 3종 고정"}</div>
+  <p>${E(k.description)}</p>${describe(k.effects)}
+  <h3>${k.slot?"계산 규칙":"전투 효과 편집"}</h3><p class="small">퍼센트는 숫자 5를 5%로 해석합니다. 조건의 +는 모두 충족, |는 하나 이상 충족입니다. ${k.slot?"패널 보정은 본체에 항상 적용됩니다.":"최대 진화 능력치는 자동으로 적용됩니다."}</p>
+  <div id="rules" data-kind="${k.kind}"></div>
+  <div class="between">${btn("addRule","＋ 효과 추가")}${btn("applyKey","변경 적용",id,"primary")}</div>
+  <p class="small">직접 수정 시 이 키에 대한 공개 중첩 계산은 대체됩니다. 중첩을 반영한 최종 효과를 입력하세요.</p></div>`);
+  for(const e of k.effects)if(k.slot||!e.stat.startsWith("panel"))addRule(e);
+}
+function addRule(e=R.eff("dmg",0)){
+  const wrap=document.createElement("div");wrap.className="ruleedit";
+  const available=$("rules").dataset.kind==="common"?Object.fromEntries(Object.entries(R.stats).filter(([k])=>!k.startsWith("panel"))):R.stats;
+  wrap.innerHTML=`<select aria-label="효과">${choices(available,e.stat)}</select><input type="number" aria-label="효과 값" step=".1" value="${e.value}">
+    <select aria-label="범위">${choices(B.scopes,e.scope)}</select><select aria-label="조건">${e.when.includes("+")||e.when.includes("|")?option(e.when,e.when,e.when):""}${choices(R.flags,e.when)}</select>${btn("delRule","삭제","","text")}`;
+  wrap.dataset.group=e.group;$("rules").append(wrap);
+}
+
+
+function chooseDoll(){
+  modal("편성할 인형 선택",'<input type="search" id="dollFilter" aria-label="인형 검색" placeholder="인형명 또는 무기 분류"><div class="dollpick" id="available"></div>');
+  const update=()=>{
+    const q=$("dollFilter").value.trim().toLowerCase();
+    $("available").innerHTML=[...dolls.values()].filter(d=>!state.team.some(t=>t.id===d.doll_id)).sort(byName).map(d=>{
+      const id=d.doll_id,u=C.data[id];
+      return (d.name+weapon[u.type]+EN[u.el]).toLowerCase().includes(q)?
+        btn("join",`<b>${E(d.name)}</b><small>${weapon[u.type]} · ${EN[u.el]} · 코어 ${d.remolding_level}</small>`,id):"";
+    }).join("")||"<p>검색 결과가 없습니다.</p>";
+  };
+  update();$("dollFilter").oninput=update;$("dollFilter").focus();
+}
+function detailsPage(){
+  const out=B.compile(state,book).run(plans);
+  modal("피해 계산 내역",`<div class="combat"><h2>총 기대 피해 ${num(out.total)}</h2>
+    <p class="small">표시는 소수 첫째 자리까지 반올림합니다. 각 타격의 일반·치명 피해는 올림 후 가중합니다. 고정 피해와 치명 불가 공격은 치명률의 영향을 받지 않습니다.</p>
+    ${out.results.map((u,i)=>`<h3>${dn(u.id)} · ${num(u.subtotal)}</h3>
+    ${u.reflection?`<p>눈에는 눈 · 반사 피해 ${num(u.reflection)} (첫 본체 행동 스탯 기준)</p>`:""}
+    ${u.rows.map((r,j)=>{
+      const a=state.team[i].actions[j];
+      return fold("break"+i+"x"+j,E(r.name)+"　"+num(r.amount),`<p>${a.fixed?"고정 피해":EN[a.el]+" 피해"} · ${a.ratio}% × ${a.count}회 × ${a.targets}기</p>
+        <p>공격 ${r.atk}　체력 ${r.hp}　방어 ${r.def}　적 유효 방어 ${r.defense}<br>치명률 ${num(r.cr)}%　치명피해 ${num(r.cd)}%　약점 ${r.weak}개　피해 증가 ${num(r.agg.dmg)}%</p>
+        <p>일반 ${num(r.normal)}　치명 ${num(r.critical)}　기대 ${num(r.expected)}　고정 추가 ${r.bonus}</p>
+        <b>조건을 충족한 보정</b>${r.lines.filter(l=>!a.fixed||["atk","hp","def","convert","toHP","fixed"].includes(l.stat)).map(l=>`<div class="between ledger"><span>${E(l.name)}</span><span>${R.stats[l.stat]} ${l.value>=0?"+":""}${num(l.value)}${l.stat==="weak"?"":"%"}</span></div>`).join("")||"<p>추가 효과 없음</p>"}`,i===active&&j===0);
+    }).join("")}`).join("")}
+    <p class="small">피해를 내는 추가 행동과 인형별 특수 상태는 직접 설정합니다. 패널에 포함된 옵션과 치명률 상한을 초과한 부분은 중복 적용되지 않습니다.</p></div>`);
+}
+async function launchOpt(id){
+  const token=++job;
+  modal("성장 데이터 비교 중",'<p id="optStatus">사용 가능한 파츠를 확인하고 있습니다.</p><progress id="bar" max="100"></progress>');
+  try{
+    const res=await B.optimize(state,book,plans,id,async x=>{
+      if(job!==token||!$("dialog").open||!$("bar"))throw Error("취소");
+      $("bar").value=(x.seed*3+x.pass+0.5)/9*100;
+      $("optStatus").textContent=num(x.tested)+"개 후보 비교 · 최고 기대 피해 "+num(x.bestScore);
+      await new Promise(resolve=>setTimeout(resolve,5));
+      if(job!==token||!$("dialog").open||!$("bar"))throw Error("취소");
+    });
+    compare=res;
+    const old=res.before.total,now=res.after.total;
+    modal("최적화 결과 미리보기",`<div class="combat"><h2>${num(old)} → ${num(now)} <span class="focus">${old?"+"+((now/old-1)*100).toFixed(2)+"%":""}</span></h2>
+      <p class="small">${num(res.tested)}개 후보 평가 · 시작 배치 3개에서 교체와 교환을 반복한 결과입니다. 최댓값은 보장하지 않습니다.</p>
+      ${res.after.results.map((u,i)=>fold("rec"+i,dn(u.id)+"　"+num(res.before.results[i].subtotal)+" → "+num(u.subtotal)+"　·　"+res.changed[i]+"칸 변경",partList(u.id,res.next),i===active)).join("")}
+      <div class="between spacing">${btn("close","기존 배치 유지")}${btn("accept","결과 적용","","primary")}</div></div>`);
+  }catch(e){if(e.message!=="취소")modal("계산 조건 확인",E(e.message))}
+}
+function download(name,obj){
+  const url=URL.createObjectURL(new Blob([JSON.stringify(obj,null,2)],{type:"application/json"}));
+  const link=document.createElement("a");link.download=name;link.href=url;link.click();setTimeout(()=>URL.revokeObjectURL(url),1500);
+}
+function packageTeam(){
+  return {version:"gf2.party.2",captured_at:inv.captured_at,state,keys:book,plans:[...plans.values()]};
+}
+function readTeam(obj){
+  if(!["gf2.party.1","gf2.party.2"].includes(obj.version)||obj.captured_at!==inv.captured_at||!Array.isArray(obj.plans))throw Error("현재 보유 데이터와 맞는 편성 파일을 선택하세요.");
+  const p=new Map(),used=new Set();
+  for(const {id,level,ids,priority} of obj.plans){
+    if(p.has(id)||!(priority===0||skills.has(priority)))throw Error("배치 중복 또는 옵션 오류");
+    evaluate(id,level,ids,used);ids.filter(Boolean).forEach(u=>used.add(u));
+    p.set(id,{id,level,ids,priority});
+  }
+  const prior=obj.version==="gf2.party.1";
+  const rows=obj.keys?.records;
+  const k=B.importKeys(prior&&Array.isArray(rows)?rows.map(k=>k.kind==="common"&&!k.instances?.length?{...k,instances:undefined,unlocked:true}:k):obj.keys);
+  const s=obj.version==="gf2.party.1"?B.upgradeParty(obj.state):obj.state;
+  B.compile(s,k).run(p);
+  return {p,k,s};
+}
+async function importFile(file,party){
+  if(!file)return;
+  try{
+    if(file.size>8000000)throw Error("8 MB 이하의 JSON을 선택하세요.");
+    const raw=JSON.parse(await file.text());
+    if(party){
+      const {p,k,s}=readTeam(raw);
+      if(!confirm((raw.version==="gf2.party.1"?"이전 파일의 전투 조건은 흙먼지 단일 보스 기준으로 바뀌고 미등록 공용키에 원본 1개를 추가합니다. ":"")+"현재 편성, 키 현황, 가상 배치를 파일의 내용으로 바꿀까요?"))return;
+      plans=p;book=k;state=s;active=0;part=0;
+    }else{
+      const k=B.importCommon(raw,book);B.validate(state,k);
+      if(!confirm("일치하는 공용키의 정보만 갱신할까요? 기존 편성의 장착 정보는 유지됩니다."))return;
+      book=k;
+    }
+    render();notify("가져오기를 완료했습니다.");
+  }catch(e){notify("가져오기 실패 · "+e.message)}
+  finally{const el=$(party?"partyFile":"keyFile");if(el)el.value=""}
+}
+function updateBook(row){
+  const next=B.importKeys([row],book);
+  B.validate(state,next);book=next;
+  if($("dialog").open)$("dialog").close();
+  if(tab===5)$("keyFilter").onchange();else repaint();
+}
+function showError(e){
+  if($("dialog").open){
+    $("editError")?.remove();const m=document.createElement("p");m.id="editError";m.className="warn";m.textContent=e.message;$("dialog").querySelector(".content").append(m);m.scrollIntoView();
+  }else notify(e.message);
+}
+document.addEventListener("change",ev=>{
+  const t=ev.target,d=t.dataset,b=actor();
+  if(tab!==6&&tab!==5||t.type==="file")return;
+  const backup=structuredClone(state);
+  try{
+    if(t.id==="copies"){
+      const k=book.records.find(k=>k.skill_id===+d.skill);
+      const instances=Array.from({length:+t.value},(_,i)=>k.instances[i]||{id:"K"+k.doll_id+"-"+i});
+      if(instances.length<k.instances.length&&!confirm("공용키 보유 수량을 줄일까요?")){t.value=k.instances.length;return}
+      updateBook({skill_id:k.skill_id,instances});return;
+    }
+    if(d.field){
+      const obj=src(d.field);
+      if(d.flag)obj.flags=t.checked?[...new Set([...obj.flags,d.flag])]:obj.flags.filter(k=>k!==d.flag);
+      else if(t.type==="number"){
+        const val=Math.max(+t.min,Math.min(+t.max,+t.value));
+        obj[d.key]=t.step==="1"?Math.round(val):val;t.value=obj[d.key];
+      }else obj[d.key]=t.type==="checkbox"?t.checked:d.num!==undefined?+t.value:t.value;
+    }else if(t.id==="arm"){
+      b.weapon=+t.value;b.imprint=0;b.armBonus=0;b.stacks=0;if(!b.weapon)b.attachments=[];
+    }else if(d.mount){
+      b.attachments=b.attachments.filter(id=>B.mods.get(id).mount_type_id!==+d.mount);
+      if(+t.value)b.attachments.push(+t.value);
+    }else if(d.fixed){
+      if(t.checked)b.fixed.push(+d.fixed);else b.fixed=b.fixed.filter(k=>k!==+d.fixed);
+    }else if(t.id==="commonKey"&&t.value)b.common.push(t.value);
+    else if(d.preset!==undefined&&t.value!=="")b.actions[+d.preset]=B.action(b.id,+t.value);
+    else return;
+    B.validate(state,book);
+    if(advanced&&d.field&&(t.type==="number"||t.type==="text")){
+      combatPage(true);return;
+    }
+    repaint();
+  }catch(e){state=backup;repaint();showError(e)}
+});
+document.addEventListener("click",ev=>{
+  const t=ev.target.closest("button[data-act]");if(!t)return;
+  const val=t.dataset.val,v=+val,b=actor();
+  try{
+    switch(t.dataset.act){
+      case "quick":advanced=false;break;
+      case "advanced":advanced=true;part=v||0;break;
+      case "recommend":return runAdvice();
+      case "acceptAdvice":if(proposal){state=proposal.state;plans=proposal.plans;proposal=null;$("dialog").close();active=0;notify("추천을 가상 편성에 적용했습니다.")}break;
+      case "addDoll":return chooseDoll();
+      case "join":if(state.team.length>=5||state.team.some(t=>t.id===v))return;
+        state.team.push(advanced?B.member(v):Advisor.preset(v));active=state.team.length-1;part=0;if($("dialog").open)$("dialog").close();break;
+      case "member":active=v;break;
+      case "drop":state.team.splice(active,1);active=Math.max(0,active-1);break;
+      case "teamClear":if(confirm("전투 편성을 비울까요? 리몰딩 탭의 가상 배치는 유지됩니다.")){state.team=[];active=0;part=0}break;
+      case "section":part=v;break;
+      case "restoreBase":{
+        const q=B.member(b.id);
+        for(const k of ["pow","hp","def","crit","cd","pct","hpp","defp","panel"])b[k]=q[k];break;
+      }
+      case "unmod":b.attachments=[];break;
+      case "resetEnemy":state.enemy=B.foe();break;
+      case "removeKey":b.common.splice(v,1);break;
+      case "addAction":case "cloneAction":case "supportAction":{
+        if(b.actions.length>=20)return notify("행동은 20개까지 설정할 수 있습니다.");
+        const a=t.dataset.act==="cloneAction"?structuredClone(b.actions[v]):B.action(b.id);
+        if(t.dataset.act==="supportAction")Object.assign(a,{name:"긴급 지원",mode:"support",el:1,ratio:60});
+        b.actions.push(a);repaint();const row=$("act"+(b.actions.length-1));row.open=true;row.scrollIntoView({block:"nearest"});return;
+      }
+      case "removeAction":b.actions.splice(v,1);break;
+      case "toKeys":keyOwner=v;tab=5;render();window.scrollTo(0,0);return;
+      case "jumpKeys":advanced=true;active=state.team.findIndex(u=>u.id===v);part=2;tab=6;render();window.scrollTo(0,0);return;
+      case "keyDetail":return keyDialog(v);
+      case "addRule":return addRule();
+      case "delRule":return t.closest(".ruleedit").remove();
+      case "applyKey":{
+        const effects=[...document.querySelectorAll(".ruleedit")].map(row=>{
+          const [stat,amt,scope,when]=row.children;
+          return R.eff(stat.value,+amt.value,when.value,scope.value,row.dataset.group);
+        });
+        updateBook({skill_id:v,effects,source:"edited"});return;
+      }
+      case "breakdown":return detailsPage();
+      case "opt":return launchOpt(v);
+      case "accept":plans=compare.next;compare=null;$("dialog").close();notify("성장 데이터 배치를 적용했습니다.");break;
+      case "partySave":return download("리몰딩_전투편성.json",packageTeam());
+      case "partyLoad":return $("partyFile").click();
+      case "keySave":return download("소전2_공용키.json",B.commonBook(book));
+      case "keyLoad":return $("keyFile").click();
+      default:return;
+    }
+    repaint();
+  }catch(e){showError(e)}
+});
+render();
+
+</script>
+</body>
+</html>

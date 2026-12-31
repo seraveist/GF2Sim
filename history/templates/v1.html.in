@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>리몰딩 연구실 · 소녀전선2 망명</title>
+<style>
+:root{--ink:#172d42;--muted:#54697c;--blue:#1857c6;--line:#d9e1ea;--bg:#eff3f7;--mono:Consolas,"SFMono-Regular",monospace;--shadow:0 2px 5px #102a4210}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 "Segoe UI","Malgun Gothic","Apple SD Gothic Neo",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+button,select,input{color:inherit;font:inherit;border:1px solid #cbd6e1;border-radius:7px;background:white;padding:8px 12px;min-height:39px;max-width:100%}
+button,select{cursor:pointer}
+button{font-weight:600;transition:background-color .16s,border-color .16s}
+button:hover,select:hover{border-color:#7f9bb5;background-color:#f1f6fc}
+button:disabled{opacity:.6;cursor:default}
+:focus-visible{outline:3px solid #ee9e31;outline-offset:2px}
+button.primary{color:white;background:var(--blue);border-color:var(--blue)}
+button.primary:hover{background:#113e99}
+button.text{color:var(--blue);background:transparent;border:0;min-height:30px;padding:4px 6px}
+button.text:hover{text-decoration:underline}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,b,strong{letter-spacing:-.035em}
+h1{font-size:25px}
+h2{font-size:18px}
+h3{font-size:16px}
+small,.small{font-size:12px;color:var(--muted)}
+.mono,.num{font:600 13px var(--mono);letter-spacing:0}
+.mono{font-weight:400}
+.row,.between,.left,.actions,.mini,.chips,.filters,.tabbar,nav,.title,.brand,.blocklabel{display:flex;align-items:center;gap:10px}
+.between{justify-content:space-between}
+.row,.between,.chips,.filters,.actions{flex-wrap:wrap}
+.left{min-width:0}
+.actions{align-items:end}
+.wrap{width:min(1360px,96%);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line)}
+.tabbar{min-height:68px;gap:clamp(15px,3vw,48px)}
+.brand{font-weight:800;font-size:19px;letter-spacing:-.06em;line-height:1.12;white-space:nowrap}
+.brand small{display:block;font:600 10px var(--mono);letter-spacing:.08em;margin-top:5px}
+nav{align-self:stretch;gap:5px}
+nav button{border:0;border-radius:0;background:none;height:100%;padding:0 clamp(7px,1vw,17px);color:var(--muted);border-bottom:3px solid transparent;white-space:nowrap}
+nav button.on{color:var(--blue);border-bottom-color:var(--blue)}
+nav .num{font-size:12px;margin-left:4px;color:#62758d}
+.source{margin-left:auto;font-size:12px;white-space:nowrap}
+main{padding:18px 0 12px}
+.chips{gap:6px;color:var(--muted);font-size:13px}
+.chips button{padding:4px 10px;min-height:30px;border-radius:18px;font-size:13px;color:var(--ink)}
+.chips button.on{color:#124bac;background:#e0ebff;border-color:#95b4ef}
+.chips .sep{height:16px;width:1px;background:#bdc9d5;margin:0 5px}
+.toolbar{margin:16px 0;gap:12px;align-items:end}
+.toolbar label,.filters label{display:grid;gap:4px;font-size:12px;font-weight:600;color:var(--muted)}
+.toolbar select,.filters select,.toolbar input,.filters input{font-size:14px;color:var(--ink);font-weight:500;height:40px}
+#who{font-weight:700;font-size:20px;padding:2px 8px;color:var(--ink);width:218px}
+#level{width:82px;font:600 17px var(--mono)}
+#priority{width:184px}
+.focus{color:var(--blue);font-weight:650}
+.grid{display:grid;grid-template-columns:minmax(0,1.66fr) minmax(380px,1fr);gap:16px}
+.panel{background:white;border:1px solid var(--line);border-radius:13px;overflow:hidden;box-shadow:var(--shadow);min-width:0}
+.pad{padding:18px 20px}
+.title{justify-content:space-between;gap:8px;flex-wrap:wrap;padding:16px 19px}
+.title small{font-weight:400}
+.t1{--tone:#1670bd;--light:#72c0ff;--pale:#e8f4ff}
+.t2{--tone:#7b44b9;--light:#cba3ff;--pale:#f3ebff}
+.t3{--tone:#087958;--light:#65e1bc;--pale:#dff7ef}
+.t4{--tone:#bc3649;--light:#ff8695;--pale:#ffebef}
+.badge{font-size:12px;color:var(--tone,var(--muted));background:var(--pale,#edf2f7);border-radius:5px;padding:3px 7px;font-weight:650;white-space:nowrap}
+.dot{display:inline-block;width:8px;height:8px;border-radius:2px;transform:rotate(45deg);margin:0 4px 1px 2px;background:var(--tone)}
+.lab{display:flex;flex-direction:column}
+.diagram{background:radial-gradient(circle,#627e953f 1px,transparent 1px) 0 0/19px 19px,radial-gradient(ellipse at 50% 45%,#25465e,#142c40 66%,#112538);color:white;display:grid;grid-template-columns:36% 28% 36%;grid-template-rows:repeat(3,1fr);row-gap:12px;position:relative;flex:1;padding:20px;min-height:352px}
+.slot{display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:6px;text-align:left;border:1px solid #547089;border-left:3px solid var(--light);color:#f9fcff;background:#243d52eb;padding:11px 13px;position:relative;z-index:1;line-height:1.45;border-radius:7px;min-width:0}
+.slot:hover{background:#314f68;border-color:var(--light)}
+.slot .between{font:600 12px var(--mono);color:var(--light);gap:3px}
+.slot .name{font-weight:700;font-size:15px}
+.slot .opts{font-weight:400;font-size:12px;color:#daE7F3}
+.slot.empty{border-style:dashed;background:#10213177}
+.slot.empty:hover{background:#2d485e}
+.slot .pin{color:#ffe79e}
+.hub{grid-column:2;grid-row:1/4;display:flex;position:relative;align-items:center;justify-content:center}
+.hub svg{width:100%;height:100%;position:absolute;overflow:visible}
+.center{text-align:center;z-index:1;pointer-events:none}
+.center small{color:#c5dbed;font-size:12px}
+.center strong{display:block;font:700 clamp(22px,2.2vw,33px)/1.3 var(--mono);letter-spacing:-.06em}
+.center b{font-size:13px}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:14px 19px 16px}
+.metric .between{gap:4px}
+.metric b{color:var(--tone);font-size:13px}
+.metric strong{font:700 20px var(--mono)}
+.meter{height:5px;background:#e6edf4;margin-top:6px;border-radius:2px;overflow:hidden}
+.meter i{display:block;width:var(--fill);height:100%;background:var(--tone)}
+.note{font-size:12px;color:var(--muted);padding:0 19px 15px}
+.milestones{display:flex;flex-direction:column}
+.step{padding:10px 17px;border-top:1px solid #e4eaf0;display:flex;gap:10px;align-items:flex-start;flex:1}
+.step .info{flex:1;min-width:0}
+.step .between{gap:4px;line-height:1.45}
+.step p{color:#42576c;font-size:13px;line-height:1.5;margin-top:4px}
+.check{width:22px;height:22px;display:grid;place-content:center;background:#eaf0f6;color:var(--muted);border-radius:50%;flex:none;font:600 12px var(--mono)}
+.good{background:#def6ee;color:#076d52}
+.mini{gap:5px}
+.mini span{font:600 12px var(--mono);color:var(--tone);background:var(--pale);padding:3px 6px;border-radius:4px;white-space:nowrap}
+.mini .missing{outline:1px dashed currentColor;outline-offset:-1px}
+.miss{color:#9a5315;font-weight:600}
+.results{margin-top:16px}
+.effects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px;padding:0 20px 14px}
+.effect{padding:12px 0;border-top:1px solid #e3eaf1}
+.effect p{font-size:13px;color:var(--muted);margin-top:3px}
+footer{font-size:12px;color:var(--muted);padding:5px 0 24px}
+.filters{align-items:end;margin:20px 0 15px}
+.filters label:first-child{flex:1;min-width:200px}
+.scroll{overflow:auto;max-height:calc(100vh - 290px);min-height:220px}
+table{border-collapse:separate;border-spacing:0;text-align:left;width:100%;font-size:13px}
+td,th{padding:12px 15px;border-bottom:1px solid #e1e8ee}
+thead th{position:sticky;top:0;z-index:2;background:#e5ecf3;color:#375065;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#f5f9fd}
+td b{font-size:14px}
+.nowrap{white-space:nowrap}
+td .mono{font-size:12px;color:var(--muted)}
+td small{display:block}
+.tagline{font-size:13px;line-height:1.8}
+.emptymsg{text-align:center;padding:35px;color:var(--muted)}
+dialog{color:var(--ink);width:min(700px,95vw);padding:0;border:none;border-radius:14px;box-shadow:0 12px 80px #071b3655;max-height:90vh;overflow:auto}
+dialog::backdrop{background:#1525378c}
+.modalHead{position:sticky;top:0;z-index:4;background:white;border-bottom:1px solid var(--line);padding:15px 20px}
+.modalHead button{min-height:32px;padding:4px 10px}
+.content{padding:18px 20px}
+.content p,.content ul{margin:6px 0 15px}
+.content ul{padding-left:19px}
+.content h3{margin-top:12px}
+.content h3:first-child{margin:0}
+.content input[type=search]{width:100%;margin:12px 0}
+.candidate{display:block;width:100%;text-align:left;margin:7px 0;padding:11px 13px}
+.candidate.selected{border-color:var(--blue);background:#eff6ff}
+.candidate p{margin:4px 0 0;font-weight:400;font-size:13px}
+#toast{position:fixed;z-index:12;bottom:20px;left:50%;transform:translateX(-50%);width:max-content;max-width:94%;background:#172d42;color:white;padding:12px 19px;box-shadow:var(--shadow);border-radius:9px}
+#toast:empty{display:none}
+.spacing{margin-top:14px}
+#saved button{font-size:13px}
+a{color:var(--blue)}
+@media(max-width:1120px){
+.grid{grid-template-columns:minmax(0,1.45fr) minmax(340px,1fr);gap:12px}
+.tabbar{gap:13px}.diagram{padding:14px;row-gap:9px;grid-template-columns:37% 26% 37%}.slot{padding:9px}
+.effects{grid-template-columns:repeat(2,minmax(0,1fr))}
+.metrics{gap:12px}.metrics .dot{display:none}
+}
+@media(max-width:950px){
+.tabbar{flex-wrap:wrap;padding:12px 0 0;gap:8px}
+nav{order:3;width:100%;height:44px;overflow:auto;gap:4px}
+nav button{padding:0 14px}
+.grid{grid-template-columns:1fr}
+.diagram{grid-template-columns:36% 28% 36%;padding:20px}
+.center strong{font-size:27px}
+.slot{padding:13px}
+.metrics .dot{display:inline-block}
+}
+@media(max-width:640px){
+.wrap{width:94%}.brand{font-size:17px}.source{font-size:11px;padding:5px 7px;min-height:34px}
+nav{gap:0;justify-content:space-between}nav button{padding:0 3px;font-size:clamp(11px,3.25vw,14px);letter-spacing:-.04em}
+nav .num{display:none}
+main{padding-top:12px}.toolbar{margin:10px 0 14px}
+.actions{gap:7px}#who{width:176px;font-size:17px}#level{width:74px}#priority{width:148px}
+.chips{font-size:12px}.chips button{font-size:12px}
+.diagram{grid-template-columns:1fr 1fr;grid-template-rows:auto repeat(3,1fr);gap:8px;padding:12px}
+.hub{grid-row:1;grid-column:1/3;height:73px}
+.hub svg{display:none}.center strong{font-size:23px}.slot{grid-column:auto!important;grid-row:auto!important;padding:9px}
+.slot .name{font-size:13px}.slot .opts{font-size:11px}
+.slot .between{font-size:11px}
+.title{padding:14px}.metrics{gap:8px;padding:14px}.metric b{font-size:12px}.metric strong{font-size:17px}
+.metrics .dot{display:none}
+.effects{grid-template-columns:1fr;padding:0 14px 10px}.step{padding:10px 12px;gap:6px}
+.metric .between{flex-direction:column;align-items:start}.note{padding:0 14px 14px}
+.pad{padding:13px}.content{padding:14px}h1{font-size:22px}h2{font-size:17px}
+.filters{margin:12px 0;gap:6px}.filters label:first-child{min-width:100%}
+.scroll{max-height:65vh}table{min-width:650px}td,th{padding:10px}
+.filters label{max-width:100%}.title small{font-size:11px}
+.slot .opts{word-break:normal}.meter{min-width:24px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap tabbar">
+<div class="brand"><svg width="39" height="42" viewBox="0 0 40 44" aria-hidden="true"><path fill="#173c65" d="M20 0 39 11V33L20 44 1 33V11Z"/><path d="m6 13 14 8 14-8M20 21v17" fill="none" stroke="#97d3ff" stroke-width="2"/><path d="m20 5 10 6-10 6-10-6Z" fill="#fff"/><path d="m24 24 10-6v12l-10 6Z" fill="#65e1bc"/></svg><div>리몰딩 연구실<small>소녀전선2 망명</small></div></div>
+<nav id="tabs" aria-label="조회 메뉴"></nav>
+<button class="source" data-act="source">자료 기준 · 2026.12.26</button>
+</div></header>
+<main class="wrap" id="main"></main>
+<footer class="wrap between"><span>보유 목록 2026.12.26　/　코어 규칙 2026.11.02　/　현재 장착 정보 미수집</span><button class="text" data-act="source">출처와 계산 방식</button></footer>
+<dialog id="dialog" aria-labelledby="dialogTitle"></dialog>
+<div role="status" id="toast"></div>
+<script type="application/json" id="db">/*data*/</script>
+<script>
+"use strict";
+function createSimulator(db, growth = db.inventory.growth_data) {
+  const keyed = (rows,key) => new Map(rows.map(r => [r[key],r]));
+  const parts = keyed(growth,"instance_id");
+  const skills = keyed(db.inventory.growth_skill_definitions,"skill_group_id");
+  const cores = keyed(db.remolding.cores,"doll_id");
+  const dolls = keyed(db.inventory.dolls,"doll_id");
+  const types = [1,2,3,4];
+  const blank = () => Array(6).fill(null);
+  function evaluate(id,level,ids,blocked = new Set()) {
+    const c=cores.get(id);
+    if (!c || !Number.isInteger(level) || level<1 || level>60 || !Array.isArray(ids) || ids.length!==6)
+      throw Error("인형이나 코어 레벨, 슬롯 수를 확인하세요.");
+    const seen = new Set(), sums = {}, points={1:0,2:0,3:0,4:0};
+    ids.forEach((uid,i) => {
+      if (uid === null) return;
+      const g=parts.get(uid);
+      if (!g || g.slot_type!==c.allowed_slot_types[i]) throw Error("슬롯에 맞지 않는 성장 데이터입니다.");
+      if (seen.has(uid) || blocked.has(uid)) throw Error("이미 배치한 성장 데이터입니다.");
+      seen.add(uid);
+      for (const o of g.options) {
+        const k=o.skill_group_id;
+        sums[k]=(sums[k]||0)+o.level;
+        points[skills.get(k).point_type]+=o.level;
+      }
+    });
+    const active=c.milestones.map(m=>m.required_core_level<=level &&
+      types.every(t=>points[t]>=m.required_points[t]));
+    const effects=Object.entries(sums).map(([key,raw])=>{
+      const s=skills.get(+key);
+      const effective=Math.min(s.maximum_level,raw);
+      return {id:+key, name:s.name, type:s.point_type, raw, effective, max:s.maximum_level,
+              description:s.levels[effective-1].description_plain};
+    });
+    return {points, active, count:active.filter(Boolean).length, effects};
+  }
+
+  // 0/1 knapsack within each slot type. Only points up to the highest reachable
+  // threshold affect milestones. Equal capped states keep the larger raw total.
+  function solve(id,level,priority=0,blocked=new Set(),fixed=blank()) {
+    const c=cores.get(id), base=evaluate(id,level,fixed,blocked);
+    if (priority && !skills.has(priority)) throw Error("옵션을 확인하세요.");
+    const gates=c.milestones.filter(m=>m.required_core_level<=level);
+    const cap=types.map(t=>Math.max(...gates.map(m=>m.required_points[t])));
+    cap.push(skills.get(priority)?.maximum_level || 0);
+    const start=types.map(t=>Math.min(cap[t-1],base.points[t]));
+    start.push(base.effects.find(e=>e.id===priority)?.effective||0);
+    const code=v=>(((v[0]*37+v[1])*37+v[2])*37+v[3])*37+v[4];
+    const sums={};
+    for(const e of base.effects) sums[e.id]=e.raw;
+    let states=new Map([[code(start),{v:start,total:0,prev:null,loss:0,levels:{...sums}}]]);
+    const needed=c.allowed_slot_types.filter((_,i)=>fixed[i]===null);
+    for (const t of new Set(needed)) {
+      const n=needed.filter(x=>x===t).length;
+      const dp=[states,...Array.from({length:n},()=>new Map())];
+      const candidates=growth.filter(g=>g.slot_type===t && !blocked.has(g.instance_id) && !fixed.includes(g.instance_id));
+      if (candidates.length<n) throw Error("사용 가능한 성장 데이터가 부족합니다. 다른 인형의 가상 배치를 비워 주세요.");
+      for (const g of candidates) {
+        const p=types.map(k=>g.point_contributions[k]);
+        p.push(g.options.reduce((a,o)=>a+(o.skill_group_id===priority?o.level:0),0));
+        for (let i=n;i>0;i--) {
+          for (const prev of dp[i-1].values()) {
+            const v=prev.v.map((x,k)=>Math.min(x+p[k],cap[k]));
+            const key=code(v), total=prev.total+g.point_cost;
+            const old=dp[i].get(key);
+            if (old && old.total>total) continue;
+            // Local tie-break only. Never trade away a stage or priority level.
+            let loss=prev.loss;
+            for (const o of g.options) {
+              const room=Math.max(0,o.maximum_effective_level-(prev.levels[o.skill_group_id]||0));
+              loss+=Math.max(0,o.level-room);
+            }
+            if (old && old.total===total && old.loss<=loss) continue;
+            const levels={...prev.levels};
+            for (const o of g.options) levels[o.skill_group_id]=(levels[o.skill_group_id]||0)+o.level;
+            dp[i].set(key,{v,total,prev,part:g,levels,loss});
+          }
+        }
+      }
+      states=dp[n];
+    }
+    let best, score=-1;
+    for (const s of states.values()) {
+      const active=gates.filter(m=>types.every(t=>s.v[t-1]>=m.required_points[t])).length;
+      const rank=(active*37+s.v[4])*37+s.total;
+      if (rank>score || rank===score && s.loss<best.loss) {best=s;score=rank}
+    }
+    const ids=fixed.slice();
+    for (let s=best;s.part;s=s.prev) {
+      const k=c.allowed_slot_types.findIndex((t,i)=>t===s.part.slot_type && ids[i]===null);
+      ids[k]=s.part.instance_id;
+    }
+    evaluate(id,level,ids,blocked);
+    return ids;
+  }
+  function examples() {
+    const plans=[], blocked=new Set();
+    const priorities={1079:24004,1044:23001,1070:24006};
+    for (const {doll_id:id} of db.account_keys.imprinted_dolls) {
+      const level=dolls.get(id).remolding_level;
+      const priority=priorities[id]||0;
+      const ids=solve(id,level,priority,blocked);
+      plans.push({id,level,priority,ids});
+      ids.forEach(x=>blocked.add(x));
+    }
+    return plans;
+  }
+  return {parts,skills,cores,dolls,types,blank,evaluate,solve,examples};
+}
+if (typeof module!=="undefined") module.exports=createSimulator;
+
+</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const db=JSON.parse($("db").textContent), inv=db.inventory, sim=createSimulator(db);
+const {parts,skills,cores,dolls,types,blank,evaluate,solve}=sim;
+const imprints=db.account_keys.imprinted_dolls;
+const roles=["",...db.remolding.roles.map(r=>r.name)], weapon=db.weapon_categories;
+const tabs=["시뮬레이터","인형","무기","무기 파츠","성장 데이터"];
+const lists=[[],inv.dolls,inv.weapons,inv.attachments,inv.growth_data];
+const planMap=plans=>new Map(plans.map(p=>[p.id,p]));
+let plans=planMap(sim.examples()), current=imprints[0].doll_id, tab=0, timer;
+const E=v=>String(v).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
+const option=(v,label,sel)=>`<option value="${E(v)}" ${String(v)===String(sel)?"selected":""}>${E(label)}</option>`;
+const btn=(act,label,val="",cls="")=>`<button class="${cls}" data-act="${act}" data-val="${E(val)}">${label}</button>`;
+const role=t=>`<span class="badge t${t}">${roles[t]}</span>`;
+const mark=t=>`<i class="dot t${t}"></i>`;
+const byName=(a,b)=>a.name.localeCompare(b.name,"ko");
+const owned=()=>[...plans.values()].filter(p=>p.ids.some(Boolean));
+const taken=(except)=>new Map(owned().filter(p=>p.id!==except).flatMap(p=>p.ids.filter(Boolean).map(uid=>[uid,p.id])));
+const points=(vals,available)=>`<span class="mini">${types.filter(t=>vals[t]).map(t=>`<span class="t${t} ${available&&available[t]<vals[t]?"missing":""}" title="${roles[t]} ${vals[t]}">◆ ${vals[t]}</span>`).join("")}</span>`;
+const growthText=g=>g.options.map(o=>E(o.name)+" "+o.level).join(" · ");
+const attachText=g=>g.options.map(o=>E(o.label)+" "+o.value+(o.unit==="%"?"%":"")).join("　");
+const isKey=id=>imprints.some(k=>k.doll_id===id);
+function notify(msg){
+  $("toast").textContent=msg; clearTimeout(timer);
+  timer=setTimeout(()=>$("toast").textContent="",3200);
+}
+function modal(title,body) {
+  const el=$("dialog");
+  el.innerHTML=`<div class="between modalHead"><h2 id="dialogTitle">${title}</h2>${btn("close","닫기")}</div><div class="content">${body}</div>`;
+  if(!el.open)el.showModal();
+  el.scrollTop=0;
+}
+function plan(){
+  if(!plans.has(current))plans.set(current,{id:current,level:dolls.get(current).remolding_level,priority:0,ids:blank()});
+  return plans.get(current);
+}
+function drawHub(c,x,p) {
+  const lit=x.active;
+  const spokes=c.allowed_slot_types.map((t,i)=>{
+    const left=i<3,y=[-104,0,104][i%3];
+    return `<path class="t${t}" d="M${left?-48:48} ${y*.36} L${left?-77:77} ${y} H${left?-111:111}" stroke="var(--light)" opacity="${p.ids[i] ? .8 : .2}" fill="none" stroke-width="1.5"/>`;
+  }).join("");
+  const arcs=lit.map((on,i)=>`<circle r="75" fill="none" stroke="${on?"#7be6c4":"#516b81"}" stroke-width="6" stroke-dasharray="71.4 400" transform="rotate(${i*60-87})"/>`).join("");
+  return `<div class="hub"><svg viewBox="-110 -160 220 320" aria-hidden="true">${spokes}<circle r="89" fill="#16344c" stroke="#6d8ca2" stroke-dasharray="1 5"/><circle r="66" fill="#102b42" stroke="#436178"/>${arcs}</svg><div class="center"><small>현상 이미지</small><strong>${x.count} / 6</strong><b>Lv.${p.level}</b></div></div>`;
+}
+function simulator() {
+  const d=dolls.get(current), c=cores.get(current), p=plan();
+  const x=evaluate(current,p.level,p.ids), cap=c.milestones.filter(m=>m.required_core_level<=p.level).at(-1);
+  const slotHtml=[0,3,1,4,2,5].map(i=>{
+    const t=c.allowed_slot_types[i], g=parts.get(p.ids[i]);
+    return `<button style="grid-row:${i%3+1};grid-column:${i<3?1:3}" class="slot t${t} ${g?"":"empty"}" data-act="slot" data-val="${i}" title="${g?E(g.instance_id):"선택"}">
+      <span class="between"><span>0${i+1}　${roles[t]}</span><span>${g?g.point_cost+" pt":"＋"}</span></span>
+      <span class="name">${g?E(g.name):"성장 데이터 선택"}</span>
+      <span class="opts">${g?growthText(g):"이 슬롯에 배치"}</span></button>`;
+  }).join("");
+  const steps=c.milestones.map((m,i)=>{
+    const met=x.active[i], lock=m.required_core_level>p.level;
+    const need=types.filter(t=>m.required_points[t]>x.points[t]).map(t=>roles[t]+" "+(m.required_points[t]-x.points[t]));
+    return `<div class="step"><span aria-label="${met?"활성":"비활성"}" class="check ${met?"good":""}">${met?"✓":i+1}</span>
+      <div class="info"><div class="between"><div><b>${E(m.name)}</b>　<small class="${lock?"miss":""}">Lv.${m.required_core_level}${lock?" 필요":""}</small></div>${points(m.required_points,x.points)}</div>
+      <p>${E(m.description_plain)}</p>${need.length?`<small class="miss">${need.join(" · ")} 부족</small>`:""}</div></div>`;
+  }).join("");
+  const metrics=types.map(t=>`<div class="metric t${t}"><div class="between"><b>${mark(t)} ${roles[t]}</b><div><strong>${x.points[t]}</strong><small> / ${cap.required_points[t]}</small></div></div>
+    <div class="meter"><i style="--fill:${cap.required_points[t]?Math.min(100,x.points[t]/cap.required_points[t]*100):0}%"></i></div></div>`).join("");
+  const effects=x.effects.sort((a,b)=>(b.id===p.priority)-(a.id===p.priority)||a.type-b.type||a.id-b.id).map(e=>`<div class="effect">
+    <div class="between"><b>${mark(e.type)} ${E(e.name)}${e.id===p.priority?' <small class="focus">우선</small>':""}</b><span>${e.raw>e.max?`<small class="miss">합계 ${e.raw} → </small>`:""}<b class="num">Lv.${e.effective}</b> <small>/ ${e.max}</small></span></div>
+    <p>${E(e.description)}</p></div>`).join("");
+  const sorted=[...dolls.values()].sort(byName);
+  const choices=types.map(t=>`<optgroup label="${roles[t]}">${[...skills.values()].filter(s=>s.point_type===t).sort(byName).map(s=>option(s.skill_group_id,s.name,p.priority)).join("")}</optgroup>`).join("");
+  $("main").innerHTML=`
+    <div class="between">
+    <div class="chips"><span class="focus">고유키 전체 해금</span><span class="sep"></span>탁본 ${imprints.map(k=>btn("pick",E(k.name),k.doll_id,k.doll_id===current?"on":"")).join("")}</div>
+    <span class="small">가상 배치 · 실제 장착 상태는 수집되지 않았습니다.</span></div>
+    <div class="between toolbar">
+     <div class="actions"><label>인형 선택<select id="who">${sorted.map(d=>option(d.doll_id,d.name,current)).join("")}</select></label>
+     <label>코어 레벨<input type="number" id="level" min="1" max="60" value="${p.level}"></label>
+     ${btn("levelReset","보유 Lv."+d.remolding_level,"","text")}</div>
+     <div class="actions"><label>자동 배치 우선 옵션<select id="priority">${option(0,"지정 안 함",p.priority)+choices}</select></label>
+     ${btn("solve","자동 배치","","primary")}${btn("clear","비우기")}</div>
+    </div>
+    <div class="grid">
+     <section class="panel lab">
+      <div class="title"><div class="left"><h2>${E(d.name)}</h2>${role(c.role)}<small>돌파 ${d.fortification}${isKey(current)?" · 탁본":""}</small></div>
+      <small>슬롯을 눌러 파츠 교체</small></div>
+      <div class="diagram">${drawHub(c,x,p)}${slotHtml}</div>
+      <div class="metrics">${metrics}</div>
+      <div class="note">현상 인자 합계 / Lv.${cap.required_core_level} ${cap.name} 요구량　·　${c.match==="catalog_name"?"11월 규칙표에서 이름으로 연결":"11월 장착 기록과 코어 규칙 일치"}</div>
+     </section>
+     <section class="panel milestones"><div class="title"><h2>현상 이미지 <span class="focus num">${x.count}/6</span></h2><small>단계별 요구 인자</small></div>${steps}</section>
+    </div>
+    <section class="panel results" id="saved"><div class="pad"><div class="between"><h2>가상 배치 <span class="num">${owned().length}기 · ${taken().size}개 사용</span></h2>
+      <div class="row">${btn("example","탁본 3기 예시","","text")}${btn("reset","전체 비우기","","text")}${btn("import","불러오기")}${btn("export","배치 저장")}</div></div>
+      <div class="chips">${owned().map(s=>btn("pick",E(dolls.get(s.id).name)+" "+evaluate(s.id,s.level,s.ids).count+"/6",s.id,current===s.id?"on":"")).join("")}</div>
+      <p class="small spacing">다른 인형에 배치한 파츠는 중복 사용할 수 없습니다. 배치를 유지하려면 창을 닫기 전에 파일로 저장하세요.</p>
+    </div></section>
+    <section class="panel results"><div class="title"><h2>적용 옵션 <span class="num">${x.effects.length}</span></h2><small>같은 옵션은 합산 후 상한 적용 · 인자 합계에는 상한 없음</small></div>
+    ${effects?`<div class="effects">${effects}</div>`:'<div class="emptymsg">성장 데이터를 배치하면 효과가 표시됩니다.</div>'}</section>
+    <input id="file" type="file" accept=".json" hidden>`;
+  $("who").onchange=e=>pick(+e.target.value);
+  $("level").onchange=e=>{p.level=Math.min(60,Math.max(1,Math.round(+e.target.value||d.remolding_level)));simulator()};
+  $("priority").onchange=e=>{p.priority=+e.target.value;notify("자동 배치를 누르면 선택한 옵션을 우선합니다.")};
+  $("file").onchange=e=>loadPlans(e.target.files[0]);
+}
+function slot(i) {
+  const p=plan(), t=cores.get(current).allowed_slot_types[i], takenIds=taken(current);
+  const old=parts.get(p.ids[i]);
+  const rows=[...parts.values()].filter(g=>g.slot_type===t && !takenIds.has(g.instance_id)
+    && (!p.ids.includes(g.instance_id)||g.instance_id===p.ids[i])).sort((a,b)=>(b===old)-(a===old)||b.point_cost-a.point_cost);
+  modal(`슬롯 0${i+1}　${role(t)}`,`<div class="between">${old?btn("remove","이 슬롯 비우기",i):"<b>파츠 선택</b>"}<small>사용 가능 ${rows.length}개 · 다른 슬롯 사용분 제외</small></div>
+    <input type="search" id="partSearch" placeholder="이름, 옵션 또는 ID 검색" aria-label="장착 후보 검색"><div id="candidates"></div>`);
+  const update=()=>{
+    const q=$("partSearch").value.trim().toLowerCase();
+    $("candidates").innerHTML=rows.filter(g=>(g.display_label+" "+g.instance_id).toLowerCase().includes(q)).map(g=>{
+      const ids=p.ids.slice();ids[i]=g.instance_id;
+      const x=evaluate(current,p.level,ids);
+      return btn("place",`<span class="between"><b>${E(g.name)} ${g===old?"· 선택됨":""}</b>${points(g.point_contributions)}</span>
+       <p>${growthText(g)}</p><span class="between"><small class="mono">${g.instance_id}</small><small>${g.locked?"잠금 · ":""}배치 시 ${x.count}/6 활성</small></span>`,i+"-"+g.instance_id,"candidate"+(g===old?" selected":""));
+    }).join("")||'<p class="emptymsg">선택 가능한 파츠가 없습니다.</p>';
+  };
+  $("partSearch").oninput=update;update();$("partSearch").focus();
+}
+
+
+function inventory() {
+  const isRole=tab===1||tab===4;
+  const extra=["","코어 레벨","재련","세트","인자 합계"][tab];
+  const detail=[[],[1,20,30,45,60],[1,2,3,4,5,6],["특화 파츠",...inv.attachment_set_definitions.map(s=>s.name)],[3,4,5,6]][tab];
+  const kind=isRole?roles.slice(1):Object.values(weapon);
+  const info=["","고유키 전체 해금 · 탁본 3기 · 인형을 선택하면 가상 배치로 이동합니다.","99종 · 같은 무기도 개체별로 표시합니다.","세트 파츠 298개 · 특화 파츠 87개 · 옵션 1,242개","옵션 558개 · 스킬 60종 · ID는 원본 19자리입니다."][tab];
+  const headers=[[],["인형","유형","돌파","코어 Lv.","슬롯 순서","고유키","가상 배치"],
+    ["개체 ID","무기","분류","희귀도","레벨","재련","잠금"],
+    ["ID","무기 파츠","세트","현재 옵션","잠금"],
+    ["성장 데이터","슬롯","인자","보유 옵션","잠금","가상 배치"]][tab];
+  $("main").innerHTML=`<div class="between"><h1>${tabs[tab]} <span class="focus" id="count"></span></h1><span class="small">${info}</span></div>
+    <div class="filters"><label>검색<input type="search" id="q" placeholder="${["","인형명, ID, 탁본","무기명, ID","파츠명, 부위, 옵션, ID","이름, 옵션, ID"][tab]}"></label>
+      <label>${isRole?"코어 유형":"무기 분류"}<select id="kind">${option("","전체")+kind.map(k=>option(k,k)).join("")}</select></label>
+      <label>${extra}<select id="extra">${option("","전체")+detail.map(n=>option(n,n)).join("")}</select></label>
+      <label>${tab===1?"고유키":"잠금"}<select id="lock">${option("","전체")+(tab===1?option("1","탁본 완료"):option("1","잠금")+option("0","잠금 해제"))}</select></label>
+      ${btn("filters","초기화")}</div>
+    <div class="panel scroll"><table><thead><tr>${headers.map(s=>"<th>"+s+"</th>").join("")}</tr></thead><tbody id="inventory"></tbody></table></div>
+    <p class="small spacing">${["","코어 규칙은 2026년 11월 2일 자료입니다. 일반 레벨은 수집되지 않았습니다.","재련은 게임 표시값을 유지했습니다.","세트 이름을 눌러 3개 장착 효과를 확인할 수 있습니다.","이름을 눌러 효과와 인자를 확인하세요. 잠금 파츠도 가상 배치가 가능합니다."][tab]}</p>`;
+  const assigned=taken();
+  const render=()=>{
+    const q=$("q").value.trim().toLowerCase().split(/\s+/), k=$("kind").value, v=$("extra").value, flag=$("lock").value;
+    const rows=lists[tab].filter(g=>{
+      const cat=tab===1?roles[cores.get(g.doll_id).role]:tab===4?roles[g.slot_type]:weapon[g.weapon_category_id];
+      const e=[null,g.remolding_level,g.rank_display,g.set_effect?.name,g.point_cost][tab];
+      const l=tab===1?isKey(g.doll_id):g.locked;
+      if(k&&cat!==k||v&&String(e)!==v||flag&&String(+l)!==flag)return false;
+      const s=[cat,g.name,g.doll_id,g.instance_id,g.template_id,g.category?.name,g.set_effect?.name,g.display_label,
+        tab===1&&l?"탁본":"",tab===3?attachText(g):""].join(" ").toLowerCase();
+      return q.every(w=>s.includes(w));
+    });
+    if(tab===1)rows.sort((a,b)=>b.remolding_level-a.remolding_level||byName(a,b));
+    if(tab===2)rows.sort((a,b)=>b.level-a.level||b.rank_display-a.rank_display||byName(a,b));
+    if(tab===4)rows.sort((a,b)=>b.point_cost-a.point_cost||a.slot_type-b.slot_type);
+    $("count").textContent=rows.length+" / "+lists[tab].length;
+    $("inventory").innerHTML=rows.map(g=>{
+      const id=g.instance_id,locked=g.locked?"잠금":"해제";
+      let cells;
+      if(tab===1){
+        const did=g.doll_id,c=cores.get(did), pp=plans.get(did);
+        cells=[btn("pick",E(g.name),did,"text")+`<small class="mono">#${did}</small>`,role(c.role),g.fortification,g.remolding_level,
+          `<span class="nowrap" title="${c.allowed_slot_types.map(t=>roles[t]).join(" · ")}">${c.allowed_slot_types.map(t=>mark(t)).join(" ")}</span>`,
+          isKey(did)?'<b class="focus">탁본 완료</b>':"해금",pp?.ids.some(Boolean)?evaluate(did,pp.level,pp.ids).count+"/6":"—"];
+      }else if(tab===2)cells=["#"+id,"<b>"+E(g.name)+"</b>",weapon[g.weapon_category_id],g.rarity_raw,g.level,g.rank_display,locked];
+      else if(tab===3)cells=["#"+id,`<b>${E(g.name)}</b><small>${E(g.category.name)}</small>`,
+        g.specific_set_effect_id?btn("set",E(g.set_effect.name),g.specific_set_effect_id,"text nowrap"):"특화 파츠",`<span class="tagline">${attachText(g)}</span>`,locked];
+      else cells=[btn("growth",E(g.name),id,"text")+`<small class="mono">${id}</small>`,role(g.slot_type),points(g.point_contributions),
+        growthText(g),locked,assigned.has(id)?btn("pick",E(dolls.get(assigned.get(id)).name),assigned.get(id),"text"):"—"];
+      return "<tr>"+cells.map(v=>"<td>"+v+"</td>").join("")+"</tr>";
+    }).join("")||`<tr><td class="emptymsg" colspan="${headers.length}">일치하는 항목이 없습니다. 필터를 초기화해 보세요.</td></tr>`;
+  };
+  $("q").oninput=render;
+  for (const id of ["kind","extra","lock"])$(id).onchange=render;
+  render();
+}
+function render(){
+  $("tabs").innerHTML=tabs.map((v,i)=>btn("tab",v+(i?`<span class="num">${lists[i].length}</span>`:""),i,i===tab?"on":"")).join("");
+  if(tab===0)simulator();else inventory();
+}
+function pick(id){
+  current=id;tab=0;render();window.scrollTo(0,0);
+}
+function save(){
+  const pack={scope:"hypothetical",inventory_date:inv.captured_at,plans:owned()};
+  const url=URL.createObjectURL(new Blob([JSON.stringify(pack,null,2)],{type:"application/json"}));
+  const a=document.createElement("a");a.href=url;a.download="리몰딩_가상배치.json";a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+async function loadPlans(file){
+  if(!file)return;
+  try{
+    const pack=JSON.parse(await file.text());
+    if(pack.scope!=="hypothetical"||pack.inventory_date!==inv.captured_at||!Array.isArray(pack.plans))throw Error();
+    const used=new Set(), valid=new Map();
+    for(const {id,level,ids,priority} of pack.plans){
+      if(valid.has(id)||!dolls.has(id)||!(priority===0||skills.has(priority)))throw Error();
+      evaluate(id,level,ids,used);
+      ids.filter(Boolean).forEach(k=>used.add(k));
+      valid.set(id,{id,level,priority,ids});
+    }
+    if(confirm("현재 가상 배치를 파일의 "+valid.size+"기 배치로 교체할까요?")){
+      plans=valid;pick([...valid.keys()][0]||current);
+    }
+  } catch {notify("배치 파일의 자료 날짜, 중복 ID, 슬롯 유형을 확인하세요.")}
+  $("file").value="";
+}
+function showSource(){
+  modal("자료 기준과 계산 방식",`
+    <h3>보유 목록 · 2026년 12월 26일</h3>
+    <p>인형 63기, 무기 102개, 무기 파츠 385개, 성장 데이터 232개입니다. 장착 중인 장비도 포함합니다. 일반 레벨과 실제 장착 정보는 수집되지 않았고, 게임 화면 수량과의 대조는 진행하지 않았습니다.</p>
+    <h3>코어 규칙 · 2026년 11월 2일</h3>
+    <p>산성·흙먼지 계산자료의 규칙표에서 63기의 코어를 연결했습니다. 콜레다, 아스테리아, 네메시스는 이름으로 연결했습니다. 나머지 60기는 11월 당시 장착 기록으로 포인트와 360개 단계 판정을 검증했습니다. 이후 코어 규칙 변경 여부는 확인되지 않았습니다.</p>
+    <h3>가상 배치</h3>
+    <ul>
+      <li>첫 화면은 콜레다의 탁류 강화, 벡터의 연소 협동, 샤이엔의 물리 강화를 각각 우선한 예시입니다.</li>
+      <li>자동 배치는 선택한 인형의 6칸을 교체합니다. 활성 단계 수, 우선 옵션의 적용 레벨, 전체 인자 합계 순으로 최대화합니다. 다른 인형이 사용 중인 개체는 제외합니다.</li>
+      <li>슬롯 유형과 인자 색상은 별도로 계산합니다. 같은 옵션은 레벨을 더하고 상한을 적용합니다. 각 단계는 코어 레벨과 인자 4종의 요구량을 모두 충족해야 활성화됩니다.</li>
+      <li>고유키 전체 해금과 콜레다·벡터·샤이엔 탁본은 사용자 제공 정보입니다. 개별 키 효과, 무기 효과와 전투 피해량은 계산에 포함하지 않습니다.</li>
+    </ul>
+    <p>모든 계산은 이 파일에서 실행됩니다. 실제 게임이나 드라이브의 원본은 바뀌지 않습니다.</p>
+    <p>공개 예제와 개인용 데이터의 편성 파일은 구분해 주세요.</p>`);
+}
+document.addEventListener("click",event=>{
+  const b=event.target.closest("button[data-act]");if(!b)return;
+  const v=b.dataset.val, p=plan();
+  switch(b.dataset.act){
+    case "tab":tab=+v;render();break;
+    case "filters":inventory();break;
+    case "pick":pick(+v);break;
+    case "slot":slot(+v);break;
+    case "remove":p.ids[+v]=null;$("dialog").close();simulator();break;
+    case "place":{
+      const [idx,uid]=v.split("-");p.ids[+idx]=uid;$("dialog").close();simulator();break;
+    }
+    case "levelReset":p.level=dolls.get(current).remolding_level;simulator();break;
+    case "clear":p.ids=blank();simulator();break;
+    case "solve":{
+      try{
+        p.ids=solve(current,p.level,p.priority,new Set(taken(current).keys()));
+        simulator();
+        const x=evaluate(current,p.level,p.ids), lv=x.effects.find(e=>e.id===p.priority)?.effective||0;
+        notify("현상 이미지 "+x.count+"단계 활성"+(p.priority?" · "+skills.get(p.priority).name+" Lv."+lv:""));
+      }catch(err){notify(err.message)}
+      break;
+    }
+    case "example":if(confirm("현재 가상 배치를 탁본 3기 예시로 교체할까요?")){plans=planMap(sim.examples());pick(imprints[0].doll_id)}break;
+    case "reset":if(confirm("모든 인형의 가상 배치를 비울까요?")){plans.clear();simulator()}break;
+    case "import":$("file").click();break;
+    case "export":save();break;
+    case "close":$("dialog").close();break;
+    case "source":showSource();break;
+    case "growth":{
+      const g=parts.get(v);
+      modal(E(g.name),`<div class="between">${role(g.slot_type)} ${points(g.point_contributions)}<small class="mono">${v}</small></div><p class="small">희귀도 ${g.rarity} · ${g.locked?"잠금":"잠금 해제"} · 현상 인자 ${g.point_cost}개</p>`+
+      g.options.map(o=>`<h3>${mark(o.point_type)} ${E(o.name)} <span class="num">Lv.${o.level}/${o.maximum_effective_level}</span></h3><p>${E(skills.get(o.skill_group_id).levels[o.level-1].description_plain)}</p>`).join(""));break;
+    }
+    case "set":{
+      const s=inv.attachment_set_definitions.find(s=>s.id===+v);
+      modal(E(s.name),`<h3>${s.required_pieces}개 장착 효과</h3><p>${E(s.description.replace(/<[^>]*>/g,""))}</p>`);break;
+    }
+  }
+});
+render();
+
+</script>
+</body>
+</html>

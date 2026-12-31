@@ -1,0 +1,805 @@
+{
+  "planner": [
+    {
+      "d": "스프링필드",
+      "defaultProfile": {
+        "atk": 866,
+        "hp": 2244,
+        "def": 688,
+        "coreAtk": 210,
+        "coreHp": 686,
+        "coreDef": 252,
+        "love": 9,
+        "manage": 40,
+        "keys": 6,
+        "vow": 0,
+        "extraAtkPct": 0,
+        "extraHpPct": 70.6,
+        "extraDefPct": 0,
+        "extraAtk": 0,
+        "extraDef": 0,
+        "extraHp": 648,
+        "defConv": 0,
+        "defMode": 0,
+        "weapCal": 6,
+        "vector": 0,
+        "battleAtkPct": 0,
+        "baseDmg": 0,
+        "cr": 95,
+        "cd": 150,
+        "enemyDef": 5000,
+        "elem": "탁류",
+        "elemPinned": 0,
+        "aoe": 0.2,
+        "single": 1,
+        "act": 0,
+        "oob": 1,
+        "range": "none",
+        "_v": 3
+      },
+      "FS": {
+        "atk": 2188,
+        "hp": 8347,
+        "def": 1499,
+        "flatAtk": 1679,
+        "flatHp": 4490,
+        "flatDef": 1300,
+        "atkPool": 30.3,
+        "hpPool": 85.89999999999999,
+        "defPool": 15.3,
+        "bondCr": 0,
+        "bondCd": 0,
+        "wCr": 0,
+        "wCd": 0,
+        "wDmg": 10,
+        "keyDmg": 30,
+        "vectorAtk": 0,
+        "parts": {
+          "loveA": 100,
+          "loveH": 294,
+          "loveD": 120,
+          "mg": [
+            183,
+            618,
+            240
+          ],
+          "w": {
+            "name": "신앙의 빛줄기",
+            "atk": 320,
+            "atkPct": 15,
+            "cr": 0,
+            "cd": 0,
+            "calDmg": [
+              5,
+              5,
+              5,
+              5,
+              5,
+              5
+            ],
+            "flatDmg": 5
+          },
+          "cal": 6,
+          "bp": 3.3,
+          "common": 12,
+          "keys": 12,
+          "vow": 0
+        }
+      },
+      "stock": {
+        "a": 1.1391761591899452,
+        "b": 1.1388836593788494,
+        "win": "v7",
+        "pct": -0.025676433687282785,
+        "prevScore": [
+          21,
+          8,
+          2,
+          1.1391761591899452,
+          0,
+          34,
+          0
+        ],
+        "curScore": [
+          21,
+          8,
+          2,
+          1.1388836593788494,
+          0,
+          33,
+          0
+        ],
+        "candidateCount": 40,
+        "best": [
+          82
+        ],
+        "rawPick": 82,
+        "lockedKept": true,
+        "six": {
+          "ids": [
+            96,
+            37,
+            170,
+            111,
+            211,
+            225
+          ],
+          "total": 33,
+          "score": [
+            21,
+            11,
+            2,
+            1.0994320826183503,
+            -1,
+            33,
+            0
+          ],
+          "mult": 1.0994320826183503,
+          "stats": {
+            "atk": 6.4,
+            "atkFlat": 33.388000000000005,
+            "hpPct": 0,
+            "hpFlat": 0,
+            "dmg": 12.899999999999999,
+            "cr": 1,
+            "cd": 0,
+            "defPct": 0
+          }
+        },
+        "vsSix": 1.0361496423471128
+      },
+      "mix": {
+        "single": 0.8273475055272819,
+        "aoe": 0.17265249447271813,
+        "oob": 0.5036696797730341,
+        "act": 0.4963303202269659
+      },
+      "cover": {
+        "a": 1.1341937822584078,
+        "b": 1.1359451850541358,
+        "win": "v7.1",
+        "pct": 0.1544183033908464,
+        "prevScore": [
+          21,
+          8,
+          2,
+          1.1341937822584078,
+          0,
+          34,
+          0
+        ],
+        "curScore": [
+          21,
+          8,
+          2,
+          1.1359451850541358,
+          0,
+          33,
+          0
+        ],
+        "candidateCount": 40,
+        "best": [
+          17
+        ],
+        "rawPick": 17,
+        "lockedKept": true,
+        "six": {
+          "ids": [
+            96,
+            111,
+            64,
+            37,
+            211,
+            225
+          ],
+          "total": 33,
+          "score": [
+            21,
+            11,
+            2,
+            1.0982323432025194,
+            -1,
+            33,
+            0
+          ],
+          "mult": 1.0982323432025194,
+          "stats": {
+            "atk": 6.4,
+            "atkFlat": 33.388000000000005,
+            "hpPct": 0,
+            "hpFlat": 0,
+            "dmg": 12.602201807863821,
+            "cr": 1,
+            "cd": 0,
+            "defPct": 0
+          }
+        },
+        "vsSix": 1.0327448369905248
+      },
+      "breakEven": {
+        "variable": "oob",
+        "value": 0.92912847732714
+      }
+    },
+    {
+      "d": "네메시스·연광",
+      "defaultProfile": {
+        "atk": 1030,
+        "hp": 2290,
+        "def": 638,
+        "coreAtk": 252,
+        "coreHp": 700,
+        "coreDef": 231,
+        "love": 9,
+        "manage": 40,
+        "keys": 6,
+        "vow": 0,
+        "extraAtkPct": 70.6,
+        "extraHpPct": 0,
+        "extraDefPct": 0,
+        "extraAtk": 288,
+        "extraDef": 0,
+        "extraHp": 0,
+        "defConv": 0,
+        "defMode": 0,
+        "weapCal": 6,
+        "vector": 0,
+        "battleAtkPct": 0,
+        "baseDmg": 0,
+        "cr": 95,
+        "cd": 150,
+        "enemyDef": 5000,
+        "elem": "산성",
+        "elemPinned": 0,
+        "aoe": 0.3,
+        "single": 1,
+        "act": 1,
+        "oob": 1,
+        "range": "none",
+        "_v": 3
+      },
+      "FS": {
+        "atk": 4280,
+        "hp": 4392,
+        "def": 1347,
+        "flatAtk": 2302,
+        "flatHp": 3809,
+        "flatDef": 1202,
+        "atkPool": 85.89999999999999,
+        "hpPool": 15.3,
+        "defPool": 12,
+        "bondCr": 0,
+        "bondCd": 3.3,
+        "wCr": 0,
+        "wCd": 25,
+        "wDmg": 45,
+        "keyDmg": 30,
+        "vectorAtk": 0,
+        "parts": {
+          "loveA": 118,
+          "loveH": 300,
+          "loveD": 111,
+          "mg": [
+            231,
+            519,
+            222
+          ],
+          "w": {
+            "name": "시빌",
+            "atk": 383,
+            "atkPct": 0,
+            "cr": 0,
+            "cd": 25,
+            "calDmg": [
+              40,
+              40,
+              40,
+              40,
+              40,
+              40
+            ],
+            "flatDmg": 5
+          },
+          "cal": 6,
+          "bp": 3.3,
+          "common": 12,
+          "keys": 12,
+          "vow": 0
+        }
+      },
+      "stock": {
+        "a": 1.3129101110561157,
+        "b": 1.3069943250345353,
+        "win": "v7",
+        "pct": -0.4505857614899189,
+        "prevScore": [
+          30,
+          5,
+          1.3129101110561157,
+          13,
+          0,
+          34,
+          0
+        ],
+        "curScore": [
+          30,
+          5,
+          1.3069943250345353,
+          11,
+          0,
+          34,
+          0
+        ],
+        "candidateCount": 65,
+        "best": [
+          73,
+          135
+        ],
+        "rawPick": 73,
+        "lockedKept": true,
+        "six": {
+          "ids": [
+            130,
+            223,
+            57,
+            117,
+            150,
+            185
+          ],
+          "total": 35,
+          "score": [
+            30,
+            5,
+            1.3133044967908876,
+            13,
+            0,
+            34,
+            0
+          ],
+          "mult": 1.3133044967908876,
+          "stats": {
+            "atk": 12.2,
+            "atkFlat": 43.92,
+            "hpPct": 0,
+            "hpFlat": 0,
+            "dmg": 38,
+            "cr": 1,
+            "cd": 6.5,
+            "defPct": 0
+          }
+        },
+        "vsSix": 0.9996996996996999
+      },
+      "mix": {
+        "single": 0.6321427627306564,
+        "aoe": 0.3678572372693436,
+        "oob": 0.29147669547788707,
+        "act": 0.7085233045221129
+      },
+      "cover": {
+        "a": 1.2977427742728769,
+        "b": 1.29691117139006,
+        "win": "v7",
+        "pct": -0.06408071763549517,
+        "prevScore": [
+          30,
+          5,
+          1.2977427742728769,
+          13,
+          0,
+          34,
+          0
+        ],
+        "curScore": [
+          30,
+          5,
+          1.29691117139006,
+          11,
+          0,
+          34,
+          0
+        ],
+        "candidateCount": 65,
+        "best": [
+          73,
+          135
+        ],
+        "rawPick": 73,
+        "lockedKept": true,
+        "six": {
+          "ids": [
+            73,
+            186,
+            223,
+            117,
+            150,
+            185
+          ],
+          "total": 35,
+          "score": [
+            30,
+            5,
+            1.2977427742728769,
+            13,
+            0,
+            34,
+            0
+          ],
+          "mult": 1.2977427742728769,
+          "stats": {
+            "atk": 12.2,
+            "atkFlat": 43.92,
+            "hpPct": 0,
+            "hpFlat": 0,
+            "dmg": 36.612499669557295,
+            "cr": 1,
+            "cd": 5.042166635930913,
+            "defPct": 0
+          }
+        },
+        "vsSix": 1
+      },
+      "breakEven": {
+        "variable": "single",
+        "value": 0.571428571429351
+      }
+    }
+  ],
+  "kesunorin": [
+    {
+      "who": "스프링필드",
+      "extra": null,
+      "sols": [
+        {
+          "ids": [
+            82,
+            37,
+            74,
+            219,
+            101,
+            111
+          ],
+          "ban": 0,
+          "pts": {
+            "guard": 8,
+            "scout": 4,
+            "assist": 18,
+            "suppress": 5,
+            "total": 35
+          },
+          "hit": "v7"
+        },
+        {
+          "ids": [
+            17,
+            37,
+            74,
+            219,
+            101,
+            111
+          ],
+          "ban": 0,
+          "pts": {
+            "guard": 8,
+            "scout": 4,
+            "assist": 18,
+            "suppress": 4,
+            "total": 34
+          },
+          "hit": "v7.1"
+        }
+      ]
+    },
+    {
+      "who": "스프링필드",
+      "extra": [
+        24008,
+        3
+      ],
+      "sols": [
+        {
+          "ids": [
+            82,
+            37,
+            74,
+            219,
+            101,
+            111
+          ],
+          "ban": 0,
+          "pts": {
+            "guard": 8,
+            "scout": 4,
+            "assist": 18,
+            "suppress": 5,
+            "total": 35
+          },
+          "hit": "v7"
+        }
+      ]
+    },
+    {
+      "who": "스프링필드",
+      "extra": [
+        24011,
+        2
+      ],
+      "sols": [
+        {
+          "ids": [
+            17,
+            37,
+            74,
+            219,
+            101,
+            111
+          ],
+          "ban": 0,
+          "pts": {
+            "guard": 8,
+            "scout": 4,
+            "assist": 18,
+            "suppress": 4,
+            "total": 34
+          },
+          "hit": "v7.1"
+        }
+      ]
+    },
+    {
+      "who": "네메시스·연광",
+      "extra": null,
+      "sols": []
+    },
+    {
+      "who": "네메시스·연광",
+      "extra": [
+        14003,
+        3
+      ],
+      "sols": [
+        {
+          "ids": [
+            117,
+            186,
+            223,
+            185,
+            150,
+            73
+          ],
+          "ban": 0,
+          "pts": {
+            "guard": 3,
+            "scout": 8,
+            "assist": 6,
+            "suppress": 18,
+            "total": 35
+          },
+          "hit": "v7"
+        }
+      ]
+    },
+    {
+      "who": "네메시스·연광",
+      "extra": [
+        14002,
+        6
+      ],
+      "sols": [
+        {
+          "ids": [
+            117,
+            36,
+            186,
+            223,
+            185,
+            150
+          ],
+          "ban": 0,
+          "pts": {
+            "guard": 3,
+            "scout": 8,
+            "assist": 6,
+            "suppress": 18,
+            "total": 35
+          },
+          "hit": "v7.1"
+        }
+      ]
+    }
+  ],
+  "growth": {
+    "Springfield": [
+      {
+        "stats": {
+          "ATK": 2183,
+          "HP": 2196,
+          "EnemyDEF": 3500,
+          "CRIT_RATE": 81.7,
+          "CRIT_DMG": 176.25,
+          "ExternalDmgBuff": 164.5,
+          "SkillMultiplier": 100,
+          "WeaknessExploit": 0
+        },
+        "tests": [
+          {
+            "label": "out",
+            "mode": "single",
+            "skip": [
+              "Freeze Boost"
+            ],
+            "a": 4345.215,
+            "b": 4349.8060000000005,
+            "change": 0.10565645198223894
+          },
+          {
+            "label": "active",
+            "mode": "single",
+            "skip": [
+              "Freeze Boost",
+              "Raid Stance",
+              "Ambush Mastery"
+            ],
+            "a": 4312.059,
+            "b": 4332.229,
+            "change": 0.46775797826514864
+          },
+          {
+            "label": "unchecked",
+            "mode": "both",
+            "skip": [],
+            "a": 4345.215,
+            "b": 4352.643,
+            "change": 0.1709466620178679
+          }
+        ]
+      },
+      {
+        "stats": {
+          "ATK": 2183,
+          "HP": 2196,
+          "EnemyDEF": 3500,
+          "CRIT_RATE": 71.7,
+          "CRIT_DMG": 150,
+          "ExternalDmgBuff": 17,
+          "SkillMultiplier": 100,
+          "WeaknessExploit": 0
+        },
+        "tests": [
+          {
+            "label": "out",
+            "mode": "single",
+            "skip": [
+              "Freeze Boost"
+            ],
+            "a": 1693.556,
+            "b": 1686.888,
+            "change": -0.3937277539095341
+          },
+          {
+            "label": "active",
+            "mode": "single",
+            "skip": [
+              "Freeze Boost",
+              "Raid Stance",
+              "Ambush Mastery"
+            ],
+            "a": 1673.378,
+            "b": 1679.518,
+            "change": 0.3669224765713519
+          },
+          {
+            "label": "unchecked",
+            "mode": "both",
+            "skip": [],
+            "a": 1693.556,
+            "b": 1689.625,
+            "change": -0.2321151470633387
+          }
+        ]
+      }
+    ],
+    "Nemesis Gnosis": [
+      {
+        "stats": {
+          "ATK": 2426,
+          "HP": 1948,
+          "EnemyDEF": 3500,
+          "CRIT_RATE": 86.7,
+          "CRIT_DMG": 176.25,
+          "ExternalDmgBuff": 181,
+          "SkillMultiplier": 100,
+          "WeaknessExploit": 0
+        },
+        "tests": [
+          {
+            "label": "targeted",
+            "mode": "single",
+            "skip": [
+              "Ambush Mastery"
+            ],
+            "a": 5298.564,
+            "b": 5271.1630000000005,
+            "change": -0.5171401156992661
+          },
+          {
+            "label": "support",
+            "mode": "single",
+            "skip": [],
+            "a": 5311.719,
+            "b": 5284.318,
+            "change": -0.5158593668076139
+          },
+          {
+            "label": "area",
+            "mode": "aoe",
+            "skip": [
+              "Ambush Mastery"
+            ],
+            "a": 5154.57,
+            "b": 5190.479,
+            "change": 0.6966439489618059
+          },
+          {
+            "label": "unchecked",
+            "mode": "both",
+            "skip": [],
+            "a": 5311.719,
+            "b": 5284.318,
+            "change": -0.5158593668076139
+          }
+        ]
+      },
+      {
+        "stats": {
+          "ATK": 2426,
+          "HP": 1948,
+          "EnemyDEF": 3500,
+          "CRIT_RATE": 86.7,
+          "CRIT_DMG": 150,
+          "ExternalDmgBuff": 42,
+          "SkillMultiplier": 100,
+          "WeaknessExploit": 0
+        },
+        "tests": [
+          {
+            "label": "targeted",
+            "mode": "single",
+            "skip": [
+              "Ambush Mastery"
+            ],
+            "a": 2385.7920000000004,
+            "b": 2361.899,
+            "change": -1.0014703712645678
+          },
+          {
+            "label": "support",
+            "mode": "single",
+            "skip": [],
+            "a": 2392.808,
+            "b": 2368.915,
+            "change": -0.9985339400403248
+          },
+          {
+            "label": "area",
+            "mode": "aoe",
+            "skip": [
+              "Ambush Mastery"
+            ],
+            "a": 2289.156,
+            "b": 2319.803,
+            "change": 1.3387903664057843
+          },
+          {
+            "label": "unchecked",
+            "mode": "both",
+            "skip": [],
+            "a": 2392.808,
+            "b": 2368.915,
+            "change": -0.9985339400403248
+          }
+        ]
+      }
+    ]
+  }
+}

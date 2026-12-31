@@ -1,0 +1,2495 @@
+[
+  {
+    "name": "1_스프링필드",
+    "trials": 31991,
+    "search": {
+      "screened": 2212096,
+      "beam": 0,
+      "pair": 1,
+      "transfer": 2,
+      "joint": 1,
+      "single": 0,
+      "initial": 6506.698051822167,
+      "final": 6509.983012653825,
+      "before": {
+        "main": 84,
+        "sub": 61,
+        "duplicate": 0,
+        "excess": 1,
+        "offType": 3,
+        "critWaste": 0,
+        "untriggered": 1,
+        "stableDamage": 2,
+        "points": 298.0130301525153,
+        "details": [
+          {
+            "id": 1047,
+            "main": 18,
+            "sub": 12,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 0,
+            "offType": 1,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 11001,
+                "name": "생명 강화",
+                "level": 6,
+                "exposure": 0.5036696797730341
+              },
+              {
+                "id": 13004,
+                "name": "전의 고양",
+                "level": 6,
+                "exposure": 1
+              },
+              {
+                "id": 21006,
+                "name": "물리 저항",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22008,
+                "name": "급습 마스터",
+                "level": 3,
+                "exposure": 0.5036696797730341
+              },
+              {
+                "id": 22011,
+                "name": "피에 굶주린 칼날",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 23007,
+                "name": "피와 칼의 전환",
+                "level": 4,
+                "exposure": 1
+              },
+              {
+                "id": 24002,
+                "name": "빙결 강화",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 24010,
+                "name": "저격 엘리트",
+                "level": 1,
+                "exposure": 1
+              },
+              {
+                "id": 24011,
+                "name": "치명 강화",
+                "level": 2,
+                "exposure": 1
+              },
+              {
+                "id": 13001,
+                "name": "공격 협동",
+                "level": 6,
+                "exposure": 1
+              },
+              {
+                "id": 23004,
+                "name": "탁류 협동",
+                "level": 2,
+                "exposure": 0.6375211348056178
+              }
+            ]
+          },
+          {
+            "id": 1077,
+            "main": 15,
+            "sub": 11,
+            "duplicate": 0,
+            "excess": 1,
+            "stableDamage": 1,
+            "offType": 2,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 11004,
+                "name": "환형 수호",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 12002,
+                "name": "참수 칼날",
+                "level": 3,
+                "exposure": 0.5891957247635327
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 6,
+                "exposure": 0.5891957247635327
+              },
+              {
+                "id": 14002,
+                "name": "왕좌 분쇄",
+                "level": 3,
+                "exposure": 0.5891957247635327
+              },
+              {
+                "id": 14003,
+                "name": "단일 특화",
+                "level": 3,
+                "exposure": 0.5891957247635327
+              },
+              {
+                "id": 21011,
+                "name": "눈에는 눈",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22004,
+                "name": "탁류 강타",
+                "level": 5,
+                "exposure": 0.5891957247635327
+              },
+              {
+                "id": 22009,
+                "name": "진동 충격",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 24002,
+                "name": "빙결 강화",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 24004,
+                "name": "탁류 강화",
+                "level": 5,
+                "exposure": 0.5891957247635327
+              },
+              {
+                "id": 24009,
+                "name": "균형 파괴 추격",
+                "level": 1,
+                "exposure": 0.2972134591967193
+              }
+            ]
+          },
+          {
+            "id": 1079,
+            "main": 18,
+            "sub": 13,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 1,
+            "offType": 0,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 12001,
+                "name": "강타 강화",
+                "level": 3,
+                "exposure": 0.7178973929718782
+              },
+              {
+                "id": 12002,
+                "name": "참수 칼날",
+                "level": 6,
+                "exposure": 0.7178973929718782
+              },
+              {
+                "id": 12003,
+                "name": "단일 중격",
+                "level": 3,
+                "exposure": 0.4089307600454607
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 3,
+                "exposure": 0.7178973929718782
+              },
+              {
+                "id": 14002,
+                "name": "왕좌 분쇄",
+                "level": 3,
+                "exposure": 0.7178973929718782
+              },
+              {
+                "id": 21008,
+                "name": "각개 대책",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22004,
+                "name": "탁류 강타",
+                "level": 2,
+                "exposure": 0.7178973929718782
+              },
+              {
+                "id": 22008,
+                "name": "급습 마스터",
+                "level": 2,
+                "exposure": 0.30896663292641746
+              },
+              {
+                "id": 22009,
+                "name": "진동 충격",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 23007,
+                "name": "피와 칼의 전환",
+                "level": 5,
+                "exposure": 0.7178973929718782
+              },
+              {
+                "id": 24004,
+                "name": "탁류 강화",
+                "level": 3,
+                "exposure": 0.7178973929718782
+              },
+              {
+                "id": 24011,
+                "name": "치명 강화",
+                "level": 1,
+                "exposure": 0.39781403673848076
+              }
+            ]
+          },
+          {
+            "id": 1074,
+            "main": 18,
+            "sub": 13,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 0,
+            "offType": 0,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 12002,
+                "name": "참수 칼날",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 12004,
+                "name": "범위 강타",
+                "level": 3,
+                "exposure": 0.9565437331247602
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 6,
+                "exposure": 1
+              },
+              {
+                "id": 14002,
+                "name": "왕좌 분쇄",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 14004,
+                "name": "범위 특화",
+                "level": 3,
+                "exposure": 0.9565437331247602
+              },
+              {
+                "id": 21005,
+                "name": "전도 저항",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22007,
+                "name": "강공 마스터",
+                "level": 2,
+                "exposure": 1
+              },
+              {
+                "id": 23007,
+                "name": "피와 칼의 전환",
+                "level": 2,
+                "exposure": 1
+              },
+              {
+                "id": 24007,
+                "name": "강공 태세",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 24011,
+                "name": "치명 강화",
+                "level": 1,
+                "exposure": 1
+              },
+              {
+                "id": 22005,
+                "name": "전도 강타",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 24004,
+                "name": "탁류 강화",
+                "level": 2,
+                "exposure": 1
+              }
+            ]
+          },
+          {
+            "id": 1025,
+            "main": 15,
+            "sub": 12,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 0,
+            "offType": 0,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 11003,
+                "name": "단일 방어",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 12002,
+                "name": "참수 칼날",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 6,
+                "exposure": 1
+              },
+              {
+                "id": 14002,
+                "name": "왕좌 분쇄",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 14003,
+                "name": "단일 특화",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 21008,
+                "name": "각개 대책",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22007,
+                "name": "강공 마스터",
+                "level": 4,
+                "exposure": 1
+              },
+              {
+                "id": 23011,
+                "name": "정화 환류",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 24004,
+                "name": "탁류 강화",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 24007,
+                "name": "강공 태세",
+                "level": 5,
+                "exposure": 1
+              }
+            ]
+          }
+        ]
+      },
+      "after": {
+        "main": 84,
+        "sub": 66,
+        "duplicate": 0,
+        "excess": 0,
+        "offType": 0,
+        "critWaste": 0,
+        "untriggered": 1,
+        "stableDamage": 2,
+        "points": 310.02801139681407,
+        "details": [
+          {
+            "id": 1047,
+            "main": 18,
+            "sub": 14,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 0,
+            "offType": 0,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 11001,
+                "name": "생명 강화",
+                "level": 6,
+                "exposure": 0.5036696797730341
+              },
+              {
+                "id": 13004,
+                "name": "전의 고양",
+                "level": 6,
+                "exposure": 1
+              },
+              {
+                "id": 21006,
+                "name": "물리 저항",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22008,
+                "name": "급습 마스터",
+                "level": 3,
+                "exposure": 0.5036696797730341
+              },
+              {
+                "id": 22011,
+                "name": "피에 굶주린 칼날",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 23007,
+                "name": "피와 칼의 전환",
+                "level": 4,
+                "exposure": 1
+              },
+              {
+                "id": 24008,
+                "name": "급습 태세",
+                "level": 3,
+                "exposure": 0.5036696797730341
+              },
+              {
+                "id": 24010,
+                "name": "저격 엘리트",
+                "level": 1,
+                "exposure": 1
+              },
+              {
+                "id": 24011,
+                "name": "치명 강화",
+                "level": 1,
+                "exposure": 1
+              },
+              {
+                "id": 13001,
+                "name": "공격 협동",
+                "level": 6,
+                "exposure": 1
+              },
+              {
+                "id": 23004,
+                "name": "탁류 협동",
+                "level": 2,
+                "exposure": 0.6375211348056178
+              }
+            ]
+          },
+          {
+            "id": 1077,
+            "main": 15,
+            "sub": 12,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 1,
+            "offType": 0,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 11004,
+                "name": "환형 수호",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 12002,
+                "name": "참수 칼날",
+                "level": 3,
+                "exposure": 0.5891957247635327
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 6,
+                "exposure": 0.5891957247635327
+              },
+              {
+                "id": 14002,
+                "name": "왕좌 분쇄",
+                "level": 3,
+                "exposure": 0.5891957247635327
+              },
+              {
+                "id": 14003,
+                "name": "단일 특화",
+                "level": 3,
+                "exposure": 0.5891957247635327
+              },
+              {
+                "id": 21005,
+                "name": "전도 저항",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 21011,
+                "name": "눈에는 눈",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22004,
+                "name": "탁류 강타",
+                "level": 4,
+                "exposure": 0.5891957247635327
+              },
+              {
+                "id": 22009,
+                "name": "진동 충격",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 24004,
+                "name": "탁류 강화",
+                "level": 3,
+                "exposure": 0.5891957247635327
+              },
+              {
+                "id": 24007,
+                "name": "강공 태세",
+                "level": 5,
+                "exposure": 0.5891957247635327
+              }
+            ]
+          },
+          {
+            "id": 1079,
+            "main": 18,
+            "sub": 14,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 1,
+            "offType": 0,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 12001,
+                "name": "강타 강화",
+                "level": 6,
+                "exposure": 0.7178973929718782
+              },
+              {
+                "id": 12002,
+                "name": "참수 칼날",
+                "level": 6,
+                "exposure": 0.7178973929718782
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 3,
+                "exposure": 0.7178973929718782
+              },
+              {
+                "id": 14002,
+                "name": "왕좌 분쇄",
+                "level": 3,
+                "exposure": 0.7178973929718782
+              },
+              {
+                "id": 21004,
+                "name": "탁류 저항",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22004,
+                "name": "탁류 강타",
+                "level": 2,
+                "exposure": 0.7178973929718782
+              },
+              {
+                "id": 22008,
+                "name": "급습 마스터",
+                "level": 2,
+                "exposure": 0.30896663292641746
+              },
+              {
+                "id": 22009,
+                "name": "진동 충격",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22010,
+                "name": "백병전 엘리트",
+                "level": 2,
+                "exposure": 0.30896663292641746
+              },
+              {
+                "id": 24004,
+                "name": "탁류 강화",
+                "level": 3,
+                "exposure": 0.7178973929718782
+              },
+              {
+                "id": 24007,
+                "name": "강공 태세",
+                "level": 4,
+                "exposure": 0.4089307600454607
+              },
+              {
+                "id": 24011,
+                "name": "치명 강화",
+                "level": 1,
+                "exposure": 0.39781403673848076
+              }
+            ]
+          },
+          {
+            "id": 1074,
+            "main": 18,
+            "sub": 13,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 0,
+            "offType": 0,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 12002,
+                "name": "참수 칼날",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 12004,
+                "name": "범위 강타",
+                "level": 3,
+                "exposure": 0.9565437331247602
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 6,
+                "exposure": 1
+              },
+              {
+                "id": 14002,
+                "name": "왕좌 분쇄",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 14004,
+                "name": "범위 특화",
+                "level": 3,
+                "exposure": 0.9565437331247602
+              },
+              {
+                "id": 21005,
+                "name": "전도 저항",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22007,
+                "name": "강공 마스터",
+                "level": 2,
+                "exposure": 1
+              },
+              {
+                "id": 23007,
+                "name": "피와 칼의 전환",
+                "level": 2,
+                "exposure": 1
+              },
+              {
+                "id": 24011,
+                "name": "치명 강화",
+                "level": 1,
+                "exposure": 1
+              },
+              {
+                "id": 22005,
+                "name": "전도 강타",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 24004,
+                "name": "탁류 강화",
+                "level": 5,
+                "exposure": 1
+              }
+            ]
+          },
+          {
+            "id": 1025,
+            "main": 15,
+            "sub": 13,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 0,
+            "offType": 0,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 11003,
+                "name": "단일 방어",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 12003,
+                "name": "단일 중격",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 6,
+                "exposure": 1
+              },
+              {
+                "id": 14002,
+                "name": "왕좌 분쇄",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 14003,
+                "name": "단일 특화",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 21008,
+                "name": "각개 대책",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22007,
+                "name": "강공 마스터",
+                "level": 4,
+                "exposure": 1
+              },
+              {
+                "id": 23007,
+                "name": "피와 칼의 전환",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 23011,
+                "name": "정화 환류",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 24004,
+                "name": "탁류 강화",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 24007,
+                "name": "강공 태세",
+                "level": 3,
+                "exposure": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "checks": [
+      {
+        "before": 375818.011,
+        "after": 375567.029
+      },
+      {
+        "before": 191177.71300000002,
+        "after": 191122.019
+      }
+    ],
+    "ms": 32959
+  },
+  {
+    "name": "2_벡터",
+    "trials": 26844,
+    "search": {
+      "screened": 2034199,
+      "beam": 4,
+      "pair": 2,
+      "transfer": 0,
+      "joint": 2,
+      "single": 0,
+      "initial": 6603.541881318206,
+      "final": 6619.984899536054,
+      "before": {
+        "main": 75,
+        "sub": 64,
+        "duplicate": 6,
+        "excess": 0,
+        "offType": 0,
+        "critWaste": 1,
+        "untriggered": 1,
+        "stableDamage": 0,
+        "points": 288.6760697589933,
+        "details": [
+          {
+            "id": 1044,
+            "main": 15,
+            "sub": 11,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 0,
+            "offType": 0,
+            "critWaste": 1,
+            "lines": [
+              {
+                "id": 11004,
+                "name": "환형 수호",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 13004,
+                "name": "전의 고양",
+                "level": 6,
+                "exposure": 1
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 21006,
+                "name": "물리 저항",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22001,
+                "name": "연소 강타",
+                "level": 3,
+                "exposure": 0.9812267579445572
+              },
+              {
+                "id": 22011,
+                "name": "피에 굶주린 칼날",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 23007,
+                "name": "피와 칼의 전환",
+                "level": 5,
+                "exposure": 1
+              },
+              {
+                "id": 23009,
+                "name": "안정 휴식",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 23010,
+                "name": "생명 휴식",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 24001,
+                "name": "연소 강화",
+                "level": 3,
+                "exposure": 0.9812267579445572
+              },
+              {
+                "id": 24011,
+                "name": "치명 강화",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 13001,
+                "name": "공격 협동",
+                "level": 6,
+                "exposure": 1
+              }
+            ]
+          },
+          {
+            "id": 1069,
+            "main": 9,
+            "sub": 15,
+            "duplicate": 6,
+            "excess": 0,
+            "stableDamage": 0,
+            "offType": 0,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 11001,
+                "name": "생명 강화",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 13004,
+                "name": "전의 고양",
+                "level": 6,
+                "exposure": 0.8471206836894671
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 3,
+                "exposure": 0.8471206836894671
+              },
+              {
+                "id": 21011,
+                "name": "눈에는 눈",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22001,
+                "name": "연소 강타",
+                "level": 1,
+                "exposure": 0.8471206836894671
+              },
+              {
+                "id": 22007,
+                "name": "강공 마스터",
+                "level": 3,
+                "exposure": 0.8471206836894671
+              },
+              {
+                "id": 23007,
+                "name": "피와 칼의 전환",
+                "level": 2,
+                "exposure": 0.8471206836894671
+              },
+              {
+                "id": 23009,
+                "name": "안정 휴식",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 24007,
+                "name": "강공 태세",
+                "level": 3,
+                "exposure": 0.8471206836894671
+              },
+              {
+                "id": 24010,
+                "name": "저격 엘리트",
+                "level": 1,
+                "exposure": 0.8471206836894671
+              },
+              {
+                "id": 23001,
+                "name": "연소 협동",
+                "level": 5,
+                "exposure": 0.6763352670049199
+              }
+            ]
+          },
+          {
+            "id": 1062,
+            "main": 15,
+            "sub": 13,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 0,
+            "offType": 0,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 11003,
+                "name": "단일 방어",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 12001,
+                "name": "강타 강화",
+                "level": 3,
+                "exposure": 0.9663439193464736
+              },
+              {
+                "id": 12002,
+                "name": "참수 칼날",
+                "level": 3,
+                "exposure": 0.9663439193464736
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 6,
+                "exposure": 1
+              },
+              {
+                "id": 14002,
+                "name": "왕좌 분쇄",
+                "level": 3,
+                "exposure": 0.9663439193464736
+              },
+              {
+                "id": 21007,
+                "name": "돌파 대책",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22001,
+                "name": "연소 강타",
+                "level": 5,
+                "exposure": 0.9663439193464736
+              },
+              {
+                "id": 23007,
+                "name": "피와 칼의 전환",
+                "level": 2,
+                "exposure": 1
+              },
+              {
+                "id": 23010,
+                "name": "생명 휴식",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 24001,
+                "name": "연소 강화",
+                "level": 3,
+                "exposure": 0.9663439193464736
+              },
+              {
+                "id": 24007,
+                "name": "강공 태세",
+                "level": 3,
+                "exposure": 0.6900944691212719
+              }
+            ]
+          },
+          {
+            "id": 1048,
+            "main": 18,
+            "sub": 13,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 0,
+            "offType": 0,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 12001,
+                "name": "강타 강화",
+                "level": 3,
+                "exposure": 0.9928792953727825
+              },
+              {
+                "id": 12002,
+                "name": "참수 칼날",
+                "level": 6,
+                "exposure": 0.9928792953727825
+              },
+              {
+                "id": 12003,
+                "name": "단일 중격",
+                "level": 3,
+                "exposure": 0.8284129566991114
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 6,
+                "exposure": 1
+              },
+              {
+                "id": 21002,
+                "name": "빙결 저항",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22001,
+                "name": "연소 강타",
+                "level": 3,
+                "exposure": 0.9928792953727825
+              },
+              {
+                "id": 23007,
+                "name": "피와 칼의 전환",
+                "level": 5,
+                "exposure": 1
+              },
+              {
+                "id": 24001,
+                "name": "연소 강화",
+                "level": 5,
+                "exposure": 0.9928792953727825
+              }
+            ]
+          },
+          {
+            "id": 1074,
+            "main": 18,
+            "sub": 12,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 0,
+            "offType": 0,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 12002,
+                "name": "참수 칼날",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 12004,
+                "name": "범위 강타",
+                "level": 3,
+                "exposure": 0.9618452626092083
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 6,
+                "exposure": 1
+              },
+              {
+                "id": 14002,
+                "name": "왕좌 분쇄",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 14004,
+                "name": "범위 특화",
+                "level": 3,
+                "exposure": 0.9618452626092083
+              },
+              {
+                "id": 21004,
+                "name": "탁류 저항",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 21010,
+                "name": "백병전 대책",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22007,
+                "name": "강공 마스터",
+                "level": 4,
+                "exposure": 1
+              },
+              {
+                "id": 22010,
+                "name": "백병전 엘리트",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 24007,
+                "name": "강공 태세",
+                "level": 2,
+                "exposure": 1
+              },
+              {
+                "id": 24011,
+                "name": "치명 강화",
+                "level": 1,
+                "exposure": 1
+              },
+              {
+                "id": 22005,
+                "name": "전도 강타",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 24004,
+                "name": "탁류 강화",
+                "level": 2,
+                "exposure": 1
+              }
+            ]
+          }
+        ]
+      },
+      "after": {
+        "main": 75,
+        "sub": 67,
+        "duplicate": 0,
+        "excess": 0,
+        "offType": 0,
+        "critWaste": 0,
+        "untriggered": 0,
+        "stableDamage": 7,
+        "points": 320.44683794330285,
+        "details": [
+          {
+            "id": 1044,
+            "main": 9,
+            "sub": 12,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 0,
+            "offType": 0,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 11004,
+                "name": "환형 수호",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 13003,
+                "name": "치료 강화",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 13004,
+                "name": "전의 고양",
+                "level": 6,
+                "exposure": 1
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 21008,
+                "name": "각개 대책",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22001,
+                "name": "연소 강타",
+                "level": 3,
+                "exposure": 0.9812267579445572
+              },
+              {
+                "id": 23007,
+                "name": "피와 칼의 전환",
+                "level": 4,
+                "exposure": 1
+              },
+              {
+                "id": 23009,
+                "name": "안정 휴식",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 24007,
+                "name": "강공 태세",
+                "level": 5,
+                "exposure": 0.8929703346855984
+              },
+              {
+                "id": 13002,
+                "name": "생명 협동",
+                "level": 0,
+                "exposure": 0
+              }
+            ]
+          },
+          {
+            "id": 1069,
+            "main": 15,
+            "sub": 15,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 0,
+            "offType": 0,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 11001,
+                "name": "생명 강화",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 13004,
+                "name": "전의 고양",
+                "level": 6,
+                "exposure": 0.8471206836894671
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 3,
+                "exposure": 0.8471206836894671
+              },
+              {
+                "id": 21011,
+                "name": "눈에는 눈",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22001,
+                "name": "연소 강타",
+                "level": 1,
+                "exposure": 0.8471206836894671
+              },
+              {
+                "id": 22007,
+                "name": "강공 마스터",
+                "level": 3,
+                "exposure": 0.8471206836894671
+              },
+              {
+                "id": 23007,
+                "name": "피와 칼의 전환",
+                "level": 2,
+                "exposure": 0.8471206836894671
+              },
+              {
+                "id": 23009,
+                "name": "안정 휴식",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 24001,
+                "name": "연소 강화",
+                "level": 3,
+                "exposure": 0.8471206836894671
+              },
+              {
+                "id": 24010,
+                "name": "저격 엘리트",
+                "level": 1,
+                "exposure": 0.8471206836894671
+              },
+              {
+                "id": 13001,
+                "name": "공격 협동",
+                "level": 6,
+                "exposure": 1
+              },
+              {
+                "id": 23001,
+                "name": "연소 협동",
+                "level": 5,
+                "exposure": 0.6763352670049199
+              }
+            ]
+          },
+          {
+            "id": 1062,
+            "main": 15,
+            "sub": 13,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 1,
+            "offType": 0,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 11003,
+                "name": "단일 방어",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 12001,
+                "name": "강타 강화",
+                "level": 3,
+                "exposure": 0.9663439193464736
+              },
+              {
+                "id": 12002,
+                "name": "참수 칼날",
+                "level": 3,
+                "exposure": 0.9663439193464736
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 6,
+                "exposure": 1
+              },
+              {
+                "id": 14002,
+                "name": "왕좌 분쇄",
+                "level": 3,
+                "exposure": 0.9663439193464736
+              },
+              {
+                "id": 21007,
+                "name": "돌파 대책",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22001,
+                "name": "연소 강타",
+                "level": 5,
+                "exposure": 0.9663439193464736
+              },
+              {
+                "id": 22009,
+                "name": "진동 충격",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 23007,
+                "name": "피와 칼의 전환",
+                "level": 2,
+                "exposure": 1
+              },
+              {
+                "id": 24001,
+                "name": "연소 강화",
+                "level": 3,
+                "exposure": 0.9663439193464736
+              },
+              {
+                "id": 24007,
+                "name": "강공 태세",
+                "level": 3,
+                "exposure": 0.6900944691212719
+              }
+            ]
+          },
+          {
+            "id": 1048,
+            "main": 18,
+            "sub": 14,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 6,
+            "offType": 0,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 12001,
+                "name": "강타 강화",
+                "level": 3,
+                "exposure": 0.9928792953727825
+              },
+              {
+                "id": 12002,
+                "name": "참수 칼날",
+                "level": 3,
+                "exposure": 0.9928792953727825
+              },
+              {
+                "id": 12003,
+                "name": "단일 중격",
+                "level": 6,
+                "exposure": 0.8284129566991114
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 14002,
+                "name": "왕좌 분쇄",
+                "level": 3,
+                "exposure": 0.9928792953727825
+              },
+              {
+                "id": 21006,
+                "name": "물리 저항",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22001,
+                "name": "연소 강타",
+                "level": 5,
+                "exposure": 0.9928792953727825
+              },
+              {
+                "id": 22008,
+                "name": "급습 마스터",
+                "level": 2,
+                "exposure": 0.4750844508603495
+              },
+              {
+                "id": 23007,
+                "name": "피와 칼의 전환",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 23010,
+                "name": "생명 휴식",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 24001,
+                "name": "연소 강화",
+                "level": 3,
+                "exposure": 0.9928792953727825
+              },
+              {
+                "id": 24011,
+                "name": "치명 강화",
+                "level": 1,
+                "exposure": 0.9928792953727825
+              }
+            ]
+          },
+          {
+            "id": 1074,
+            "main": 18,
+            "sub": 13,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 0,
+            "offType": 0,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 12002,
+                "name": "참수 칼날",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 12004,
+                "name": "범위 강타",
+                "level": 3,
+                "exposure": 0.9618452626092083
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 6,
+                "exposure": 1
+              },
+              {
+                "id": 14002,
+                "name": "왕좌 분쇄",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 14004,
+                "name": "범위 특화",
+                "level": 3,
+                "exposure": 0.9618452626092083
+              },
+              {
+                "id": 21004,
+                "name": "탁류 저항",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22007,
+                "name": "강공 마스터",
+                "level": 4,
+                "exposure": 1
+              },
+              {
+                "id": 24011,
+                "name": "치명 강화",
+                "level": 1,
+                "exposure": 1
+              },
+              {
+                "id": 22003,
+                "name": "산성 강타",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 24004,
+                "name": "탁류 강화",
+                "level": 5,
+                "exposure": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "checks": [
+      {
+        "before": 498860.92,
+        "after": 498359.16000000003
+      },
+      {
+        "before": 229820.4,
+        "after": 230054.32
+      }
+    ],
+    "ms": 30527
+  },
+  {
+    "name": "3_클루카이",
+    "trials": 31077,
+    "search": {
+      "screened": 1783163,
+      "beam": 1,
+      "pair": 0,
+      "transfer": 0,
+      "joint": 0,
+      "single": 0,
+      "initial": 6662.516351256551,
+      "final": 6662.943155842688,
+      "before": {
+        "main": 87,
+        "sub": 61,
+        "duplicate": 0,
+        "excess": 1,
+        "offType": 2,
+        "critWaste": 0,
+        "untriggered": 2,
+        "stableDamage": 0,
+        "points": 319.5863787931709,
+        "details": [
+          {
+            "id": 1052,
+            "main": 15,
+            "sub": 13,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 0,
+            "offType": 0,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 11003,
+                "name": "단일 방어",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 12004,
+                "name": "범위 강타",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 6,
+                "exposure": 1
+              },
+              {
+                "id": 14002,
+                "name": "왕좌 분쇄",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 14004,
+                "name": "범위 특화",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 21005,
+                "name": "전도 저항",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22003,
+                "name": "산성 강타",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 22007,
+                "name": "강공 마스터",
+                "level": 2,
+                "exposure": 0.9339890307508492
+              },
+              {
+                "id": 24003,
+                "name": "산성 강화",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 24007,
+                "name": "강공 태세",
+                "level": 5,
+                "exposure": 0.9339890307508492
+              }
+            ]
+          },
+          {
+            "id": 1071,
+            "main": 18,
+            "sub": 13,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 0,
+            "offType": 0,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 13004,
+                "name": "전의 고양",
+                "level": 6,
+                "exposure": 0.6064943153317279
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 3,
+                "exposure": 0.6064943153317279
+              },
+              {
+                "id": 14004,
+                "name": "범위 특화",
+                "level": 3,
+                "exposure": 0.6064943153317279
+              },
+              {
+                "id": 21006,
+                "name": "물리 저항",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22011,
+                "name": "피에 굶주린 칼날",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 23007,
+                "name": "피와 칼의 전환",
+                "level": 4,
+                "exposure": 0.6064943153317279
+              },
+              {
+                "id": 23009,
+                "name": "안정 휴식",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 24003,
+                "name": "산성 강화",
+                "level": 3,
+                "exposure": 0.6064943153317279
+              },
+              {
+                "id": 24011,
+                "name": "치명 강화",
+                "level": 1,
+                "exposure": 0.6064943153317279
+              },
+              {
+                "id": 13001,
+                "name": "공격 협동",
+                "level": 6,
+                "exposure": 0.9999999999999998
+              },
+              {
+                "id": 23003,
+                "name": "산성 협동",
+                "level": 5,
+                "exposure": 0.8552829470176204
+              }
+            ]
+          },
+          {
+            "id": 1078,
+            "main": 18,
+            "sub": 11,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 0,
+            "offType": 2,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 12002,
+                "name": "참수 칼날",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 12004,
+                "name": "범위 강타",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 6,
+                "exposure": 1
+              },
+              {
+                "id": 14002,
+                "name": "왕좌 분쇄",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 14004,
+                "name": "범위 특화",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 21003,
+                "name": "산성 저항",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22003,
+                "name": "산성 강타",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 23007,
+                "name": "피와 칼의 전환",
+                "level": 4,
+                "exposure": 1
+              },
+              {
+                "id": 24004,
+                "name": "탁류 강화",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 24007,
+                "name": "강공 태세",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 24011,
+                "name": "치명 강화",
+                "level": 1,
+                "exposure": 1
+              }
+            ]
+          },
+          {
+            "id": 1074,
+            "main": 18,
+            "sub": 12,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 0,
+            "offType": 0,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 12002,
+                "name": "참수 칼날",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 12004,
+                "name": "범위 강타",
+                "level": 3,
+                "exposure": 0.9580119494550504
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 6,
+                "exposure": 1
+              },
+              {
+                "id": 14002,
+                "name": "왕좌 분쇄",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 14004,
+                "name": "범위 특화",
+                "level": 3,
+                "exposure": 0.9580119494550504
+              },
+              {
+                "id": 21002,
+                "name": "빙결 저항",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22007,
+                "name": "강공 마스터",
+                "level": 4,
+                "exposure": 1
+              },
+              {
+                "id": 23010,
+                "name": "생명 휴식",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 23011,
+                "name": "정화 환류",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22001,
+                "name": "연소 강타",
+                "level": 5,
+                "exposure": 1
+              },
+              {
+                "id": 24004,
+                "name": "탁류 강화",
+                "level": 3,
+                "exposure": 1
+              }
+            ]
+          },
+          {
+            "id": 1075,
+            "main": 18,
+            "sub": 12,
+            "duplicate": 0,
+            "excess": 1,
+            "stableDamage": 0,
+            "offType": 0,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 12001,
+                "name": "강타 강화",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 12002,
+                "name": "참수 칼날",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 6,
+                "exposure": 1
+              },
+              {
+                "id": 14002,
+                "name": "왕좌 분쇄",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 14003,
+                "name": "단일 특화",
+                "level": 3,
+                "exposure": 0.6321427627306564
+              },
+              {
+                "id": 21008,
+                "name": "각개 대책",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22008,
+                "name": "급습 마스터",
+                "level": 2,
+                "exposure": 0.29147669547788707
+              },
+              {
+                "id": 22010,
+                "name": "백병전 엘리트",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 24003,
+                "name": "산성 강화",
+                "level": 5,
+                "exposure": 1
+              },
+              {
+                "id": 24007,
+                "name": "강공 태세",
+                "level": 4,
+                "exposure": 0.7085233045221129
+              },
+              {
+                "id": 24011,
+                "name": "치명 강화",
+                "level": 1,
+                "exposure": 1
+              }
+            ]
+          }
+        ]
+      },
+      "after": {
+        "main": 87,
+        "sub": 66,
+        "duplicate": 0,
+        "excess": 0,
+        "offType": 0,
+        "critWaste": 0,
+        "untriggered": 1,
+        "stableDamage": 1,
+        "points": 334.8361331485206,
+        "details": [
+          {
+            "id": 1052,
+            "main": 15,
+            "sub": 13,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 1,
+            "offType": 0,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 11003,
+                "name": "단일 방어",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 12004,
+                "name": "범위 강타",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 6,
+                "exposure": 1
+              },
+              {
+                "id": 14002,
+                "name": "왕좌 분쇄",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 14004,
+                "name": "범위 특화",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 21001,
+                "name": "연소 저항",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22003,
+                "name": "산성 강타",
+                "level": 5,
+                "exposure": 1
+              },
+              {
+                "id": 22007,
+                "name": "강공 마스터",
+                "level": 2,
+                "exposure": 0.9339890307508492
+              },
+              {
+                "id": 22009,
+                "name": "진동 충격",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 24003,
+                "name": "산성 강화",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 24007,
+                "name": "강공 태세",
+                "level": 3,
+                "exposure": 0.9339890307508492
+              }
+            ]
+          },
+          {
+            "id": 1071,
+            "main": 18,
+            "sub": 14,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 0,
+            "offType": 0,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 13004,
+                "name": "전의 고양",
+                "level": 6,
+                "exposure": 0.6064943153317279
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 3,
+                "exposure": 0.6064943153317279
+              },
+              {
+                "id": 14004,
+                "name": "범위 특화",
+                "level": 3,
+                "exposure": 0.6064943153317279
+              },
+              {
+                "id": 21006,
+                "name": "물리 저항",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22007,
+                "name": "강공 마스터",
+                "level": 3,
+                "exposure": 0.4980929684544765
+              },
+              {
+                "id": 22011,
+                "name": "피에 굶주린 칼날",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 23007,
+                "name": "피와 칼의 전환",
+                "level": 2,
+                "exposure": 0.6064943153317279
+              },
+              {
+                "id": 24003,
+                "name": "산성 강화",
+                "level": 3,
+                "exposure": 0.6064943153317279
+              },
+              {
+                "id": 24011,
+                "name": "치명 강화",
+                "level": 1,
+                "exposure": 0.6064943153317279
+              },
+              {
+                "id": 13001,
+                "name": "공격 협동",
+                "level": 6,
+                "exposure": 0.9999999999999998
+              },
+              {
+                "id": 23003,
+                "name": "산성 협동",
+                "level": 5,
+                "exposure": 0.8552829470176204
+              }
+            ]
+          },
+          {
+            "id": 1078,
+            "main": 18,
+            "sub": 12,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 0,
+            "offType": 0,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 12002,
+                "name": "참수 칼날",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 12004,
+                "name": "범위 강타",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 6,
+                "exposure": 1
+              },
+              {
+                "id": 14002,
+                "name": "왕좌 분쇄",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 14004,
+                "name": "범위 특화",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 21003,
+                "name": "산성 저항",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22003,
+                "name": "산성 강타",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 22007,
+                "name": "강공 마스터",
+                "level": 4,
+                "exposure": 1
+              },
+              {
+                "id": 23007,
+                "name": "피와 칼의 전환",
+                "level": 2,
+                "exposure": 1
+              },
+              {
+                "id": 23011,
+                "name": "정화 환류",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 24003,
+                "name": "산성 강화",
+                "level": 3,
+                "exposure": 1
+              }
+            ]
+          },
+          {
+            "id": 1074,
+            "main": 18,
+            "sub": 14,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 0,
+            "offType": 0,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 12002,
+                "name": "참수 칼날",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 12004,
+                "name": "범위 강타",
+                "level": 3,
+                "exposure": 0.9580119494550504
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 6,
+                "exposure": 1
+              },
+              {
+                "id": 14002,
+                "name": "왕좌 분쇄",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 14004,
+                "name": "범위 특화",
+                "level": 3,
+                "exposure": 0.9580119494550504
+              },
+              {
+                "id": 21002,
+                "name": "빙결 저항",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 24007,
+                "name": "강공 태세",
+                "level": 5,
+                "exposure": 1
+              },
+              {
+                "id": 24011,
+                "name": "치명 강화",
+                "level": 1,
+                "exposure": 1
+              },
+              {
+                "id": 22001,
+                "name": "연소 강타",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 24004,
+                "name": "탁류 강화",
+                "level": 5,
+                "exposure": 1
+              }
+            ]
+          },
+          {
+            "id": 1075,
+            "main": 18,
+            "sub": 13,
+            "duplicate": 0,
+            "excess": 0,
+            "stableDamage": 0,
+            "offType": 0,
+            "critWaste": 0,
+            "lines": [
+              {
+                "id": 12002,
+                "name": "참수 칼날",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 12003,
+                "name": "단일 중격",
+                "level": 3,
+                "exposure": 0.6321427627306564
+              },
+              {
+                "id": 14001,
+                "name": "공격 강화",
+                "level": 6,
+                "exposure": 1
+              },
+              {
+                "id": 14002,
+                "name": "왕좌 분쇄",
+                "level": 3,
+                "exposure": 1
+              },
+              {
+                "id": 14003,
+                "name": "단일 특화",
+                "level": 3,
+                "exposure": 0.6321427627306564
+              },
+              {
+                "id": 21008,
+                "name": "각개 대책",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 22008,
+                "name": "급습 마스터",
+                "level": 2,
+                "exposure": 0.29147669547788707
+              },
+              {
+                "id": 23007,
+                "name": "피와 칼의 전환",
+                "level": 5,
+                "exposure": 1
+              },
+              {
+                "id": 23010,
+                "name": "생명 휴식",
+                "level": 0,
+                "exposure": 0
+              },
+              {
+                "id": 24003,
+                "name": "산성 강화",
+                "level": 5,
+                "exposure": 1
+              },
+              {
+                "id": 24011,
+                "name": "치명 강화",
+                "level": 1,
+                "exposure": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "checks": [
+      {
+        "before": 735510.729,
+        "after": 734135.3820000001
+      },
+      {
+        "before": 483394.15,
+        "after": 483080.71200000006
+      }
+    ],
+    "ms": 25576
+  }
+]

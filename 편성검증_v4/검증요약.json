@@ -1,0 +1,422 @@
+[
+  {
+    "head": "1조  스프링필드 / 미틸 / 콜레다 / OTs-14 / 토로로",
+    "total": {
+      "weapon": 1,
+      "mods": 4,
+      "fixed": 3,
+      "keys": 9,
+      "parts": 23
+    },
+    "tests": [
+      {
+        "overall": "신규",
+        "remoldOnly": "신규"
+      },
+      {
+        "overall": "신규",
+        "remoldOnly": "신규"
+      }
+    ],
+    "sensitivity": [
+      {
+        "title": "일부 연계 축소",
+        "win": "신규"
+      },
+      {
+        "title": "지원·반격 미발동",
+        "win": "신규"
+      },
+      {
+        "title": "소환물 공격 미발동",
+        "win": "신규"
+      },
+      {
+        "title": "방어 감소 30% 동시 적용",
+        "win": "신규"
+      }
+    ],
+    "data": [
+      {
+        "id": 1047,
+        "diff": {
+          "weapon": 1,
+          "mods": 0,
+          "fixed": 1,
+          "keys": 3,
+          "parts": 5
+        },
+        "shares": [
+          26,
+          49,
+          25,
+          0
+        ],
+        "core": [
+          6,
+          6
+        ]
+      },
+      {
+        "id": 1077,
+        "diff": {
+          "weapon": 0,
+          "mods": 0,
+          "fixed": 1,
+          "keys": 2,
+          "parts": 5
+        },
+        "shares": [
+          57,
+          0,
+          0,
+          43
+        ],
+        "core": [
+          6,
+          6
+        ]
+      },
+      {
+        "id": 1079,
+        "diff": {
+          "weapon": 0,
+          "mods": 2,
+          "fixed": 0,
+          "keys": 1,
+          "parts": 4
+        },
+        "shares": [
+          30,
+          0,
+          30,
+          40
+        ],
+        "core": [
+          5,
+          6
+        ]
+      },
+      {
+        "id": 1074,
+        "diff": {
+          "weapon": 0,
+          "mods": 0,
+          "fixed": 0,
+          "keys": 2,
+          "parts": 4
+        },
+        "shares": [
+          100,
+          0,
+          0,
+          0
+        ],
+        "core": [
+          6,
+          5
+        ]
+      },
+      {
+        "id": 1025,
+        "diff": {
+          "weapon": 0,
+          "mods": 2,
+          "fixed": 1,
+          "keys": 1,
+          "parts": 5
+        },
+        "shares": [
+          100,
+          0,
+          0,
+          0
+        ],
+        "core": [
+          6,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "head": "2조  벡터 / 로렐라이 / 루이스 / 추화 / OTs-14",
+    "total": {
+      "weapon": 2,
+      "mods": 0,
+      "fixed": 3,
+      "keys": 13,
+      "parts": 21
+    },
+    "tests": [
+      {
+        "overall": "신규",
+        "remoldOnly": "신규"
+      },
+      {
+        "overall": "신규",
+        "remoldOnly": "신규"
+      }
+    ],
+    "sensitivity": [
+      {
+        "title": "일부 연계 축소",
+        "win": "신규"
+      },
+      {
+        "title": "지원·반격 미발동",
+        "win": "신규"
+      },
+      {
+        "title": "소환물 공격 미발동",
+        "win": "신규"
+      },
+      {
+        "title": "방어 감소 30% 동시 적용",
+        "win": "신규"
+      }
+    ],
+    "data": [
+      {
+        "id": 1044,
+        "diff": {
+          "weapon": 0,
+          "mods": 0,
+          "fixed": 0,
+          "keys": 3,
+          "parts": 4
+        },
+        "shares": [
+          85,
+          15,
+          0,
+          0
+        ],
+        "core": [
+          6,
+          6
+        ]
+      },
+      {
+        "id": 1069,
+        "diff": {
+          "weapon": 1,
+          "mods": 0,
+          "fixed": 1,
+          "keys": 2,
+          "parts": 3
+        },
+        "shares": [
+          81,
+          0,
+          0,
+          19
+        ],
+        "core": [
+          5,
+          5
+        ]
+      },
+      {
+        "id": 1062,
+        "diff": {
+          "weapon": 1,
+          "mods": 0,
+          "fixed": 1,
+          "keys": 2,
+          "parts": 4
+        },
+        "shares": [
+          66,
+          34,
+          0,
+          0
+        ],
+        "core": [
+          6,
+          6
+        ]
+      },
+      {
+        "id": 1048,
+        "diff": {
+          "weapon": 0,
+          "mods": 0,
+          "fixed": 1,
+          "keys": 3,
+          "parts": 5
+        },
+        "shares": [
+          74,
+          26,
+          0,
+          0
+        ],
+        "core": [
+          5,
+          5
+        ]
+      },
+      {
+        "id": 1074,
+        "diff": {
+          "weapon": 0,
+          "mods": 0,
+          "fixed": 0,
+          "keys": 3,
+          "parts": 5
+        },
+        "shares": [
+          100,
+          0,
+          0,
+          0
+        ],
+        "core": [
+          6,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "head": "3조  클루카이 / 바스티 / 페일린 / OTs-14 / 네메시스·연광",
+    "total": {
+      "weapon": 3,
+      "mods": 12,
+      "fixed": 1,
+      "keys": 14,
+      "parts": 24
+    },
+    "tests": [
+      {
+        "overall": "신규",
+        "remoldOnly": "신규"
+      },
+      {
+        "overall": "신규",
+        "remoldOnly": "신규"
+      }
+    ],
+    "sensitivity": [
+      {
+        "title": "일부 연계 축소",
+        "win": "신규"
+      },
+      {
+        "title": "지원·반격 미발동",
+        "win": "신규"
+      },
+      {
+        "title": "소환물 공격 미발동",
+        "win": "신규"
+      },
+      {
+        "title": "방어 감소 30% 동시 적용",
+        "win": "신규"
+      }
+    ],
+    "data": [
+      {
+        "id": 1052,
+        "diff": {
+          "weapon": 1,
+          "mods": 4,
+          "fixed": 0,
+          "keys": 3,
+          "parts": 3
+        },
+        "shares": [
+          87,
+          0,
+          13,
+          0
+        ],
+        "core": [
+          6,
+          6
+        ]
+      },
+      {
+        "id": 1071,
+        "diff": {
+          "weapon": 0,
+          "mods": 0,
+          "fixed": 0,
+          "keys": 3,
+          "parts": 4
+        },
+        "shares": [
+          33,
+          22,
+          0,
+          45
+        ],
+        "core": [
+          5,
+          5
+        ]
+      },
+      {
+        "id": 1078,
+        "diff": {
+          "weapon": 1,
+          "mods": 4,
+          "fixed": 1,
+          "keys": 3,
+          "parts": 6
+        },
+        "shares": [
+          100,
+          0,
+          0,
+          0
+        ],
+        "core": [
+          5,
+          6
+        ]
+      },
+      {
+        "id": 1074,
+        "diff": {
+          "weapon": 1,
+          "mods": 4,
+          "fixed": 0,
+          "keys": 2,
+          "parts": 5
+        },
+        "shares": [
+          100,
+          0,
+          0,
+          0
+        ],
+        "core": [
+          5,
+          6
+        ]
+      },
+      {
+        "id": 1075,
+        "diff": {
+          "weapon": 0,
+          "mods": 0,
+          "fixed": 0,
+          "keys": 3,
+          "parts": 6
+        },
+        "shares": [
+          58,
+          42,
+          0,
+          0
+        ],
+        "core": [
+          6,
+          6
+        ]
+      }
+    ]
+  }
+]

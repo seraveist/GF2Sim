@@ -1,0 +1,44 @@
+[
+  {
+    "name": "1_스프링필드",
+    "version": "7.1",
+    "ms": 13387,
+    "workerCount": 0,
+    "trials": 18361
+  },
+  {
+    "name": "1_스프링필드",
+    "version": "8",
+    "ms": 1309,
+    "workerCount": 1,
+    "trials": 795
+  },
+  {
+    "name": "2_벡터",
+    "version": "8",
+    "ms": 1526,
+    "workerCount": 1,
+    "trials": 890
+  },
+  {
+    "name": "2_벡터",
+    "version": "7.1",
+    "ms": 9171,
+    "workerCount": 0,
+    "trials": 19491
+  },
+  {
+    "name": "3_클루카이",
+    "version": "7.1",
+    "ms": 7927,
+    "workerCount": 0,
+    "trials": 21252
+  },
+  {
+    "name": "3_클루카이",
+    "version": "8",
+    "ms": 1542,
+    "workerCount": 1,
+    "trials": 830
+  }
+]

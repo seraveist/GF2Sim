@@ -1,0 +1,92 @@
+[
+  {
+    "name": "1_스프링필드",
+    "trials": 28817,
+    "search": {
+      "screened": 470034,
+      "beam": 3,
+      "pair": 2,
+      "transfer": 1,
+      "single": 0,
+      "initial": 368192.39780757995,
+      "final": 368442.0799615281,
+      "practical": {
+        "start": 18,
+        "chosen": 15,
+        "robustGain": 0.0011828629304095895,
+        "retainedGain": 0.0010933041420471135
+      }
+    },
+    "checks": [
+      {
+        "before": 375503.9550000001,
+        "after": 375818.011
+      },
+      {
+        "before": 190776.359,
+        "after": 191177.71300000002
+      }
+    ],
+    "ms": 18714
+  },
+  {
+    "name": "2_벡터",
+    "trials": 27768,
+    "search": {
+      "screened": 461785,
+      "beam": 1,
+      "pair": 3,
+      "transfer": 2,
+      "single": 0,
+      "initial": 477599.5815529266,
+      "final": 477803.4757600829,
+      "practical": {
+        "start": 9,
+        "chosen": 1,
+        "robustGain": 0.00014617558288376742,
+        "retainedGain": 0.00014617558288376742
+      }
+    },
+    "checks": [
+      {
+        "before": 498843.2,
+        "after": 498860.92
+      },
+      {
+        "before": 229725.36,
+        "after": 229820.4
+      }
+    ],
+    "ms": 23626
+  },
+  {
+    "name": "3_클루카이",
+    "trials": 28435,
+    "search": {
+      "screened": 482191,
+      "beam": 3,
+      "pair": 1,
+      "transfer": 0,
+      "single": 0,
+      "initial": 593902.5868531374,
+      "final": 594146.0799588398,
+      "practical": {
+        "start": 21,
+        "chosen": 13,
+        "robustGain": 0.0013421691597153007,
+        "retainedGain": 0.0013150873150422626
+      }
+    },
+    "checks": [
+      {
+        "before": 734844.725,
+        "after": 735510.729
+      },
+      {
+        "before": 483248.203,
+        "after": 483394.15
+      }
+    ],
+    "ms": 24694
+  }
+]
