@@ -1,0 +1,451 @@
+{
+ "1001": {
+  "Instantaneous Slash": "melee",
+  "Crushing Revolution": "melee",
+  "Quenching Slash": "melee",
+  "Slaughter Sequence": "melee",
+  "Embers": "none"
+ },
+ "1008": {
+  "Victory Portent": "heavy",
+  "Enlightened Star": "heavy",
+  "Penetrating Casket": "heavy",
+  "Stellar Pursuit": "none",
+  "Remote Observation": "none"
+ },
+ "1009": {
+  "Quick Reaction": "light",
+  "Crisis Aid": "none",
+  "Battlefield Glow": "none",
+  "Emergency Treatment": "none",
+  "Medical Contingency": "none"
+ },
+ "1013": {
+  "Territory Awareness": "light",
+  "Wild Extinction": "light",
+  "Leaping Pursuit": "light",
+  "Hunting Strategy": "none",
+  "King's Authority": "none"
+ },
+ "1015": {
+  "Live Interaction": "shell",
+  "All Out Performance": "shell",
+  "Exclusive Stage": "none",
+  "Infectious Enthusiasm": "none",
+  "Idol Talent": "none"
+ },
+ "1017": {
+  "Fire Command": "medium",
+  "Heavy Suppression": "medium",
+  "Perfect Cover": "none",
+  "Explosive Bombardment": "none",
+  "Timely Maintenance": "none"
+ },
+ "1021": {
+  "Rapid Overwrite": "heavy",
+  "Fixed Erosion": "heavy",
+  "Domain Suppression": "none",
+  "Multi-Compilation": "heavy",
+  "Chain Reaction": "none"
+ },
+ "1022": {
+  "Love Shot": "medium",
+  "Boiling Soundwaves": "medium",
+  "Perfect Rising Tone": "medium",
+  "Highlight Moment": "none",
+  "Makeup Organization": "none"
+ },
+ "1023": {
+  "Daybreak": "heavy",
+  "Hero's Code": "heavy",
+  "Marzanna's Sanction": "none",
+  "Book of Prophecy": "none",
+  "Blessed Artwork": "none"
+ },
+ "1024": {
+  "Welcome Gift": "light",
+  "Spicy Candy": "light",
+  "Fireworks Festival": "none",
+  "Surprise Box": "none",
+  "Invention of the Century": "none"
+ },
+ "1025": {
+  "Meteor": "medium",
+  "Black Hole Inversion": "medium",
+  "Supernova Impact": "medium",
+  "Morte Lumina": "none",
+  "Aurora Curtain": "medium"
+ },
+ "1026": {
+  "Point Shooting": "light",
+  "Senior's Admonishment": "light",
+  "Friend of Justice": "none",
+  "Sanction Declaration": "light",
+  "Veteran's Skills": "none"
+ },
+ "1027": {
+  "Fuse": "medium",
+  "Common Rail": "medium",
+  "Guide to Victory": "none",
+  "Pressing the Momentum": "none",
+  "Steady Plan": "none"
+ },
+ "1028": {
+  "Cleaning Time": "medium",
+  "Careful Hospitality": "none",
+  "Zucchero's Special Drink": "none",
+  "Afternoon Tea Break": "none",
+  "Maid's Duty": "none"
+ },
+ "1029": {
+  "My Treat": "shell",
+  "Delicious Feast": "none",
+  "Meal Preparation": "shell",
+  "Gourmet Spirit": "none",
+  "Flexible Modification": "none"
+ },
+ "1032": {
+  "Plucking Strings": "medium",
+  "Absolute Tuning": "light",
+  "Qing Shang Harmony": "none",
+  "Ethereal Resonance": "medium",
+  "Swift Harmony": "none"
+ },
+ "1033": {
+  "Patrol Time": "heavy",
+  "Target Victory": "heavy",
+  "Positive Mindset": "none",
+  "Declaration of Victory": "heavy",
+  "Helping Others": "none"
+ },
+ "1034": {
+  "Lone Wolf Territory": "heavy",
+  "Cold Precision Shot": "heavy",
+  "Professional Tactics": "heavy",
+  "Absolute Mental Defense": "none",
+  "Battlefield Insight": "none"
+ },
+ "1035": {
+  "Form-Intention Fist": "medium",
+  "Thunderclap": "melee",
+  "Force Blast": "none",
+  "Rolling Thunder": "medium",
+  "One Final Effort": "none"
+ },
+ "1036": {
+  "Special Discount": "light",
+  "Favorable Cycle": "light",
+  "Comprehensive Rescue": "none",
+  "The Secret to Making Money": "none",
+  "Passion for Shopping": "none"
+ },
+ "1037": {
+  "Warning Shot": "light",
+  "Hunter's Sight": "melee",
+  "Blade Whirlwind": "melee",
+  "Hidden Pursuit": "melee",
+  "Optical Camouflage": "none"
+ },
+ "1038": {
+  "Quick Writing": "heavy",
+  "Perfect Opportunity": "none",
+  "Reliable Cover": "heavy",
+  "Strategist's Plan": "none",
+  "Systematic Breakdown": "none"
+ },
+ "1039": {
+  "Pelting Snowflake": "light",
+  "Winter's Wrath": "light",
+  "Snow's Grace": "none",
+  "Snowfield's Radiance": "none",
+  "Source of Warmth": "none"
+ },
+ "1040": {
+  "Warning Shot": "light",
+  "Honor Guard": "none",
+  "Joint Breakthrough": "none",
+  "Heart of Protection": "light",
+  "United Guards": "none",
+  "Counter Terrorism Support": "light",
+  "Security Monitoring": "none",
+  "Explosion Prevention Measures": "none"
+ },
+ "1041": {
+  "Heartfelt Confession": "shell",
+  "Cryo Rounds": "shell",
+  "Neural Adjustment": "none",
+  "Amplified Courage": "none",
+  "Bonds of Friendship": "none"
+ },
+ "1042": {
+  "Practice Shot": "medium",
+  "Gentle Offensive": "none",
+  "Streamlined Tactics": "medium",
+  "Fortification Protocol": "none",
+  "Delayed Response": "shell"
+ },
+ "1043": {
+  "Practice Shot": "light",
+  "Ruinous Whirl": "melee",
+  "Fissioned Firelight": "light",
+  "No Survivors": "light",
+  "Tomahawk Combo": "none"
+ },
+ "1044": {
+  "Depressive Mentality": "light",
+  "Dead End Meltdown": "light",
+  "Portent of Doom": "none",
+  "Searing Finale": "none",
+  "Perception Block": "none"
+ },
+ "1045": {
+  "Nutcracker Shell": "medium",
+  "Sylvan Vault": "medium",
+  "Crackling Core": "medium",
+  "Leaping Arc": "medium",
+  "Forest's Secrets": "none"
+ },
+ "1047": {
+  "Gentle Approach": "heavy",
+  "Intel Manipulation": "heavy",
+  "Opportune Assistance": "none",
+  "Path of Protection": "none",
+  "Eagle's Vigilance": "none"
+ },
+ "1048": {
+  "Trailblaze": "shell",
+  "Searing Sizzle": "shell",
+  "Soaring Leap": "light",
+  "Boil and Reduce": "none",
+  "Zao Jun's Rule": "none"
+ },
+ "1049": {
+  "Tailored Attack": "light",
+  "Expansive Amplification": "none",
+  "Fight Poison With Poison": "none",
+  "Keyboard Warrior": "none",
+  "Macro Virus": "none"
+ },
+ "1050": {
+  "Piercing Wind": "light",
+  "Shadow Snare": "light",
+  "Wanderer's Acumen": "none",
+  "Skybound Leap": "light",
+  "Shadow Strike": "none"
+ },
+ "1051": {
+  "Bedtime Warmup": "medium",
+  "Dreamquake": "medium",
+  "Dreamless Night": "none",
+  "Dream Wonderland": "none",
+  "Mysterious Nap": "none"
+ },
+ "1052": {
+  "Swift Strike": "medium",
+  "Pinpoint Detonation": "medium",
+  "Overpowering Corrosion": "none",
+  "Devastating Drift": "none",
+  "Elite's Pride": "none"
+ },
+ "1053": {
+  "Passionate Gift": "light",
+  "Venture Capital": "light",
+  "Excess Order": "none",
+  "Final Bid": "none",
+  "Profit Maximization": "none"
+ },
+ "1054": {
+  "Rhythmic Pulse": "medium",
+  "Improv": "medium",
+  "Soul of Dance": "none",
+  "Sparkling Finale": "none",
+  "Main Dancer's Aura": "none",
+  "Best Dancer": "none"
+ },
+ "1055": {
+  "Active Deterrence": "heavy",
+  "K9 Deployment": "heavy",
+  "Judgment Strike": "none",
+  "Righteous Verdict": "heavy",
+  "On-Site Enforcement": "none"
+ },
+ "1056": {
+  "Dangerous Smile": "light",
+  "Rational Suppression": "none",
+  "Ordered Disruption": "light",
+  "Quantum Calculation": "none",
+  "Fox's Scheme": "none"
+ },
+ "1057": {
+  "Ultra Shot": "light",
+  "Light of Bond": "none",
+  "Radiant Memory": "none",
+  "Howling Cyclone": "none",
+  "Critical Insight": "none"
+ },
+ "1058": {
+  "Victory Protocol": "light",
+  "Combat Algorithm": "none",
+  "Computational Crush": "none",
+  "Simulated Partner": "none",
+  "Precognition Foresight": "light"
+ },
+ "1059": {
+  "Repulsive Shot": "shell",
+  "Assault Spray": "none",
+  "Overwhelming Burst": "none",
+  "Glucose Overload": "none",
+  "Sweets Stockpile": "none"
+ },
+ "1060": {
+  "One Strike, Two Cuts": "melee",
+  "Dual-Winged Descent": "none",
+  "Overwrite Trap": "none",
+  "Twofold Rapture": "none",
+  "Synchrony": "none"
+ },
+ "1061": {
+  "Quenching Strike": "heavy",
+  "Reinforcement Protocol": "none",
+  "Demolition Protocol": "none",
+  "Raging Chainblast": "heavy",
+  "Wrench Calibration": "none"
+ },
+ "1062": {
+  "Playtime": "heavy",
+  "Bad Guy Cleanup": "none",
+  "Surprising Funball": "heavy",
+  "Toy Carnival": "heavy",
+  "Tin Soldiers on Parade": "none",
+  "Volley Fire": "none"
+ },
+ "1063": {
+  "Hushed Erasure": "light",
+  "Joint Investigation": "light",
+  "Subjective Sanction": "none",
+  "Hour of Judgement": "none",
+  "Case Controller": "none"
+ },
+ "1064": {
+  "Forced Injection": "light",
+  "Special Care": "none",
+  "Pleasure Trigger": "none",
+  "Masochistic Hallucination": "light",
+  "Surgical Preparation": "none"
+ },
+ "1065": {
+  "Laceration": "medium",
+  "Snow Wolf's Heart": "none",
+  "Frosted Echo": "none",
+  "Nix Requiem": "medium",
+  "Freezing Touch": "none"
+ },
+ "1066": {
+  "Dread Ultimatum": "medium",
+  "Sirius Fall": "none",
+  "Eye of the White Mastiff": "none",
+  "Pile Bunker": "melee",
+  "Mastiff's Pledge": "none",
+  "Base Key": "none"
+ },
+ "1067": {
+  "Guardian": "shell",
+  "Maternal Care": "none",
+  "Covering Charge": "none",
+  "Bannerwatch": "none",
+  "Fearless Valkyrie": "none"
+ },
+ "1068": {
+  "Sakura Chime": "light",
+  "Falling Blossom": "none",
+  "Misfortune Delivery": "light",
+  "Grand Isekai Adventure": "none",
+  "Felicitous Prayer": "none"
+ },
+ "1069": {
+  "Punishment Prelude": "heavy",
+  "Searing Brand": "heavy",
+  "Red-Bound Declaration": "none",
+  "Dolorous Grace": "none",
+  "Queen's Largesse": "none"
+ },
+ "1070": {
+  "Definitely Not 360 Noscope": "heavy",
+  "Perfect Camouflage": "none",
+  "Focused Pursuit": "none",
+  "Heavenpierce": "none",
+  "Careful Contemplation": "none"
+ },
+ "1071": {
+  "Wildcat Impulse": "light",
+  "Bad Influence": "none",
+  "Landmine Girl": "none",
+  "Candy-Coated Carnage": "none",
+  "Color My World": "none"
+ },
+ "1072": {
+  "Linebreaker": "heavy",
+  "Desperate Gambit": "none",
+  "Cavalier's Leap": "none",
+  "One Doll Cavalry": "none",
+  "Shared Vengeance": "none",
+  "Gatling Cannon": "none",
+  "Safety Protocol": "none"
+ },
+ "1073": {
+  "Dreamscape Finale": "melee",
+  "Sanctuary Lauds": "melee",
+  "Death Knell": "melee",
+  "Midnight Vespers": "none",
+  "Requiem": "none"
+ },
+ "1074": {
+  "Shooting Instinct": "medium",
+  "Total Suppression": "none",
+  "Perfect Adaptation": "none",
+  "Sundering Demolition": "none",
+  "Boojum Effect": "none"
+ },
+ "1075": {
+  "Starfall": "heavy",
+  "Calamity Resonance": "heavy",
+  "Prismatic Refraction": "heavy",
+  "Reversal Destiny": "none",
+  "Whispers of Nirvana": "none"
+ },
+ "1076": {
+  "Hunting Fang": "medium",
+  "Vicious Bite": "medium",
+  "Lunar Howl": "none",
+  "Fatal Pounce": "none",
+  "Brachycephaly Syndrome": "none"
+ },
+ "1077": {
+  "Assault Shot": "light",
+  "Squirrel Hologram": "none",
+  "Air Dash": "none",
+  "Null Convergence": "none",
+  "Aligned Resonance": "none"
+ },
+ "1078": {
+  "Fang Combination": "medium",
+  "Triple Maul": "medium",
+  "Knife-Eared Pursuit": "none",
+  "Loyal Encirclement": "none",
+  "Determined Counterpounce": "none"
+ },
+ "1079": {
+  "Predatory Instinct": "medium",
+  "Snow Wolf's Eye": "medium",
+  "Tactical Roadmap": "none",
+  "Spectre": "none",
+  "Sinveiler": "none"
+ },
+ "1080": {
+  "Silent Trigger": "medium",
+  "Assault Focus": "none",
+  "Demolition Reckoning": "none",
+  "Railgun Judgement": "none",
+  "Bond Connextion": "none"
+ }
+}

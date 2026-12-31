@@ -1,0 +1,20 @@
+{
+  "keys": 378,
+  "common_templates": 63,
+  "common_instances": 66,
+  "max_evolution_instances": 66,
+  "automatic_fixed": 72,
+  "weapon_instances": 102,
+  "formula_reference": {
+    "normal": 8605,
+    "critical": 12994,
+    "expected": 10799.5
+  },
+  "synthetic_test": {
+    "before": 12549.978000000001,
+    "after": 15825.309999999998,
+    "candidates": 831,
+    "distinct_ids": 36
+  },
+  "live_replay_verified": false
+}

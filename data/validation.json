@@ -1,0 +1,47 @@
+{
+  "counts": {
+    "dolls": 63,
+    "weapons": 102,
+    "attachments": 385,
+    "attachment_options": 1242,
+    "growth_data": 232,
+    "growth_options": 558
+  },
+  "weapon_templates": 99,
+  "by_slot_type": {
+    "4": 82,
+    "3": 50,
+    "2": 54,
+    "1": 46
+  },
+  "by_core_level": {
+    "1": 15,
+    "45": 16,
+    "30": 13,
+    "20": 2,
+    "60": 17
+  },
+  "core_catalog_name_only": [
+    "네메시스",
+    "콜레다",
+    "아스테리아"
+  ],
+  "cores": 63,
+  "source_zip_crc": true,
+  "attachment_values_recomputed": true,
+  "growth_option_points_and_levels_recomputed": true,
+  "inventory_ui_checked": false,
+  "core_rules_reverified_in_december": false,
+  "historical_dolls": 60,
+  "historical_milestones_verified": 360,
+  "historical_points_and_skills_match": true,
+  "single_doll_full_eligible_stages": 63,
+  "slot_patterns_tested_at_60": 15,
+  "sample_distinct_ids": 18,
+  "sample_active_counts": [
+    6,
+    6,
+    4
+  ],
+  "two_slot_exhaustive_match": true
+}

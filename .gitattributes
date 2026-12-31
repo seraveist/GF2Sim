@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.zip binary
+*.html.in linguist-generated=true
+/리몰딩[[:space:]]시뮬레이터.html linguist-generated=true
+/data/*.json linguist-generated=true
+/fixtures/* linguist-generated=true

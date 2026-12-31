@@ -1,0 +1,19 @@
+# Keep original exports, local account builds and cache files outside Git.
+.private/
+.env
+.env.*
+*.zip
+*.7z
+**/__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+*.local.*
+/dist/
+/build/
+/history/보유현황_v7.1.md
+/소녀전선2_*
+/gfl2logger_*

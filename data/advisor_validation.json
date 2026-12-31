@@ -1,0 +1,34 @@
+{
+  "preset_dolls": 63,
+  "skill_rows": 323,
+  "custom_profiles": 63,
+  "individual_attacks_checked": 126,
+  "weapons_evaluated": 102,
+  "weapon_parts_evaluated": 385,
+  "option_rows": 1242,
+  "hp_and_support_verified": true,
+  "common_instances": 66,
+  "trial_dolls": [
+    1079,
+    1044,
+    1070,
+    1047,
+    1052
+  ],
+  "unique_items": {
+    "weapons": 5,
+    "parts": 20,
+    "fixed": 15,
+    "common": 15,
+    "growth": 30
+  },
+  "benchmark_cases": [
+    "break",
+    "stable_with_30_down"
+  ],
+  "both_gains_nonnegative": true,
+  "locked_and_external_preserved": true,
+  "empty_common_supported": true,
+  "preview_isolated": true,
+  "game_log_comparison": false
+}

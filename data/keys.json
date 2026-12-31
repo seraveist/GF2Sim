@@ -1,0 +1,2773 @@
+{
+  "schema_version": "gf2.common.1",
+  "evolution": "max",
+  "records": [
+    {
+      "doll_id": 1001,
+      "skill_id": 10010907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Art of Violence",
+      "description": "If under the effects of a Burn buff, gains immunity to Frozen and Frigid, and increases damage by 5%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1001-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 5,
+          "when": "burnUp",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1008,
+      "skill_id": 10080907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Blessing of the Morning Star",
+      "description": "When this unit is under the effects of Insight, gain 3 additional tiles of movement after killing an enemy target.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1008-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1009,
+      "skill_id": 10090907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Fabricated Life",
+      "description": "Before using a single target active heal, cleanses 1 random debuff from the target.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1009-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelHp",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1013,
+      "skill_id": 10130907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Razor-Sharp Claws",
+      "description": "After dealing targeted damage, applies Conductivity to the target for 1 turn. This effect can be triggered up to 2 times per turn.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1013-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1015,
+      "skill_id": 10150907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Heart Melting Strike",
+      "description": "If the user's Mobility is greater than or equal to the target's, increases damage dealt by 7%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1015-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 7,
+          "when": "fast",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1017,
+      "skill_id": 10170907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Sustained Endurance",
+      "description": "When Shelter is active, immune to displacement for 1 time. Has a cooldown of 1 turn.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1017-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelHp",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1021,
+      "skill_id": 10210907,
+      "slot": 0,
+      "kind": "common",
+      "name": "All Points to Damage",
+      "description": "If an active skill hits 2 or more enemy targets, damage dealt is increased by 7%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1021-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 7,
+          "when": "skill+multi",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1022,
+      "skill_id": 10220907,
+      "slot": 0,
+      "kind": "common",
+      "name": "오프닝 불꽃쇼",
+      "description": "If the unit has more than 1 buff, increase damage dealt by 7%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1022-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 7,
+          "when": "buffs",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1023,
+      "skill_id": 10230907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Artistic Inspiration",
+      "description": "For targets with mobility less than or equal to the user or that cannot move, increases Phase damage dealt by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1023-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "phase+fast|phase+stationary",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1024,
+      "skill_id": 10240907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Overengineered Invention",
+      "description": "When using an active heal, there is a 50% chance to apply 1 random buff to the target for 1 turn.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1024-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1025,
+      "skill_id": 10250907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Afterglow",
+      "description": "When Confectance Index is below max, increases damage dealt by 7%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1025-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 7,
+          "when": "notFull",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1026,
+      "skill_id": 10260907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Veteran's Wisdom",
+      "description": "If target's stability index is lower than this unit's, increases damage dealt to them by 7%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1026-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 7,
+          "when": "lowerStability",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1027,
+      "skill_id": 10270907,
+      "slot": 0,
+      "kind": "common",
+      "name": "완고한 담판",
+      "description": "Increase damage dealt outside of the unit's own turn by 7%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1027-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 7,
+          "when": "out",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1028,
+      "skill_id": 10280907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Essential Hot Beverages",
+      "description": "At the end of action, applies Heat Recovery to the closest allied unit without Heat Recovery. This effect has a 2-turn cooldown.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1028-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelHp",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1029,
+      "skill_id": 10290907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Hot Oil Protection",
+      "description": "When dealing targeted damage, applies Movement Down II to the target for 1 turn.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1029-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelDef",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1032,
+      "skill_id": 10320907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Shattering Stone and Silk",
+      "description": "At the start of the action, gains Movement Up I for 1 turn. This has a cooldown of 1 turn.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1032-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1033,
+      "skill_id": 10330907,
+      "slot": 0,
+      "kind": "common",
+      "name": "All Seeing Eye",
+      "description": "When this unit is under the effects of Insight, increases damage dealt by 7%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1033-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 7,
+          "when": "insight",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1034,
+      "skill_id": 10340907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Survival Instinct",
+      "description": "At the start of the action, if own HP is greater than 80%, reduces stability damage taken from attacks by 2 points. This can trigger at most once per turn.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1034-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1035,
+      "skill_id": 10350907,
+      "slot": 0,
+      "kind": "common",
+      "name": "설득 (물리)",
+      "description": "안정 붕괴 상태의 적을 공격할 때 피해가 10% 증가합니다.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1035-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "broken",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1036,
+      "skill_id": 10360907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Blazing Inferno",
+      "description": "When applying a Burn buff, there is a 50% chance to apply 1 additional buff to the target for 1 turn.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1036-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelHp",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1037,
+      "skill_id": 10370907,
+      "slot": 0,
+      "kind": "common",
+      "name": "상처 찢기",
+      "description": "If the enemy target's HP is not full before the attack, increase damage dealt to them by 7%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1037-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 7,
+          "when": "hurt",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1038,
+      "skill_id": 10380907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Vulnerability Exploit",
+      "description": "Damage dealt to targets with defense debuffs is increased by 7%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1038-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 7,
+          "when": "armor",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1039,
+      "skill_id": 10390907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Mission's Blessing",
+      "description": "When HP drops below 80%, restore 15% of this unit's maximum HP and gain Defense Up III for 2 turns. Can trigger only once per battle.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1039-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelDef",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1040,
+      "skill_id": 10400907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Brilliant Medal",
+      "description": "Increases damage dealt by allied units' support skills (excluding self) by 10%. Can trigger at most once per turn.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1040-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "support+first",
+          "scope": "others",
+          "group": "papasha"
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1041,
+      "skill_id": 10410907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Hunting Trap",
+      "description": "Increase damage dealt against enemy targets with movement debuffs by 7%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1041-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 7,
+          "when": "slow",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1042,
+      "skill_id": 10420907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Inductive Field",
+      "description": "At the start of the turn, for every Electric debuff on the field, increases damage dealt by 5%, to a maximum of 10%. This effect lasts until the end of the round.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1042-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelDef",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 5,
+          "when": "volt",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 5,
+          "when": "volt+echo",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1043,
+      "skill_id": 10430907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Holmgang",
+      "description": "Physical damage taken by enemy units within 3 tiles is increased by 5%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1043-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 5,
+          "when": "near+e6",
+          "scope": "party",
+          "group": "faye"
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1044,
+      "skill_id": 10440907,
+      "slot": 0,
+      "kind": "common",
+      "name": "장례의 종",
+      "description": "At the start of the turn, if any enemy unit has any Burn debuffs, attack is increased by 8%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1044-0"
+        },
+        {
+          "id": "K1044-1"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "atk",
+          "value": 8,
+          "when": "burnStart",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1045,
+      "skill_id": 10450907,
+      "slot": 0,
+      "kind": "common",
+      "name": "The Will to Fight for Favor",
+      "description": "Increases damage dealt by 10% if this unit expends mobility.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1045-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "moving",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1047,
+      "skill_id": 10470907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Meticulous Attention",
+      "description": "At the start of the turn, if stability is not full, gains Constant Stability Regen II for 1 turn.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1047-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelHp",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1048,
+      "skill_id": 10480907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Delicious Cooking",
+      "description": "When Out-of-Turn Attack deals Burn damage, the damage dealt is increased by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1048-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "out+e1",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1049,
+      "skill_id": 10490907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Reliable Technology",
+      "description": "After applying a debuff, damage dealt is increased by 10% for 1 round.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1049-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "applied",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1050,
+      "skill_id": 10500907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Suona's Realm",
+      "description": "At the start of the turn, increases the critical damage of the next active attack by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1050-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "cd",
+          "value": 10,
+          "when": "first+active",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1051,
+      "skill_id": 10510907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Gaming Time",
+      "description": "Damage dealt by basic attacks is increased by 20%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1051-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 20,
+          "when": "basic",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1052,
+      "skill_id": 10520907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Murderous Return",
+      "description": "At the start of the turn, if the user's Confectance Index is full, the next instance of AoE damage inflicted by an active attack is increased by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1052-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "full+first+active+aoe",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1053,
+      "skill_id": 10530907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Still Growing",
+      "description": "When attacking the same enemy multiple times, phase damage dealt to it is increased by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1053-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelHp",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "phase+repeat",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1054,
+      "skill_id": 10540907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Main Dancer's Might",
+      "description": "When dealing damage which contains Ammo attribute, damage dealt is increased by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1054-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "ammo",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1055,
+      "skill_id": 10550907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Defender",
+      "description": "When this unit has a Hydro buff, critical rate is increased by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1055-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "cr",
+          "value": 10,
+          "when": "waterUp",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1056,
+      "skill_id": 10560907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Elite Agent",
+      "description": "Damage dealt to enemy units with Electric debuffs is increased by 7%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1056-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 7,
+          "when": "volt",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1057,
+      "skill_id": 10570907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Justice Is My Strength",
+      "description": "When this unit has Shield effects, phase damage dealt is increased by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1057-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "shield+phase",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1058,
+      "skill_id": 10580907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Complete Liberation",
+      "description": "Damage dealt to enemy units with 0 or lower defense is increased by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1058-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "defZero",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1059,
+      "skill_id": 10590907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Endless Night",
+      "description": "When attacking enemy units with debuffs, phase damage dealt is increased by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1059-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "debuff+phase",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1060,
+      "skill_id": 10600907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Ex Nihilo",
+      "description": "When Confectance Index reaches 0 points, damage dealt for the current round is increased by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1060-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "empty",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1061,
+      "skill_id": 10610907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Adept Smith",
+      "description": "The defense of this unit's physical summons is increased by 7%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1061-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelHp",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "def",
+          "value": 7,
+          "when": "always",
+          "scope": "summon",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1062,
+      "skill_id": 10620907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Mighty Miracle",
+      "description": "Ultimate Skill damage is increased by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1062-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "ult",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1063,
+      "skill_id": 10630907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Van Dine's Rules",
+      "description": "When attacking, if the user's HP percentage is greater than the target's, phase damage dealt is increased by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1063-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelHp",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "lessHP+phase",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1064,
+      "skill_id": 10640907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Master's Command",
+      "description": "The attack of this unit's physical summons is increased by 7%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1064-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelHp",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "atk",
+          "value": 7,
+          "when": "always",
+          "scope": "summon",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1065,
+      "skill_id": 10650907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Mind's Eye",
+      "description": "Phase damage dealt to enemy units with Shields is increased by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1065-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "enemyShield+phase",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1066,
+      "skill_id": 10660907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Shredding Legato",
+      "description": "When dealing melee damage, Physical damage dealt is increased by 10% for 1 round.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1066-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "melee+e6",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1067,
+      "skill_id": 10670907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Unwavering Defense",
+      "description": "If this unit's defense is greater than the target's defense, damage dealt is increased by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1067-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelDef",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "strongDef",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1068,
+      "skill_id": 10680907,
+      "slot": 0,
+      "kind": "common",
+      "name": "에이스 택배원",
+      "description": "AoE damage dealt to enemy targets with debuffs is increased by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1068-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "aoe+debuff",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1069,
+      "skill_id": 10690907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Satisfied Sigh",
+      "description": "When this unit has a Burn buff, critical rate is increased by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1069-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "cr",
+          "value": 10,
+          "when": "burnUp",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1070,
+      "skill_id": 10700907,
+      "slot": 0,
+      "kind": "common",
+      "name": "사랑은 그리운 재회",
+      "description": "Damage dealt to targets whose HP exceeds this unit is increased by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1070-0"
+        },
+        {
+          "id": "K1070-1"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "higher",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1071,
+      "skill_id": 10710907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Fatal Possessiveness",
+      "description": "When an enemy is on a Corrosion tile, Phase damage dealt to it is increased by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1071-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "phase+acidTile",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1072,
+      "skill_id": 10720907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Big Money Girl",
+      "description": "Damage dealt by the user's Physical Summon is increased by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1072-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelHp",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "always",
+          "scope": "summon",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1073,
+      "skill_id": 10730907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Stigmata",
+      "description": "Melee damage dealt is increased by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1073-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "melee",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1074,
+      "skill_id": 10740907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Source of Pride",
+      "description": "Fixed damage dealt is increased by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1074-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "fixed",
+          "value": 10,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1075,
+      "skill_id": 10750907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Will To Revengeance",
+      "description": "At the start of the battle, if there are 2 allied RF Dolls or 2 allied Corrosion-attributed Dolls on the battlefield, this unit's damage dealt is increased by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1075-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "pair",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1076,
+      "skill_id": 10760907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Call of the Wild",
+      "description": "When attacking an enemy unit on a Freeze or Burn tile, phase damage dealt is increased by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1076-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "phase+iceTile|phase+burnTile",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1077,
+      "skill_id": 10770907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Stuart Mityl",
+      "description": "If Mityl is on a Hydro tile when dealing damage, damage dealt is increased by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1077-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "wet",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1078,
+      "skill_id": 10780907,
+      "slot": 0,
+      "kind": "common",
+      "name": "Rustling Awe",
+      "description": "At the start of the turn, if Faelynn is on a Level 3 phase tile, AoE damage dealt is increased by 10% for 1 round.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1078-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "third+aoe",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1079,
+      "skill_id": 10790907,
+      "slot": 0,
+      "kind": "common",
+      "name": "킬링 비전",
+      "description": "If the mobility of this unit or their physical summon is greater than or equal to that of the target, damage dealt is increased by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1079-0"
+        },
+        {
+          "id": "K1079-1"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "fast",
+          "scope": "both",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    },
+    {
+      "doll_id": 1080,
+      "skill_id": 10800907,
+      "slot": 0,
+      "kind": "common",
+      "name": "One Who Looks Up to the Sky",
+      "description": "When using an Ultimate, damage dealt this turn is increased by 10%.",
+      "unlocked": true,
+      "instances": [
+        {
+          "id": "K1080-0"
+        }
+      ],
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "ult|echo",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference"
+    }
+  ]
+}

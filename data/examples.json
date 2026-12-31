@@ -1,0 +1,405 @@
+{
+  "scope": "hypothetical",
+  "inventory_date": "2026-12-26T00:00:00+09:00",
+  "plans": [
+    {
+      "name": "콜레다",
+      "id": 1079,
+      "level": 60,
+      "priority": 24004,
+      "ids": [
+        "9000000000000000100",
+        "9000000000000000090",
+        "9000000000000000014",
+        "9000000000000000005",
+        "9000000000000000177",
+        "9000000000000000006"
+      ],
+      "points": {
+        "1": 3,
+        "2": 18,
+        "3": 1,
+        "4": 14
+      },
+      "active": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "count": 6,
+      "effects": [
+        {
+          "id": 12002,
+          "name": "참수 칼날",
+          "type": 2,
+          "raw": 3,
+          "effective": 3,
+          "max": 6,
+          "description": "보스 유닛에게 주는 치명피해 +3%."
+        },
+        {
+          "id": 12003,
+          "name": "단일 중격",
+          "type": 2,
+          "raw": 3,
+          "effective": 3,
+          "max": 6,
+          "description": "단일 피해를 줄 때, 치명피해 +3%."
+        },
+        {
+          "id": 12004,
+          "name": "범위 강타",
+          "type": 2,
+          "raw": 6,
+          "effective": 6,
+          "max": 6,
+          "description": "범위 피해를 줄 때, 치명피해 +5%."
+        },
+        {
+          "id": 14001,
+          "name": "공격 강화",
+          "type": 4,
+          "raw": 3,
+          "effective": 3,
+          "max": 6,
+          "description": "공격력 +2%."
+        },
+        {
+          "id": 14002,
+          "name": "왕좌 분쇄",
+          "type": 4,
+          "raw": 3,
+          "effective": 3,
+          "max": 6,
+          "description": "보스 유닛에게 주는 피해 +3.5%."
+        },
+        {
+          "id": 21005,
+          "name": "전도 저항",
+          "type": 1,
+          "raw": 3,
+          "effective": 3,
+          "max": 5,
+          "description": "받는 전도 피해 -0.6%."
+        },
+        {
+          "id": 22001,
+          "name": "연소 강타",
+          "type": 2,
+          "raw": 2,
+          "effective": 2,
+          "max": 5,
+          "description": "연소 피해를 줄 때, 치명피해 +0.4%."
+        },
+        {
+          "id": 22002,
+          "name": "빙결 강타",
+          "type": 2,
+          "raw": 3,
+          "effective": 3,
+          "max": 5,
+          "description": "빙결 피해를 줄 때, 치명피해 +0.6%."
+        },
+        {
+          "id": 22010,
+          "name": "백병전 엘리트",
+          "type": 2,
+          "raw": 1,
+          "effective": 1,
+          "max": 3,
+          "description": "자신 주위 반경 3칸 안의 적에게 주는 피해 +0.4%."
+        },
+        {
+          "id": 23010,
+          "name": "생명 휴식",
+          "type": 3,
+          "raw": 1,
+          "effective": 1,
+          "max": 3,
+          "description": "행동 종료 시, 자신의 최대 체력 0.5%만큼 회복한다. 턴당 최대 1회 적용."
+        },
+        {
+          "id": 24004,
+          "name": "탁류 강화",
+          "type": 4,
+          "raw": 5,
+          "effective": 5,
+          "max": 5,
+          "description": "주는 탁류 피해 +1.4%."
+        },
+        {
+          "id": 24007,
+          "name": "강공 태세",
+          "type": 4,
+          "raw": 2,
+          "effective": 2,
+          "max": 5,
+          "description": "액티브 공격으로 주는 피해 +0.6%."
+        },
+        {
+          "id": 24011,
+          "name": "치명 강화",
+          "type": 4,
+          "raw": 1,
+          "effective": 1,
+          "max": 3,
+          "description": "치명률 +1%."
+        }
+      ]
+    },
+    {
+      "name": "벡터",
+      "id": 1044,
+      "level": 60,
+      "priority": 23001,
+      "ids": [
+        "9000000000000000151",
+        "9000000000000000116",
+        "9000000000000000101",
+        "9000000000000000032",
+        "9000000000000000040",
+        "9000000000000000004"
+      ],
+      "points": {
+        "1": 6,
+        "2": 3,
+        "3": 21,
+        "4": 6
+      },
+      "active": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "count": 6,
+      "effects": [
+        {
+          "id": 11003,
+          "name": "단일 방어",
+          "type": 1,
+          "raw": 3,
+          "effective": 3,
+          "max": 6,
+          "description": "받는 단일 피해 -3.5%."
+        },
+        {
+          "id": 13001,
+          "name": "공격 협동",
+          "type": 3,
+          "raw": 6,
+          "effective": 6,
+          "max": 6,
+          "description": "모든 아군 유닛의 공격력 +1%, 중첩 불가."
+        },
+        {
+          "id": 13004,
+          "name": "전의 고양",
+          "type": 3,
+          "raw": 6,
+          "effective": 6,
+          "max": 6,
+          "description": "공격력과 최대 체력 +1.8%."
+        },
+        {
+          "id": 14001,
+          "name": "공격 강화",
+          "type": 4,
+          "raw": 3,
+          "effective": 3,
+          "max": 6,
+          "description": "공격력 +2%."
+        },
+        {
+          "id": 21005,
+          "name": "전도 저항",
+          "type": 1,
+          "raw": 2,
+          "effective": 2,
+          "max": 5,
+          "description": "받는 전도 피해 -0.4%."
+        },
+        {
+          "id": 21009,
+          "name": "보스 대책",
+          "type": 1,
+          "raw": 1,
+          "effective": 1,
+          "max": 2,
+          "description": "보스 유닛에게서 받는 피해 -0.4%."
+        },
+        {
+          "id": 22006,
+          "name": "물리 강타",
+          "type": 2,
+          "raw": 2,
+          "effective": 2,
+          "max": 5,
+          "description": "물리 피해를 줄 때, 치명피해 +0.4%."
+        },
+        {
+          "id": 22011,
+          "name": "피에 굶주린 칼날",
+          "type": 2,
+          "raw": 1,
+          "effective": 1,
+          "max": 3,
+          "description": "공격 시 자신은 공격력 2%만큼 체력을 회복한다."
+        },
+        {
+          "id": 23001,
+          "name": "연소 협동",
+          "type": 3,
+          "raw": 5,
+          "effective": 5,
+          "max": 5,
+          "description": "모든 아군 유닛이 주는 연소 피해 +0.9%, 중첩 불가."
+        },
+        {
+          "id": 23007,
+          "name": "피와 칼의 전환",
+          "type": 3,
+          "raw": 2,
+          "effective": 2,
+          "max": 5,
+          "description": "초기 최대 체력의 0.4%만큼 공격력 상승."
+        },
+        {
+          "id": 23009,
+          "name": "안정 휴식",
+          "type": 3,
+          "raw": 2,
+          "effective": 2,
+          "max": 2,
+          "description": "행동 종료 시, 자신의 안정 지수를 2점 회복한다. 턴당 최대 1회 적용."
+        },
+        {
+          "id": 24003,
+          "name": "산성 강화",
+          "type": 4,
+          "raw": 3,
+          "effective": 3,
+          "max": 5,
+          "description": "주는 산성 피해 +0.8%."
+        }
+      ]
+    },
+    {
+      "name": "샤이엔",
+      "id": 1070,
+      "level": 30,
+      "priority": 24006,
+      "ids": [
+        "9000000000000000138",
+        "9000000000000000077",
+        "9000000000000000046",
+        "9000000000000000036",
+        "9000000000000000044",
+        "9000000000000000016"
+      ],
+      "points": {
+        "1": 4,
+        "2": 14,
+        "3": 0,
+        "4": 18
+      },
+      "active": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "count": 4,
+      "effects": [
+        {
+          "id": 12004,
+          "name": "범위 강타",
+          "type": 2,
+          "raw": 6,
+          "effective": 6,
+          "max": 6,
+          "description": "범위 피해를 줄 때, 치명피해 +5%."
+        },
+        {
+          "id": 14001,
+          "name": "공격 강화",
+          "type": 4,
+          "raw": 6,
+          "effective": 6,
+          "max": 6,
+          "description": "공격력 +3.6%."
+        },
+        {
+          "id": 14002,
+          "name": "왕좌 분쇄",
+          "type": 4,
+          "raw": 6,
+          "effective": 6,
+          "max": 6,
+          "description": "보스 유닛에게 주는 피해 +5.5%."
+        },
+        {
+          "id": 21007,
+          "name": "돌파 대책",
+          "type": 1,
+          "raw": 3,
+          "effective": 3,
+          "max": 5,
+          "description": "자신 주위 반경 3칸 안에 적 유닛이 2기 이상 존재할 경우, 받는 피해 -0.8%."
+        },
+        {
+          "id": 21011,
+          "name": "눈에는 눈",
+          "type": 1,
+          "raw": 1,
+          "effective": 1,
+          "max": 3,
+          "description": "피해를 받으면 공격자에게 자신 최대 체력 2%만큼의 고정 피해를 준다. 피해량은 자신의 공격력 100%를 넘지 않는다."
+        },
+        {
+          "id": 22003,
+          "name": "산성 강타",
+          "type": 2,
+          "raw": 3,
+          "effective": 3,
+          "max": 5,
+          "description": "산성 피해를 줄 때, 치명피해 +0.6%."
+        },
+        {
+          "id": 22004,
+          "name": "탁류 강타",
+          "type": 2,
+          "raw": 2,
+          "effective": 2,
+          "max": 5,
+          "description": "탁류 피해를 줄 때, 치명피해 +0.4%."
+        },
+        {
+          "id": 22008,
+          "name": "급습 마스터",
+          "type": 2,
+          "raw": 3,
+          "effective": 3,
+          "max": 5,
+          "description": "턴 이외 공격 시, 치명피해 +0.8%."
+        },
+        {
+          "id": 24006,
+          "name": "물리 강화",
+          "type": 4,
+          "raw": 6,
+          "effective": 5,
+          "max": 5,
+          "description": "주는 물리 피해 +1.4%."
+        }
+      ]
+    }
+  ]
+}
