@@ -8,7 +8,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-WORKER = "engine molding rules recommend battle patterns common gear solver worker"
+WORKER = "engine molding rules recommend weapons effects battle patterns common gear solver worker"
 MAIN = "rules inventory account solver app library forms key-editor session results compute boot"
 FIELDS = {
     "dolls": "fortification remolding_level",

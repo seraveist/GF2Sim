@@ -49,6 +49,9 @@ function createBattle(db, sim, R) {
   };
   const foe = () => ({
     def: 5000,
+    camp: 1018,
+    stabilityFull: false,
+    rounds: 7,
     down: 0,
     boss: true,
     broken: true,
@@ -131,7 +134,6 @@ function createBattle(db, sim, R) {
       mobility: d.stats[3],
       petMobility: 0,
       currentHP: 0,
-      received: 0,
       buffAtk: 0,
       buffDmg: 0,
       buffCd: 0,
@@ -174,6 +176,8 @@ function createBattle(db, sim, R) {
     shape(enemy, foe());
     need(
       nr(enemy.debuffCount, 4) &&
+        nr(enemy.rounds, 30) &&
+        enemy.rounds > 0 &&
         nr(enemy.flower, 2) &&
         nr(enemy.circle, 5) &&
         enemy.boss &&
@@ -192,8 +196,7 @@ function createBattle(db, sim, R) {
           b.crit >= 0 &&
           b.actions.length >= 1 &&
           b.actions.length <= 20 &&
-          nr(b.imprint, 2) &&
-          nr(b.received, 999),
+          nr(b.imprint, 2),
         "기본 스탯 또는 행동 수 오류",
       );
       need(b.fixed.length <= 3 && b.common.length <= 3, "고유키와 공용키는 각각 최대 3개입니다.");
@@ -333,7 +336,7 @@ function createBattle(db, sim, R) {
     }
   }
   function enabled(b, a) {
-    return a.count > 0 && (!a.requiresKey || b.fixed.includes(a.requiresKey));
+    return a.mode !== "counter" && a.count > 0 && (!a.requiresKey || b.fixed.includes(a.requiresKey));
   }
   // Estimate relative exposure for choosing a search seed and explaining the result.
   // A hit belongs to one row only, even if its conditions also include support or out-of-turn.
@@ -387,86 +390,11 @@ function createBattle(db, sim, R) {
       fixed: div(fixed),
     };
   }
-  function weaponOptions(w, b) {
-    if (!b.autoBuild) return { effects: R.weaponEffects(w, b), stacks: b.stacks, previous: b.previous };
-    const active = b.flags.includes("repeat");
-    const hits = (el) =>
-      b.actions.reduce(
-        (n, a) => n + (a.el === el && enabled(b, a) && !a.fixed && !a.summon ? a.count : 0),
-        0,
-      );
-    const prior = (n) => Math.floor(Math.max(0, n - 1) / 2);
-    let stacks = b.stacks,
-      previous = b.previous;
-    if (active) {
-      // Use a middle hit for ramping bonuses. No kill or additional enemy is assumed.
-      switch (w.template_id) {
-        case 10403:
-          stacks = Math.min(3, b.partySupports || 0);
-          break;
-        case 10483:
-          stacks = Math.min(5, prior(hits(1)));
-          break;
-        case 10523:
-          stacks = Math.min(5, prior(hits(3)));
-          break;
-        case 10543:
-          stacks = Math.min(5, b.allyBuffs || 0);
-          break;
-        case 11044:
-          stacks = b.flags.includes("buffs") ? 4 : b.flags.includes("touched") ? 2 : 0;
-          break;
-      }
-    }
-    stacks = b.stacks || stacks;
-    previous = b.previous || previous;
-    const effects = R.weaponEffects(w, { ...b, stacks, previous });
-    return { effects, stacks, previous };
-  }
-  function imprintCondition(w, b) {
-    const d = catalog.weps[w.template_id];
-    if (
-      d.d !== b.id ||
-      !b.autoBuild ||
-      b.imprint ||
-      [10523, 10513, 10423, 10443, 10483].includes(w.template_id)
-    )
-      return "";
-    // Only the known non-faction half is eligible. Never infer an enemy faction.
-    return (
-      {
-        10433: "armor",
-        10523: "acid",
-        10423: "volt",
-        10603: "acid",
-        10443: "burn",
-        10483: "burn",
-        10333: "stun",
-        10403: "large",
-        10613: "armor",
-        11044: "open",
-        10513: "acid",
-        10343: "frigid",
-        10373: "hurt",
-        10473: "hydro",
-        10663: "armor",
-        10653: "freeze",
-        10623: "burn",
-        10543: "armor",
-        10643: "hydro",
-        10493: "acid",
-        10733: "volt",
-        10743: "debuff",
-        10753: "acid",
-        10783: "acid",
-        10693: "burn",
-        10793: "hydro",
-      }[w.template_id] || ""
-    );
-  }
-  function base(b, refs) {
+  const weaponModel = createWeaponModel(catalog, R, enabled);
+  const longFight = createLongFight(catalog, weapons, weaponModel, enabled, sim);
+  function base(b, refs, enemy = foe(), cache = false) {
     const w = weapons.get(b.weapon),
-      def = w && catalog.weps[w.template_id],
+      plan = w && weaponModel.get(w, b, enemy, cache),
       buffs = [],
       remarks = [];
     const add = (name, effects) => {
@@ -486,14 +414,8 @@ function createBattle(db, sim, R) {
     const setCounts = {};
     if (w) {
       for (const [k, v] of Object.entries(w.stats)) use(k, v);
-      const timed = b.autoBuild && [10783, 11038, 11044].includes(w.template_id);
-      add(
-        w.name + " R" + w.rank_display,
-        timed ? R.weaponEffects(w, { ...b, stacks: 0, previous: 0 }) : weaponOptions(w, b).effects,
-      );
-      const mark = imprintCondition(w, b);
-      if (mark) add("전용 각인 · " + flags[mark], [eff("dmg", 2.5, mark)]);
-      if (def.d === b.id && b.imprint) add("각인 조건", [eff("dmg", 2.5 * b.imprint)]);
+      add(w.name + " R" + w.rank_display, plan.effects);
+      add("전용 각인 · " + plan.im.reason, plan.im.effects);
       for (const uid of b.attachments) {
         const g = mods.get(uid);
         for (const o of g.options)
@@ -556,7 +478,15 @@ function createBattle(db, sim, R) {
           cr: raw.panelCr,
           cd: raw.panelCd,
         };
-    return { initial, buffs: buffs.filter((e) => !e.stat.startsWith("panel")), set, setCounts, raw, remarks };
+    return {
+      initial,
+      buffs: buffs.filter((e) => !e.stat.startsWith("panel")),
+      set,
+      setCounts,
+      raw,
+      remarks,
+      plan,
+    };
   }
   const ceil = (x) => Math.ceil(x - 1e-9),
     clamp = (x, l, h) => Math.max(l, Math.min(h, x));
@@ -617,8 +547,7 @@ function createBattle(db, sim, R) {
       if (id === 1074 && k === 20120) list.push({ ...eff("dmg", 5, "e7"), name: m.name + " · 공진" });
       if (!R.stages[k]) party.push(k);
     });
-    const reflect = g.effects.find((e) => e.id === 21011);
-    return { g, list, party, reflect: reflect ? vals.get(21011)[reflect.effective] : 0 };
+    return { g, list, party };
   }
   const checks = new Map();
   function passes(when, f) {
@@ -650,9 +579,7 @@ function createBattle(db, sim, R) {
       tolUntil = -1,
       tolStart = -1;
     let chains = 0,
-      previous = 0,
-      stars = b.stacks;
-    let support = wid === 11044 && auto ? weaponOptions(w, b).stacks : 0;
+      previous = 0;
     return (a, f, add) => {
       const t = a.turn ?? 0;
       if (t !== turn) {
@@ -693,7 +620,7 @@ function createBattle(db, sim, R) {
             before =
               slot === 1 ||
               slot === 3 ||
-              ((f.support || f.counter) && sim.dolls.get(b.id).fortification >= 6);
+              (f.support && sim.dolls.get(b.id).fortification >= 6);
             break;
           case 1048:
             before = (has(2) && !t) || (has(4) && cast);
@@ -754,22 +681,12 @@ function createBattle(db, sim, R) {
           add("cr", 20, "토로로 · 치명률 상승Ⅱ", "critII");
         }
       }
-      if (wid === 10743) f.noHit = !!(a.flags.includes("noHit") || (opener && t === 0));
       if (wid === 10783) {
         f.noHit = !!(a.flags.includes("noHit") || (opener && t < 3));
         if (a.chain) chains = Math.min(3, chains + 1);
         if (f.e3) add("dmg", Math.min(3, chains) * (5 + 3 * (w.rank_display - 1)), w.name + " · 추가 액티브");
         if (f.skill) add("dmg", 4 * Math.min(4, previous), w.name + " · 같은 턴 선행 공격");
         previous++;
-      }
-      if (wid === 11038) {
-        if (f.skill) add("dmg", 5 * Math.min(8, stars), w.name + " · 재행동 종료 후");
-        if (a.extraAction) stars = Math.min(8, stars + 3);
-      }
-      if (wid === 11044 && f.support && support && a.count > 0) {
-        // Exactly one attack in this weighted row consumes the bonus.
-        add("dmg", (20 * Math.min(4, support)) / a.count, w.name + " · 다음 지원 1회 (평균)");
-        support = 0;
       }
     };
   }
@@ -778,20 +695,25 @@ function createBattle(db, sim, R) {
     // compareEquipment changes only these fields during one gear pass. Never
     // reuse a cached profile for general, editable battle state.
     const profile = team.map((b, i) => {
-      if (!memo) return base(b, refs);
+      if (!memo) return base(b, refs, enemy);
       const slot = memo[i],
         key = JSON.stringify([b.weapon, b.attachments, b.fixed, b.common, b.partySupports]);
       if (slot.key !== key) {
         slot.key = key;
-        slot.base = base(b, refs);
+        slot.base = base(b, refs, enemy, true);
         slot.rows = null;
       }
       return { ...slot.base, buffs: slot.base.buffs.slice() };
     });
     synergy(team, enemy, profile);
+    const estimates = enemy.longFight ? longFight.evaluate(state, memo) : null;
+    if (estimates) profile.forEach((p, i) => (p.long = estimates[i]));
     const outgoing =
       memo &&
-      JSON.stringify(profile.map((p) => p.buffs.filter((e) => e.scope === "party" || e.scope === "others")));
+      JSON.stringify([
+        estimates && team.map((b) => [b.weapon, b.fixed]),
+        profile.map((p) => p.buffs.filter((e) => e.scope === "party" || e.scope === "others")),
+      ]);
     const ot = team.findIndex((b) => b.id === 1074 && b.autoBuild);
     const orderAtk =
       ot < 0 || enemy.broken
@@ -821,7 +743,7 @@ function createBattle(db, sim, R) {
       const advance = attackSequence(b);
       const rows = b.actions
         .filter((a) => enabled(b, a))
-        .map((a) => {
+        .map((a, index) => {
           const f = Object.fromEntries([...enemy.flags, ...b.flags, ...a.flags].map((t) => [t, true]));
           Object.assign(f, {
             always: true,
@@ -866,28 +788,17 @@ function createBattle(db, sim, R) {
           f.hurt = f.hurt || f.low;
           f.armor = f.armor || enemy.down > 0 || a.down > 0;
           f.phaseDebuff = f.burn || f.hydro || f.acid || f.volt || f.freeze;
-          f.debuff = f.phaseDebuff || f.armor || f.slow || f.otherDebuff;
+          f.debuff = f.phaseDebuff || f.armor || f.slow || f.otherDebuff || enemy.debuffCount > 0;
+          const weapon = weapons.get(b.weapon);
+          if (weapon) weaponModel.conditions(weapon, b, a, enemy, f);
           const permanent = [];
           const add = (s, v, n, group = "") => {
             if (v) permanent.push({ stat: s, value: v, name: n, group });
           };
           advance(a, f, add);
-          if (!a.fixed && !a.summon) {
-            const w = weapons.get(b.weapon),
-              tr = w?.trait;
-            if (tr === 5101329)
-              add("ignore", 5 * Math.min(4, enemy.debuffCount), "스바로그 · 디버프당 방어 무시");
-            if (tr === 5103439) add("ignore", f.freeze ? 20 : 10, "비터 캐러멜 · 무기 특성");
-            if ([5105939, 5106039, 5107839].includes(tr) && f.aoe && w.template_id !== 10783)
-              add("dmg", f.e3 ? 10 : 5, w.name + " · 범위");
-            if (tr === 5105139 && f.basic) add("ignore", 20, w.name + " · 일반공격");
-            if (tr === 5107539 && f.support) add("dmg", 10, w.name + " · 지원");
-            if (tr === 5108039 && f.e6 && f.ammo) add("ignore", 10, w.name + " · 탄종 물리");
-            if (w?.template_id === 11016 && f.skill) {
-              if (b.id === 1048 && a.skillIndex === 3) add("dmg", 30, "지수 소모 가정");
-              if (b.id === 1059) add("dmg", 15, "지수 소모 평균 가정");
-            }
-          }
+          weaponModel.trait(weapon, a, f, enemy, add);
+          for (const e of profile[i].plan?.rows[index]?.effects || [])
+            add(e.stat, e.value, weapon.name + " · " + e.why);
           const circle = enemy.circle >= 4 ? 40 : enemy.circle ? 15 : 0;
           for (const stat of ["atk", "def", "hp"]) add(stat, circle, "서클 능력치");
           if (b.autoBuild && b.id === 1078 && a.chain && a.tileShred && f.acidTile)
@@ -949,12 +860,31 @@ function createBattle(db, sim, R) {
               if (matches(e, j)) permanent.push({ ...e, name: names(team[j].id) + " · " + e.name });
             }),
           );
+          if (estimates && b.autoBuild) {
+            const extra = estimates[i].rows[index];
+            permanent.push(...extra);
+            if (!f.armor) {
+              add("dmg", extra.armor, weapon?.name + " · 방어 디버프 기대");
+              add("dmg", extra.imArmor, "전용 각인 · 방어 디버프 기대");
+              for (let j = 0; j < team.length; j++) {
+                if (weapons.get(team[j].weapon)?.template_id === 10613)
+                  add(
+                    "dmg",
+                    (10 * estimates[i].defenseProc.reduce((x, y) => x + y, 0)) / enemy.rounds,
+                    "뇨르드 · 방어 디버프 기대",
+                  );
+              }
+            }
+            if (!f.debuff) {
+              add("dmg", extra.debuff, weapon?.name + " · 디버프 기대");
+              add("dmg", extra.imDebuff, "전용 각인 · 디버프 기대");
+            }
+          }
           return {
             a,
             f,
             permanent,
             matches,
-            capitoline: weapons.get(b.weapon)?.trait === 5107439 && !a.summon,
           };
         });
       if (slot) {
@@ -1021,10 +951,9 @@ function createBattle(db, sim, R) {
           }
           Object.assign(cached, { atkBonus, defBonus, orderBonus, units: units.slice() });
         }
-        let subtotal = 0,
-          reflection = 0;
+        let subtotal = 0;
         const rows = [];
-        for (const { a, f, permanent, matches, capitoline } of actions[i]) {
+        for (const { a, f, permanent, matches } of actions[i]) {
           const agg = {
             atk: 0,
             hp: 0,
@@ -1111,13 +1040,9 @@ function createBattle(db, sim, R) {
             ? 0
             : Number(a.el === 1 || a.el === 4) +
               Number(a.rounds === "light" || a.rounds === "medium" || !!agg.weak);
-          if (capitoline && weak) party("ignore", 20, "카피톨린 · 약점 공격");
           if (!a.fixed && !a.summon) {
-            const w = weapons.get(b.weapon),
-              tr = w?.trait;
-            const extra = { 5102339: 2, 5105239: 3, 5106239: 1 }[tr];
-            if (weak && extra)
-              party("ignore", 10 + 10 * Number(a.el === extra && extra === 1), w.name + " · 약점");
+            const w = weapons.get(b.weapon);
+            if (w) party("ignore", weaponModel.weakPen(w.trait, a.el, weak), w.name + " · 약점");
             if (profile[i].set?.id === 4) {
               if (f.skill && weak && f.phase) party("dmg", 10, "위상 증폭 · 위상 강화 I");
               if (weak === 2) party("dmg", 10, "위상 증폭 · 이중 약점");
@@ -1151,10 +1076,6 @@ function createBattle(db, sim, R) {
               ? 0
               : fixedExtras(permanent, units, matches, atk, agg.fixed);
           const amount = (value.expected + bonus) * a.count;
-          if (!a.summon && !reflection && b.received && units[i].reflect)
-            reflection =
-              ceil(Math.min(atk, (hp * units[i].reflect) / 100) * Math.max(0, 1 + agg.fixed / 100)) *
-              b.received;
           if (detail)
             rows.push({
               name: a.name,
@@ -1175,7 +1096,6 @@ function createBattle(db, sim, R) {
             });
           subtotal += amount;
         }
-        subtotal += reflection;
         total += subtotal * (weights?.[i] ?? 1);
         if (priorRow) {
           priorRow.key = sharedKey;
@@ -1186,7 +1106,7 @@ function createBattle(db, sim, R) {
           cached.subtotal = subtotal;
           cached.scored = true;
         }
-        if (detail) results.push({ id: b.id, subtotal, reflection, rows, ...profile[i], g: units[i].g });
+        if (detail) results.push({ id: b.id, subtotal, rows, ...profile[i], g: units[i].g });
       }
       return detail ? { total, results, flowers } : total;
     }
@@ -1236,8 +1156,7 @@ function createBattle(db, sim, R) {
     wornEffects,
     comparePatterns,
     mix,
-    weaponOptions,
-    imprintCondition,
+    weaponModel,
     enabled,
     initKeys,
     compareEquipment,

@@ -31,6 +31,8 @@ jobs:
           sparse-checkout-cone-mode: false
       - name: Check inventory editing with synthetic records
         run: node squad/inventory.test.cjs
+      - name: Check long-fight weapon rules
+        run: node squad/weapons.test.cjs
       - name: Build and validate the public site
         run: |
           python3 squad/build.py

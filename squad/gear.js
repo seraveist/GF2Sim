@@ -8,8 +8,9 @@ function recommendGear({ db, sim, B, A, R }, team, progress = () => {}) {
     M = B.mods,
     book = B.initKeys(),
     cat = (id) => db.catalog.data[id].type;
-  const sets = inv.attachment_set_definitions.map((x) => x.id),
-    mean = (a) => sum(a) / a.length;
+  const boss = bossSettings(db.boss);
+  const blend = ([broken, stable]) => (boss.broken * broken + (100 - boss.broken) * stable) / 100;
+  const sets = inv.attachment_set_definitions.map((x) => x.id);
 
   function validate(g) {
     const used = new Set(),
@@ -32,8 +33,19 @@ function recommendGear({ db, sim, B, A, R }, team, progress = () => {}) {
   }
   const scenarios = (ids) => {
     const input = ids.map((id) => ({ ...B.member(id), autoBuild: true, fixed: [] }));
-    const enemy = { ...B.foe(), def: 4000, down: 0, aid: false, circle: 0, debuffCount: 4 };
+    const enemy = {
+      ...B.foe(),
+      def: boss.def,
+      down: 0,
+      aid: false,
+      circle: 0,
+      debuffCount: boss.debuffCount,
+      hpPercent: boss.hpPercent,
+      groupHeal: boss.groupHeal,
+      focusBuff: boss.focusBuff,
+    };
     const pair = A.patternScenarios({ team: input, enemy });
+    pair.other.enemy.stabilityFull = boss.full;
     for (const s of Object.values(pair)) {
       const supports = s.team.reduce(
         (sum, b) =>
@@ -81,11 +93,11 @@ function recommendGear({ db, sim, B, A, R }, team, progress = () => {}) {
     const evals = S.map((s) => B.compareEquipment(s, book, B.compile(s, book).units(plans)));
     const f = (g) => {
       for (const s of S) bind(s, g);
-      return (evals[0]() / base[0] + evals[1]() / base[1]) / 2;
+      return blend([evals[0]() / base[0], evals[1]() / base[1]]);
     };
     f.verify = (g) => {
       const val = f(g),
-        cold = mean(S.map((s, i) => B.compile(s, book).run(plans).total / base[i]));
+        cold = blend(S.map((s, i) => B.compile(s, book).run(plans).total / base[i]));
       check(Math.abs(cold - val) < 1e-7, "장비 재검산에 실패했습니다.");
       return val;
     };
@@ -160,7 +172,7 @@ function recommendGear({ db, sim, B, A, R }, team, progress = () => {}) {
         const critFlat = b.buffCr + enemy.cr + (b.id === 1025 ? (sceneIdx ? 10 : 13) : 0);
         return { b, rows, total, share, summon, hp, fixed, normal, critFlat };
       });
-      // Cache mechanism coverage per skill profile. Gear is scored from aggregate shares only.
+      // Estimate set bonuses in the inexpensive first pass.
       function buffs(p, eff, owner) {
         const sums = [0, 0, 0, 0, 0, 0, 0, 0];
         for (const e of eff) {
@@ -187,40 +199,36 @@ function recommendGear({ db, sim, B, A, R }, team, progress = () => {}) {
           return buffs(p, terms, true)[4];
         }),
       );
+      // Use the same timed hits, conditional traits and party effects as the
+      // final score. Measure one weapon's delta before comparing part panels.
+      const metrics = ["atk", "hp", "cr", "cd", "dmg", "ignore", "bonus"];
+      const compile = () => B.compile(scene, book).run(new Map()).results;
+      const empty = compile();
       const pool = profiles.map((p, i) => {
-        const byWeapon = new Map([[0, { stats: {}, rows: profiles.map(() => Array(8).fill(0)) }]]);
+        const byWeapon = new Map([
+          [0, { stats: {}, rows: profiles.map(() => Array(metrics.length).fill(0)) }],
+        ]);
         for (const uid of pools[cat(p.b.id)].w) {
-          const w = W.get(uid),
-            t = w.template_id,
-            tr = w.trait,
-            b = p.b;
-          const eff = B.weaponOptions(w, b).effects.slice();
-          const imp = B.imprintCondition(w, b);
-          if (imp) eff.push(R.eff("dmg", 2.5, imp));
-          const items = profiles.map((target, j) => buffs(target, eff, i === j));
-          const line = items[i];
-          const share = (f) => p.share((x) => !x.a.fixed && !x.a.summon && f(x));
-          if (tr === 5101329) line[5] += 5 * enemy.debuffCount * share(() => true);
-          if (tr === 5103439) line[5] += share(() => true) * (enemy.flags.includes("freeze") ? 20 : 10);
-          if (tr === 5107439) line[5] += 20 * share((x) => x.weak);
-          if ([5102339, 5105239, 5106239].includes(tr))
-            line[5] += 10 * (share((x) => x.weak) + (tr === 5106239 ? share((x) => x.a.el === 1) : 0));
-          if (tr === 5105139) line[5] += 20 * share((x) => x.a.mode === "basic");
-          if (tr === 5107539) line[4] += 10 * share((x) => x.a.mode === "support");
-          if ([5106039, 5105939].includes(tr))
-            line[4] += 5 * (share((x) => x.a.aoe) + share((x) => x.a.aoe && x.a.el === 3));
-          if (tr === 5108039) line[5] += 10 * share((x) => x.a.el === 6 && x.a.rounds !== "none");
-          if (t === 10783) line[4] += share((x) => x.a.chain) * 10 + 4 * share((x) => x.flags.has("skill"));
-          if (t === 11016)
-            line[4] +=
-              share((x) => (b.id === 1048 ? x.a.skillIndex === 3 : b.id === 1059 && x.flags.has("skill"))) *
-              (b.id === 1048 ? 30 : 15);
-          if (t === 11044) {
-            const stack = B.weaponOptions(w, b).stacks;
-            const hit = p.rows.find((x) => x.a.mode === "support");
-            if (hit) line[4] -= 20 * Math.min(stack, 4) * hit.share * (1 - 1 / hit.a.count);
+          p.b.weapon = uid;
+          const after = compile();
+          p.b.weapon = 0;
+          const rows = profiles.map((target, j) =>
+            metrics.map((stat) =>
+              sum(
+                target.rows.map(
+                  (x, k) => (after[j].rows[k].agg[stat] - empty[j].rows[k].agg[stat]) * x.share,
+                ),
+              ),
+            ),
+          );
+          for (const [j, e] of rows.entries()) {
+            e[5] += sum(
+              profiles[j].rows.map(
+                (x, k) => (after[j].rows[k].agg.down - empty[j].rows[k].agg.down) * x.share,
+              ),
+            );
           }
-          byWeapon.set(uid, { stats: w.stats, rows: items });
+          byWeapon.set(uid, { stats: W.get(uid).stats, rows });
         }
         return byWeapon;
       });
@@ -276,7 +284,7 @@ function recommendGear({ db, sim, B, A, R }, team, progress = () => {}) {
         return total / initialTotal;
       };
     });
-    const f = (g) => (funcs[0](g) + funcs[1](g)) * 0.5;
+    const f = (g) => blend([funcs[0](g), funcs[1](g)]);
     f.verify = f;
     return f;
   };
@@ -453,20 +461,27 @@ function recommendGear({ db, sim, B, A, R }, team, progress = () => {}) {
   for (const s of final) bind(s, best.g);
   const common =
     db.includeCommon && book.records.some((k) => k.instances.length)
-      ? allocateCommon(B, book, final, progress)
+      ? allocateCommon(B, book, final, progress, blend)
       : null;
+  const trace = final.map((s) => B.compile(s, book).run(new Map()).results);
   const metrics = final.map((s) => s.team.map((b) => B.mix(b)));
   return best.g.map((g, i) => ({
     ...g,
     ...(common ? { common: common[i] } : {}),
     set: setId(g),
     fixed: !!pins[i],
+    weaponNotes: g.w
+      ? final.map((s, k) => [
+          ...B.weaponModel.report(W.get(g.w), s.team[i], s.enemy, trace[k][i].rows),
+          ...trace[k][i].long.notes,
+        ])
+      : [],
     profile: {
-      single: mean(metrics.map((x) => x[i].single)),
-      area: mean(metrics.map((x) => x[i].aoe)),
-      out: mean(metrics.map((x) => x[i].out)),
-      summon: mean(metrics.map((x) => x[i].sums[3])),
-      hp: mean(metrics.map((x) => x[i].hp)),
+      single: blend(metrics.map((x) => x[i].single)),
+      area: blend(metrics.map((x) => x[i].aoe)),
+      out: blend(metrics.map((x) => x[i].out)),
+      summon: blend(metrics.map((x) => x[i].sums[3])),
+      hp: blend(metrics.map((x) => x[i].hp)),
     },
   }));
 }

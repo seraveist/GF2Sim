@@ -149,6 +149,9 @@ async function recommendPatterns({ db, sim, B, R, A }, ids, progress = async () 
     for (const e of g.effects) {
       const n = e.id,
         v = vals.get(n)[e.effective];
+      // A non-damaging line must not break a tie between equal damage builds.
+      // Its points still count toward any offensive core milestones.
+      if (!(shared(n) ? aura[n] : p.stat[n])) continue;
       waste += (e.raw ?? e.effective) - e.effective;
       if (shared(n)) {
         share.push([n, e.effective]);

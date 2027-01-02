@@ -75,8 +75,6 @@ function createAdvisor(db, sim, B, R) {
         melee: d.type === 7,
         ...opts,
       });
-    const react = (el, ratio, count) =>
-      extra("반격", "counter", el, ratio, count, { rounds: d.actions[0].rounds });
     const intercept = (el, ratio, count) =>
       extra("요격", "ambush", el, ratio, count, { rounds: d.actions[0].rounds });
     switch (id) {
@@ -89,7 +87,6 @@ function createAdvisor(db, sim, B, R) {
         const count =
           v < 3 || !hydro ? 0 : Math.min(cap, n(hydro + Number(ids.includes(1025) || ids.includes(1077)), 1));
         extra("타리스 · 행동 지원", "support", 4, ratio, count, { scale: "hp" });
-        extra("타리스 · 반격", "counter", 4, ratio, n(2, 1), { scale: "hp" });
         break;
       }
       case 1077:
@@ -274,7 +271,6 @@ function createAdvisor(db, sim, B, R) {
       case 1017: // 그로자
         main(1);
         main(3);
-        react(6, 80, n(2, 1));
         break;
       case 1021: // 페리티아. 범위 명중 기회에 연동
         main(1);
@@ -317,10 +313,9 @@ function createAdvisor(db, sim, B, R) {
         main(2, n(1, 0), { aoe: true });
         help(6, 80, singleHits(2));
         break;
-      case 1029: // 사브리나. 결전기는 반격 태세
+      case 1029: // 사브리나
         main(1);
         main(2);
-        react(6, 80, n(2, 1));
         if (rich) fixed(20, 4);
         break;
       case 1032: // 대연
@@ -437,16 +432,11 @@ function createAdvisor(db, sim, B, R) {
         main(2);
         if (rich) b.buffAtk = 1.5 * other.length;
         break;
-      case 1055: // 니키타. 소환물의 반격과 본체 결전기를 서로 다른 행동으로 처리
+      case 1055: // 니키타. 피격에 연동되는 추가 결전기는 제외
         main(1);
         main(2);
         main(3);
         b.summonRate = 80;
-        pet("쿨리치 · 반격", 4, 80, n(1, 0), false, "counter");
-        extra("쿨리치 반격 후 결전기", "out", 4, d.actions[3].ratio, n(1, 0), {
-          alsoUlt: true,
-          rounds: d.actions[3].rounds,
-        });
         break;
       case 1056: // 리바
         main(1);
@@ -493,7 +483,6 @@ function createAdvisor(db, sim, B, R) {
       case 1064: // 플로렌스
         main(3);
         pet("아리오스 · 정밀 마취", 4, 80, 1);
-        pet("아리오스 · 반격", 4, 80, n(2, 1), false, "counter");
         break;
       case 1065: // 앨바. 지수 3 또는 2 소모 표본
         main(1);
@@ -565,7 +554,8 @@ function createAdvisor(db, sim, B, R) {
       default:
         throw Error("공격 구성 미등록 " + id);
     }
-    if (b.actions.some((a) => a.summon)) b.flags.push("summoned");
+    // Kulich is deployed even when no enemy hit triggers its counterattack.
+    if (id === 1055 || b.actions.some((a) => a.summon)) b.flags.push("summoned");
     if (rich) {
       b.flags.push("fast", "positive", "repeat");
       if (id === 1079) {
@@ -574,16 +564,16 @@ function createAdvisor(db, sim, B, R) {
         b.buffCr = 15;
       }
       if (id === 1070) b.flags.push("mark");
-      if (id === 1047) b.flags.push("insight");
+      if ([1047, 1075, 1069].includes(id)) b.flags.push("insight");
+      if (ids.includes(1042)) b.flags.push("charge");
+      if (ids.includes(1039) || [1034, 1065].includes(id)) b.flags.push("shield");
+      if (ids.includes(1042) && ids.includes(1017)) b.flags.push("guarded");
+      if ([1036, 1071, 1009, 1064].includes(id) && other.length) b.flags.push("granted");
+      if ([1036, 1071].includes(id) && other.length) b.flags.push("attackGranted");
+      if ([1052, 1066, 1078].includes(id)) b.flags.push("extraMove");
       if ([1043, 1051, 1054, 1060, 1069, 1071, 1072, 1074, 1077, 1079].includes(id)) b.flags.push("noHit");
-      if ([1047, 1054, 1057, 1071, 1077].includes(id)) b.flags.push("allySkill");
-      if (id === 1069 && burn) b.flags.push("trigger");
-      if (
-        b.actions
-          .filter((a) => !a.summon && !a.fixed && a.el === 1 && !a.requiresKey)
-          .reduce((x, a) => x + a.count, 0) >= 3
-      )
-        b.flags.push("rapid");
+      if (other.length && [1047, 1049, 1054, 1057, 1071, 1077].includes(id)) b.flags.push("allySkill");
+      if (ids.includes(1069)) b.flags.push("trigger");
       const teamBuffs = ids.filter((x) =>
         [1023, 1024, 1039, 1044, 1047, 1051, 1054, 1057, 1069, 1074].includes(x),
       ).length;
@@ -592,9 +582,9 @@ function createAdvisor(db, sim, B, R) {
       b.allyBuffs = [1023, 1024, 1039, 1044, 1047, 1051, 1054, 1057, 1069, 1074].includes(id)
         ? other.length
         : 0;
-      b.nearby = Math.min(other.length, 2);
-      if (ids.includes(1044)) b.flags.push("burnUp");
-      if (ids.includes(1047)) b.flags.push("waterUp");
+      b.nearby = other.length;
+      if (ids.includes(1044) || ids.includes(1069) || ids.includes(1036)) b.flags.push("burnUp");
+      if (ids.includes(1047) || ids.includes(1064) || id === 1079) b.flags.push("waterUp");
       if (id === 1077 && hydro) b.flags.push("wet", "echo");
 
       if (ids.includes(1047) || ids.includes(1069)) b.flags.push("brand");
@@ -622,11 +612,89 @@ function createAdvisor(db, sim, B, R) {
         for (const i of open)
           for (const a of state.team[i].actions) if (a.aoe && a.mode === "support") a.el = 3;
       state.enemy.broken = rich;
+      state.enemy.longFight = true;
+      // Do not infer max stability from "not broken". The other sample is
+      // partially depleted. Only confirmed persistent debuffs carry over.
+      const has = (...list) => list.some((id) => ids.includes(id));
+      const f0 = state.enemy.flags;
+      if ((state.enemy.hpPercent ?? 99) < 100) f0.push("hurt");
+      else f0.push("fresh");
+      if (has(1052)) f0.push("acid");
+      if (has(1048)) f0.push("burn");
+      if (has(1047)) f0.push("hydro");
+      if (has(1056)) f0.push("volt");
+      for (const i of open) {
+        const b = state.team[i];
+        const v = sim.dolls.get(b.id).fortification;
+        if (rich && (b.id === 1017 || b.id === 1042)) b.guardGrants = ids.length;
+        if (b.id === 1066) {
+          if (v < 6) b.buffPen = 50;
+          if (rich) b.flags.push("noHit");
+          for (const a of b.actions)
+            if (a.mode === "out") {
+              // Opening attack occurs once, not in every two-round rotation.
+              a.openerOnly = true;
+              a.ratio *= 2 / state.enemy.rounds;
+            }
+        }
+        if (b.id === 1048) {
+          // Her own scorch is distinct from the burn application that triggers support.
+          if (!has(1062, 1044, 1022, 1001, 1028, 1068, 1069, 1036))
+            b.actions = b.actions.filter((a) => a.mode !== "support");
+          // Variable spend from support, plus attack per scorch above ten.
+          const scorch = b.actions.find((a) => a.name.includes("그을음"));
+          const extraStacks = v >= 3 && scorch ? Math.max(0, scorch.ratio / (v >= 6 ? 10 : 7) - 10) : 0;
+          const supportHits = b.actions.find((a) => a.mode === "support")?.count || 0;
+          for (const a of b.actions) {
+            if (a.skillIndex === 3) a.ratio += 5 * Math.min(6, supportHits);
+            if (v >= 3) a.atk += a === scorch ? extraStacks : extraStacks / 2;
+          }
+
+          if (v >= 2) {
+            b.buffDmg = 15;
+            if (rich) b.buffCr = 30;
+          }
+          for (const a of b.actions)
+            if (a.skillIndex === 1)
+              a.dmg += (a.distance <= 4 ? (v >= 5 ? 15 : 5) : 0) + (rich && v >= 5 ? 30 : 0);
+          if (rich && v >= 4 && !b.actions.some((a) => a.fixed))
+            b.actions.push({
+              ...B.action(b.id),
+              name: "도약 후 고정 피해",
+              mode: "active",
+              el: 1,
+              ratio: 50,
+              fixed: true,
+              canCrit: false,
+              rounds: "none",
+            });
+        }
+        if (b.id === 1056) {
+          // The first active applies negative charge. Its support attack
+          // can charge Svarog for the next cast, never for the first hit.
+          const support = b.actions.find((a) => a.mode === "support");
+          if (support) {
+            b.actions.splice(b.actions.indexOf(support), 1);
+            if (ids.length === 1) support.count = 1;
+            b.actions.splice(1, 0, support);
+          }
+          for (const a of b.actions) {
+            if (v >= 4 && a.skillIndex === 1) a.cd += 25;
+            if (a.skillIndex === 2) a.dmg += 30;
+          }
+        }
+        if (b.id === 1062) {
+          // Bad Guy Cleanup supplies a two-turn burn. Do not give the
+          // opening hit a self-applied debuff or assume three hits per turn.
+          if (!has(1044, 1048, 1001, 1022, 1027, 1068)) {
+            for (const a of b.actions) if (a.skillIndex === 2 || a.mode === "support") a.flags.push("burn");
+          }
+        }
+      }
       if (rich) {
         const f = state.enemy.flags;
-        f.push("hurt");
-        const any = (...list) => list.some((x) => ids.includes(x));
-        if (any(1044, 1062, 1048)) f.push("burn", "burnStart", "heat", "burnTile");
+        const any = has;
+        if (any(1044, 1048)) f.push("burn", "burnStart", "heat", "burnTile");
         else if (any(1001, 1022, 1027, 1068)) f.push("burn", "heat");
         if (any(1034, 1041, 1023, 1057, 1065, 1076)) f.push("freeze");
         if (any(1076, 1023)) f.push("iceTile");
@@ -634,7 +702,7 @@ function createAdvisor(db, sim, B, R) {
         if (any(1045, 1056)) f.push("negative");
         if (any(1013, 1056, 1073)) f.push("voltTile");
         if (any(1015, 1043, 1080)) f.push("slow");
-        if (any(1038, 1080)) f.push("armor");
+        if (any(1038, 1080, 1043, 1026)) f.push("armor");
         if (any(1052, 1071, 1078, 1075, 1049, 1051, 1059, 1060, 1063)) f.push("acid");
         if (any(1052, 1071, 1078, 1075, 1063)) f.push("acidTile");
         if (any(1047, 1077, 1029, 1050, 1055, 1064)) f.push("hydro");

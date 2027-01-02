@@ -699,3 +699,63 @@ input[type="checkbox"] {
 .effectBox .between {
   margin-top: 12px;
 }
+
+.battleSetting {
+  padding: 11px 22px;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+}
+.battleSetting summary {
+  font-weight: 600;
+  cursor: pointer;
+}
+.battleSetting summary span,
+.battleSetting p {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 400;
+}
+.battleSetting summary span {
+  display: inline-block;
+  margin-inline-start: 6px;
+}
+.battleSetting button {
+  color: var(--blue);
+  padding: 0;
+}
+.bossFields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(132px, 1fr));
+  gap: 14px;
+  margin-top: 14px;
+}
+.bossFields label {
+  font-size: 12px;
+  font-weight: 600;
+}
+.bossFields select,
+.bossFields input {
+  width: 100%;
+  margin: 5px 0 0;
+  font-size: 13px;
+  min-height: 32px;
+  display: block;
+}
+.bossFields input {
+  accent-color: var(--blue);
+}
+.bossFields output {
+  color: var(--blue);
+}
+@media (max-width: 600px) {
+  .battleSetting {
+    padding: 10px 12px;
+  }
+  .battleSetting summary span {
+    display: block;
+    margin: 4px 0 0;
+  }
+  .bossFields {
+    gap: 9px;
+  }
+}

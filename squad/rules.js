@@ -45,14 +45,30 @@ function battleRules() {
     defZero: "적 방어력 0 이하",
     ice: "냉기",
     enemyShield: "적 보호막",
-    frigid: "혹한",
+    frigid: "결빙",
     stun: "마비",
     enemyTile: "적 탁류 타일",
     acidTile: "적 산성 타일",
     burnTile: "적 연소 타일",
     iceTile: "적 빙결 타일",
     voltTile: "적 전도 타일",
-    exposed: "적 노출 또는 안정 최대",
+    hpThreshold: "착용자 체력 조건",
+    targetThreshold: "대상 체력 조건",
+    distanceProc: "재련별 이동 조건",
+    exposed: "대상 안정 붕괴 또는 최대",
+    fullStability: "착용자 안정 최대",
+    noEnemyBuff: "대상 버프 없음",
+    coagulation: "응고",
+    immobilized: "결빙",
+    costSkill: "리몰딩 지수 소모",
+    freeSkill: "기초 스킬",
+    actAgain: "재행동",
+    healed: "치료받음",
+    extraMove: "추가 이동 보유",
+    mobileReserve: "잔여 이동력 3 초과",
+    guardedProc: "엄호 부여 누적 충족",
+    granted: "아군에게 버프 부여",
+    attackGranted: "아군에게 공격 버프 부여",
     alone: "적 주변에 다른 적 없음",
     lessHP: "적의 HP 비율이 더 낮음",
     lowerStability: "적 안정 지수가 더 낮음",
@@ -145,85 +161,90 @@ function battleRules() {
   function weaponEffects(w, b) {
     const id = w.template_id,
       rank = w.rank_display,
+      r = rank - 1,
+      full = 15 + 3 * r,
+      half = 5 + r,
       n = b.stacks,
       step = 10 + (rank - 1) * 2;
-    const event = "trigger",
-      all = "party";
+    const all = "party";
+    const at = (...values) => values[r];
     switch (id) {
       case 10001:
-        return [dmg(15, "healthy")];
+        return [dmg(full, "hpThreshold")];
       case 10002:
         return [pen((4 + rank) * Math.min(5, b.move))];
       case 10003:
         return [dmg(15 + 3 * (rank - 1), "alone")];
       case 10004:
-        return [dmg(Math.min(3, b.nearby) * (4 + rank))];
+        return [dmg(Math.min(full, b.nearby * (rank === 6 ? 15 : 4 + rank)))];
       case 10005:
-        return [dmg(15, "fresh|lessHP")];
+        return [dmg(full, "fresh|lessHP")];
       case 10006:
         return [dmg(15 + 3 * (rank - 1), "still")];
       case 10007:
         return [dmg(15 + 3 * (rank - 1), "exposed")];
       case 10233:
-        return [dmg(10, "insight"), dmg(5, "e2+active+freeze", all), dmg(5, "e2+active+freeze+frigid", all)];
+        return [
+          dmg(step, "insight"),
+          dmg(half, "e2+active+freeze", all),
+          dmg(half, "e2+active+freeze+frigid", all),
+        ];
       case 10333:
         return [dmg(step, "phase"), dmg(step, "e5")];
       case 10343:
-        return [dmg(10, "e2"), dmg(10, "active+trigger")];
+        return [dmg(step, "e2"), dmg(step, "active+trigger")];
       case 10362:
-        return [dmg(15, "trigger+skill"), dmg(5, "trigger+skill+echo")];
+        return [dmg(5 + 2 * r, "granted+skill"), dmg(5, "attackGranted+skill")];
       case 10373:
-        return [fixed(10, "active+hurt"), cd(20, "lessHP")];
+        return [fixed(step, "active+hurt"), cd(20, "lessHP")];
       case 10393:
-        return [dmg(10, "e2", all)];
+        return [dmg(step, "e2", all)];
       case 10403:
-        return [...(b.id === 1040 ? [dmg(30, "single", "summon")] : []), cr(10 * Math.min(n, 3), "active")];
+        return [...(b.id === 1040 ? [dmg(full, "single", "summon")] : []), cr(10 * Math.min(n, 3), "active")];
       case 10423:
-        return [dmg(10, "e5", all), dmg(20, "charge+e5", "both")];
+        return [dmg(10, "e5", all), dmg(2 * step, "charge+e5", "both")];
       case 10433:
         return [dmg(step, "e6"), dmg(step, "near")];
       case 10443:
-        return [dmg(10, "burn", all), dmg(10, "burn+e1", all), dmg(5, "heat+single+support", all)];
+        return [dmg(step, "burn", all), dmg(step, "burn+e1", all), dmg(5, "heat+single+support", all)];
       case 10473:
         return [
           dmg(5, "e4", all),
-          eff("hp", 15),
-          ...(b.id === 1047 ? [atk(7.5, "brand", all, "attackUpII")] : []),
+          eff("hp", 15 + 5 * r),
+          // Active heals apply attack II only to healed targets in effects.js.
         ];
       case 10483:
-        return [dmg(10 + Math.min(5, n) * 2, "e1")];
+        return [dmg(10 + r + Math.min(5, n) * (2 + r), "e1")];
       case 10493:
-        return [dmg(25, "e3"), cd(5, "allySkill")];
+        return [dmg(25 + 3 * r, "e3"), cd(5 + 2 * r, "allySkill")];
       case 10513:
-        return [dmg(15, "priorBasic+e3"), dmg(10, "e3", all)];
+        return [dmg(15 + 4 * r, "priorBasic+e3"), dmg(10, "e3", all)];
       case 10523:
-        return [dmg(15, "aoe"), dmg(2 * Math.min(n, 5))];
+        return [dmg(15 + 2 * r, "aoe"), dmg((step / 5) * Math.min(n, 5))];
       case 10543:
-        return [pen(10, "active+e6", all), pen(4 * Math.min(5, n), "active+e6")];
+        return [pen(10, "active+e6", all), pen(4 * Math.min(5 + r, n), "active+e6")];
       case 10603:
-        return [dmg(15, "e3"), cd(15, "noHit")];
+        return [dmg(full, "e3"), cd(full, "noHit")];
       case 10613:
-        return [dmg(10, "armor", all), dmg(30, "always", "summon")];
+        return [dmg(10, "armor", all), dmg(full, "always", "summon")];
       case 10623:
-        return [dmg(15, "e1"), dmg(10, "rapid+e1")];
+        return [dmg(full, "e1"), dmg(10 + r, "rapid+e1")];
       case 10643:
-        return [dmg(10, "summon", all), dmg(10, "hydro+e4", all), dmg(10, "hydro+e4+counter", all)];
+        return [dmg(10, "summon", all), dmg(step, "hydro+e4", all), dmg(step, "hydro+e4+counter", all)];
       case 10653:
-        return [cd(10, "e2", all), dmg(10, "shield+e2", all)];
+        return [cd(step, "e2", all), dmg(step, "shield+e2", all)];
       case 10663:
-        return [dmg(10, "e6"), pen(20, "e6")];
+        return [dmg(step, "e6"), pen(20 + 5 * r, "e6")];
       case 10693:
-        return [dmg(5, "e1", all), dmg(20, "e1+trigger"), atk(15, "burnUp", all, "attackUpII")];
+        return [dmg(5, "e1", all), dmg(20 + 5 * r, "e1+trigger"), atk(15, "burnUp", all, "attackUpII")];
       case 10733:
-        return [cd(10, "e5|melee", all), dmg(10, "e5|melee", all)];
+        return [cd(step, "e5|melee", all), dmg(step, "e5|melee", all)];
       case 10743:
-        return [dmg(20, "active"), atk(10, "noHit")];
+        return [dmg(2 * step, "active"), atk(step, "noHit")];
       case 10753:
-        return [dmg(20, "e3"), cd(10, "support")];
+        return [dmg(2 * step, "e3"), cd(10, "support")];
       case 10783:
         return [
-          dmg(5, "aoe"),
-          dmg(5, "aoe+e3"),
           dmg(20 + 4 * (rank - 1), "e3+noHit"),
           dmg((5 + 3 * (rank - 1)) * Math.min(n, 3), "e3"),
           dmg(4 * Math.min(4, b.previous), "skill"),
@@ -233,44 +254,51 @@ function battleRules() {
           dmg(20 + 5 * (rank - 1), "e4", "both"),
           eff("ignore", 20, "pierce", "both", "piercing"),
           cd(5, "summon", all),
-          cd(5, "always", "both"),
-          cd(5, "e4", "both"),
         ];
       case 11016:
-        return [fixed(15, "skill"), dmg(10, "slow")];
+        return [fixed(at(10, 15, 15, 20, 20, 20), "skill"), dmg(at(10, 10, 15, 15, 20, 20), "slow")];
       case 11020:
-        return [dmg(15, "skill+trigger"), dmg(10, "skill+aoe+trigger")];
+        return [
+          dmg(at(10, 15, 20, 20, 20, 20), "skill+trigger"),
+          dmg(at(10, 10, 10, 15, 20, 20), "skill+aoe+trigger"),
+        ];
       case 11038:
-        return [dmg(5 * Math.min(8, n), "skill")];
+        return [dmg((rank === 1 ? 4 : 5) * Math.min(at(5, 5, 6, 7, 8, 8), n), "skill")];
       case 11044:
-        return [dmg(20), dmg(Math.min(n, 4) * 20, "support")];
+        return [
+          dmg(at(10, 10, 15, 20, 20, 20)),
+          dmg(Math.min(n, at(2, 2, 3, 3, 4, 4)) * at(10, 15, 15, 15, 20, 20), "support"),
+        ];
       case 11047:
-        return [dmg(20, "steady")];
+        return [dmg(Math.min(40, 20 + 5 * r), "steady")];
       case 11049:
-        return [dmg(10, "skill+applied"), dmg(10, "skill+applied+armor")];
+        return [dmg(rank < 4 ? 5 : 10, "skill+applied"), dmg(half, "skill+applied+armor")];
       case 11053:
-        return [dmg(5 * Math.min(2, Math.floor(b.move / 3))), cd(10, "open")];
+        return [
+          dmg(at(5, 7.5, 10, 10, 10, 10) * Math.min(2, Math.floor(b.move / at(3, 3, 3, 2, 2, 1)))),
+          cd(at(10, 10, 10, 10, 15, 20), "open"),
+        ];
       case 10382:
-        return [dmg(5, "trigger+active"), dmg(5, "trigger+active+debuff")];
+        return [dmg(5 + 2 * r, "mobileReserve+active"), dmg(5, "mobileReserve+active+debuff")];
       case 10412:
-        return [dmg(2 * Math.min(5, n))];
+        return [dmg(Math.min(at(10, 12, 16, 20, 20, 20), at(2, 3, 4, 5, 10, 10) * n))];
       case 10442:
-        return [dmg(5, "debuff"), dmg(5, "burn")];
+        return [dmg(half, "debuff"), dmg(half, "burn")];
       case 10452:
       case 10512:
-        return [dmg(5 * Math.min(n, 2))];
+        return [dmg(half * Math.min(n, 2))];
       case 10582:
-        return [dmg(10, "always", "summon")];
+        return [dmg(step, "always", "summon")];
       case 10662:
-        return [pen(20, "e6+active")];
+        return [pen(20 + 2 * r, "e6+active")];
       case 10732:
-        return [dmg(5, "e5"), dmg(5, "melee")];
+        return [dmg(half, "e5"), dmg(half, "melee")];
       case 10792:
-        return [dmg(10, "waterUp", "both")];
+        return [dmg(step, "waterUp", "both")];
       case 11021:
-        return [dmg(5, event)];
+        return [dmg(half)];
       case 11046:
-        return [dmg(5, "skill+trigger"), dmg(5, "skill+trigger+healthy")];
+        return [dmg(rank === 6 ? 10 : 5, "skill+healed"), dmg(half, "skill+healed+hpThreshold")];
       case 10631:
       case 10671:
       case 11045:
@@ -280,9 +308,9 @@ function battleRules() {
     const cond = {
       10232: "iceTile",
       10332: "phaseDebuff",
-      10342: "out+trigger",
+      10342: "out+hpThreshold",
       10372: "open",
-      10402: "large",
+      10402: "large+single",
       10422: "negative",
       10432: "armor",
       10482: "burn",
@@ -298,18 +326,18 @@ function battleRules() {
       10742: "basic",
       10782: "acidTile",
       10802: "ammo",
-      11007: "moved7",
-      11023: "trigger+skill",
+      11007: "distanceProc",
       11026: "trigger+skill",
       11031: "trigger+skill+single",
-      11037: "trigger+skill+single",
-      11040: "trigger+skill",
+      11037: "actAgain+skill+single",
+      11040: "granted+skill",
       11043: "touched",
-      11052: "trigger",
-      11055: "trigger",
+      11052: "extraMove",
+      11055: "targetThreshold",
     };
-    if (cond[id]) return [dmg(10, cond[id])];
-    if (w.rarity_raw === 3) return [dmg(1)];
+    if (id === 11023) return [dmg(at(10, 12, 15, 18, 20, 20), "guardedProc+skill")];
+    if (cond[id]) return [dmg(step, cond[id])];
+    if (w.rarity_raw === 3) return [dmg(rank)];
     throw Error("미지원 무기 " + w.name);
   }
 

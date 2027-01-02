@@ -246,17 +246,23 @@ async function run(browser, url, mobile, local) {
     assert.equal(await $("#d0 option[value='" + ids[1] + "']").count(), 0);
     const preset = await save("#saveTeam");
     assert.equal(JSON.parse(preset).team.length, 6);
+    assert.equal(await $("#incoming, #cleanse, #breakValue").count(), 0);
+    const migrated = JSON.parse(preset);
+    Object.assign(migrated.boss, { incoming: 25, cleanse: 100, breakValue: 100 });
     await click("#calculate");
     await click("#cancel");
     assert.equal(await $("#calculate").isEnabled(), true);
     await calc();
     const auto = JSON.parse(await save("#exportJson"));
     assert.equal(auto.results.length, 6);
+    assert(auto.conditions.includes("파티 피해만 비교"));
+    for (const key of ["incoming", "cleanse", "breakValue"]) assert(!Object.hasOwn(auto.boss,key));
     assert(auto.results.every((r) => !r.fixed));
     await click("#edit");
     await click("#clear");
-    await file("#partyFile", preset);
+    await file("#partyFile", JSON.stringify(migrated));
     await $("#size").filter({ hasText: "6 / 6" }).waitFor();
+    assert.deepEqual(JSON.parse(await save("#saveTeam")).boss,auto.boss);
     for (const i of [1, 3, 5]) {
       const id = String(auto.results[(i + 1) % 6].weapon.instance_id);
       await $("#w" + i).selectOption(id);

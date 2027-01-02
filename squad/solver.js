@@ -23,6 +23,35 @@ function verifyTeam(db, team) {
     weapons.add(weapon);
   }
 }
+function bossSettings(input = {}) {
+  check(input && typeof input === "object" && !Array.isArray(input), "보스 설정을 확인하세요.");
+  // Earlier saves may include incoming, cleanse and breakValue. Ignore those
+  // fields when loading or exporting a party so they cannot affect scores.
+  const {
+    def = 4000,
+    broken = 50,
+    debuffCount = 4,
+    full = false,
+    hpPercent = 99,
+    groupHeal = true,
+    focusBuff = false,
+  } = input;
+  check(
+    [4000, 5000].includes(def) &&
+      Number.isInteger(broken) &&
+      broken >= 0 &&
+      broken <= 100 &&
+      Number.isInteger(debuffCount) &&
+      debuffCount >= 0 &&
+      debuffCount <= 4 &&
+      typeof full === "boolean" &&
+      typeof groupHeal === "boolean" &&
+      typeof focusBuff === "boolean" &&
+      [100, 99, 75, 49, 25].includes(hpPercent),
+    "보스 조건이 올바르지 않습니다.",
+  );
+  return { def, broken, debuffCount, full, hpPercent, groupHeal, focusBuff };
+}
 function setup(db) {
   const sim = createSimulator(db),
     R = battleRules(),

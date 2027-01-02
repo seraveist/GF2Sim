@@ -9,6 +9,7 @@ function identity(kind, team) {
     inv.dolls,
     inv.weapons,
     inv.attachments,
+    JSON.stringify(bossInputs()),
     ids,
     team.map((x) => x.weapon).join(","),
     $("includeKeys").checked ? db.book : null,
@@ -16,7 +17,7 @@ function identity(kind, team) {
 }
 function lockEditor(locked) {
   for (const el of document.querySelectorAll(
-    "#editor .sectionTop,#lineup,#presets,#rosterPanel,#change,#tabs,#backup,.keySetting",
+    "#editor .sectionTop,#lineup,#presets,#rosterPanel,#change,#tabs,#backup,.keySetting,.battleSetting",
   ))
     el.inert = locked;
 }
@@ -92,7 +93,13 @@ function calculate() {
       const includeCommon = !patterns && $("includeKeys").checked;
       w.postMessage({
         kind,
-        db: { ...db, inventory, includeCommon, book: includeCommon ? db.book : null },
+        db: {
+          ...db,
+          inventory,
+          boss: patterns ? undefined : bossInputs(),
+          includeCommon,
+          book: includeCommon ? db.book : null,
+        },
         team: patterns ? team.map(({ id }) => ({ id, weapon: 0 })) : team,
       });
     }

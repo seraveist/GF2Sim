@@ -150,6 +150,7 @@ function focusMember(i) {
    <div class="pair">
     <section class="panel sheet"><h4>무기와 파츠 <small>${r.fixed ? "직접 지정" : "자동 추천"}</small></h4>
      <div class="choice"><b>${weaponLabel(w)}</b> <span>${w ? setName(r.set) : ""}</span>${w ? `<small class="uid">ID ${r.w}</small>` : ""}</div>
+     ${w ? `<details class="weaponNotes"><summary>무기 발동 조건 · 7턴</summary><ul>${r.weaponNotes.map((lines, k) => `<li><b>${k ? "안정 유지" : "안정 붕괴"}</b>${lines.map((line) => `<div>${esc(line)}</div>`).join("")}</li>`).join("")}</ul></details>` : ""}
      <ol>${r.p.map((x, j) => showPiece(parts.get(x), `<span class="slot">${groupInfo.labels[j]}</span>`, parts.get(x)?.set_effect.name || "", true)).join("")}</ol>
      ${set ? `<div class="set"><b>${set.name} · 3세트</b><p>${esc(set.description.replace(/<[^>]*>/g, ""))}</p></div>` : w ? '<div class="set">같은 세트 3개가 모이지 않아 세트 효과 없이 개별 옵션만 적용합니다.</div>' : ""}
     </section>
@@ -180,7 +181,7 @@ function sheet() {
   const { team, gear, patterns, party } = current;
   return {
     ...pack(),
-    conditions: "흙먼지 · 단일 · 제자리 · 방어 4000 · 서클과 추가 지원 없음 · 디버프 4개 가정",
+    conditions: `흙먼지 · 파티 피해만 비교 · 티폰 7턴 · 제자리 · 방어 ${bossInputs().def} · 서클과 추가 지원 없음 · 디버프 ${bossInputs().debuffCount}개 · 붕괴 ${bossInputs().broken}% · 유지 시 안정 ${bossInputs().full ? "최대" : "일부 소모"} · 보스 체력 ${bossInputs().hpPercent}% · 신앙의 빛줄기 공격 상승Ⅱ ${bossInputs().groupHeal ? "결전기 포함" : "단일 치료만"} · 스테츠킨 ${bossInputs().focusBuff ? "기본 공격력 1위" : "균등"}`,
     cooperation: [...party.values()],
     results: team.map(({ id }, i) => {
       const w = weapons.get(gear[i].w),
@@ -189,6 +190,7 @@ function sheet() {
         id,
         name: name(id),
         fixed: gear[i].fixed,
+        weaponNotes: gear[i].weaponNotes,
         common: gear[i].common,
         weapon: w || null,
         parts: gear[i].p.map((x) => parts.get(x) || null),
@@ -227,6 +229,8 @@ $("export").onclick = () => {
       "[" + pad(i + 1) + "] " + r.name + "  " + dolls.get(r.id).fortification + "돌파",
       (r.fixed ? "지정 무기  " : "추천 무기  ") + weaponLabel(r.weapon) + "  " + (r.set || ""),
     );
+    for (const [k, notes] of r.weaponNotes.entries())
+      lines.push("  " + (k ? "안정 유지" : "안정 붕괴") + "  " + notes.join(" · "));
     const info = (x) => (x ? x.name + "  " + formatOptions(x) + "  #" + x.instance_id : "빈칸");
     r.parts.forEach((x, k) =>
       lines.push("  " + group(r.id).labels[k] + "  " + (x ? x.set_effect.name + "  " : "") + info(x)),

@@ -223,7 +223,55 @@ function download(file, text, type = "application/json") {
   a.click();
   setTimeout(() => URL.revokeObjectURL(url), 5000);
 }
+function bossInputs() {
+  return bossSettings({
+    def: +$("bossDef").value,
+    broken: +$("brokenWeight").value,
+    debuffCount: +$("debuffCount").value,
+    full: $("stableFull").value === "full",
+    hpPercent: +$("hpPercent").value,
+    groupHeal: $("groupHeal").value === "yes",
+    focusBuff: $("focusBuff").value === "yes",
+  });
+}
+function previewBoss() {
+  const v = bossInputs();
+  $("brokenPercent").textContent = v.broken + "%";
+  $("bossSummary").textContent =
+    "방어 " +
+    v.def.toLocaleString("ko-KR") +
+    " · 붕괴 " +
+    v.broken +
+    "% · 디버프 " +
+    v.debuffCount +
+    "개" +
+    (v.full ? " · 안정 최대" : "") +
+    (v.hpPercent !== 99 || !v.groupHeal || v.focusBuff ? " · 조건 변경" : "");
+}
+function setBoss(v) {
+  $("bossDef").value = v.def;
+  $("brokenWeight").value = v.broken;
+  $("debuffCount").value = v.debuffCount;
+  $("stableFull").value = v.full ? "full" : "partial";
+  $("hpPercent").value = v.hpPercent;
+  $("focusBuff").value = v.focusBuff ? "yes" : "no";
+  $("groupHeal").value = v.groupHeal ? "yes" : "no";
+  previewBoss();
+}
+for (const id of [
+  "bossDef",
+  "brokenWeight",
+  "debuffCount",
+  "stableFull",
+  "hpPercent",
+  "groupHeal",
+  "focusBuff",
+])
+  $(id).oninput = previewBoss;
+$("resetBoss").onclick = () => setBoss(bossSettings());
+previewBoss();
 const pack = () => ({
+  boss: bossInputs(),
   version: "gf2sim.squad.1",
   snapshot: inv.captured_at,
   source,
@@ -249,6 +297,7 @@ function openTeam(obj) {
     obj.team.every((t) => t && Number.isSafeInteger(t.id) && Number.isSafeInteger(t.weapon)),
     "편성 파일의 인형 또는 무기 번호가 잘못되었습니다.",
   );
+  const boss = bossSettings(obj.boss);
   const team = obj.team.map(({ id, weapon }) => ({ id, weapon }));
   verifyTeam(db, team);
   check(
@@ -257,6 +306,7 @@ function openTeam(obj) {
   );
   rows = blank();
   team.forEach((t, i) => (rows[i] = t));
+  setBoss(boss);
   $("includeKeys").checked = !!obj.includeCommon && !$("includeKeys").disabled;
   render();
   if (obj.snapshot !== inv.captured_at) alertUser("보유 시점이 달라 현재 보유품 기준으로 편성을 열었습니다.");

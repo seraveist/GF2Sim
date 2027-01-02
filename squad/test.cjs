@@ -8,6 +8,8 @@ const files = [
   "molding",
   "rules",
   "recommend",
+  "weapons",
+  "effects",
   "battle",
   "patterns",
   "common",

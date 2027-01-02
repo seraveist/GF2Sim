@@ -1,7 +1,7 @@
 "use strict";
 // Allocate common keys after equipment. Both stability states use the same real copies.
 // Collapse equivalent effects during candidate scoring, keeping every copy for assignment.
-function allocateCommon(B, book, states, progress) {
+function allocateCommon(B, book, states, progress,blend) {
   const refs = B.keyIndex(book),
     size = states[0].team.length;
   const slots = Array.from({ length: size }, () => []);
@@ -13,7 +13,7 @@ function allocateCommon(B, book, states, progress) {
       s.team.forEach((b, i) => (b.common = slots[i]));
       return () => measure() / base;
     });
-  const score = () => (evaluators[0]() + evaluators[1]()) / 2;
+  const score = () => blend([evaluators[0](),evaluators[1]()]);
   const option = (uid) => refs.byItem.get(uid).k;
   const has = (i, uid) => slots[i].some((x) => option(x).skill_id === option(uid).skill_id);
   const pool = [...refs.byItem.keys()];
