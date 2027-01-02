@@ -1,0 +1,2884 @@
+{
+  "keys": [
+    {
+      "doll_id": 1001,
+      "skill_id": 10010907,
+      "slot": 0,
+      "kind": "common",
+      "name": "폭력의 미학",
+      "description": "자신이 연소계 버프를 보유 시, 응고, 결빙 효과를 받지 않고, 주는 피해 +5%.",
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 5,
+          "when": "burnUp",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10010907,
+      "alias": "Art of Violence"
+    },
+    {
+      "doll_id": 1008,
+      "skill_id": 10080907,
+      "slot": 0,
+      "kind": "common",
+      "name": "샛별의 축복",
+      "description": "액티브 공격으로 적 처치 시, 자신이 통찰 효과를 가지고 있으면, 추가 이동 3칸을 얻는다.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10080907,
+      "alias": "Blessing of the Morning Star"
+    },
+    {
+      "doll_id": 1009,
+      "skill_id": 10090907,
+      "slot": 0,
+      "kind": "common",
+      "name": "허구의 생명",
+      "description": "액티브 단일 치료 전에 대상의 무작위 디버프를 1개 정화한다.",
+      "effects": [
+        {
+          "stat": "panelHp",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10090907,
+      "alias": "Fabricated Life"
+    },
+    {
+      "doll_id": 1013,
+      "skill_id": 10130907,
+      "slot": 0,
+      "kind": "common",
+      "name": "날카로운 발톱",
+      "description": "단일 피해를 준 후, 대상에게 통전 효과를 1턴간 부여한다. 턴당 최대 2회 적용.",
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10130907,
+      "alias": "Razor-Sharp Claws"
+    },
+    {
+      "doll_id": 1015,
+      "skill_id": 10150907,
+      "slot": 0,
+      "kind": "common",
+      "name": "하트에 직격",
+      "description": "이동력이 목표와 같거나 더 높을 경우 주는 피해 +7%.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 7,
+          "when": "fast",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10150907,
+      "alias": "Heart Melting Strike"
+    },
+    {
+      "doll_id": 1017,
+      "skill_id": 10170907,
+      "slot": 0,
+      "kind": "common",
+      "name": "지속 운행",
+      "description": "엄호 보유 시, 위치 변경 효과를 1회 무시한다. 쿨타임 1턴.",
+      "effects": [
+        {
+          "stat": "panelHp",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10170907,
+      "alias": "Sustained Endurance"
+    },
+    {
+      "doll_id": 1021,
+      "skill_id": 10210907,
+      "slot": 0,
+      "kind": "common",
+      "name": "화력 올인",
+      "description": "액티브 스킬로 적을 2기 이상 명중할 경우 주는 피해 +7%.",
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 7,
+          "when": "skill+multi",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10210907,
+      "alias": "All Points to Damage"
+    },
+    {
+      "doll_id": 1022,
+      "skill_id": 10220907,
+      "slot": 0,
+      "kind": "common",
+      "name": "오프닝 불꽃쇼",
+      "description": "버프를 2개 이상 가졌을 때, 주는 피해 +7%.",
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 7,
+          "when": "buffs",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10220907,
+      "alias": "오프닝 불꽃쇼"
+    },
+    {
+      "doll_id": 1023,
+      "skill_id": 10230907,
+      "slot": 0,
+      "kind": "common",
+      "name": "예술적 영감",
+      "description": "이동력이 자신 이하이거나 이동하지 못하는 대상에게 주는 위상 속성 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "phase+fast|phase+stationary",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10230907,
+      "alias": "Artistic Inspiration"
+    },
+    {
+      "doll_id": 1024,
+      "skill_id": 10240907,
+      "slot": 0,
+      "kind": "common",
+      "name": "미묘한 발명",
+      "description": "액티브 치료 시, 50% 확률로 대상에게 무작위 버프를 1개 1턴 간 부여한다.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10240907,
+      "alias": "Overengineered Invention"
+    },
+    {
+      "doll_id": 1025,
+      "skill_id": 10250907,
+      "slot": 0,
+      "kind": "common",
+      "name": "여휘",
+      "description": "리몰딩 지수가 최대치가 아닐 때 주는 피해 +7%.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 7,
+          "when": "notFull",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10250907,
+      "alias": "Afterglow"
+    },
+    {
+      "doll_id": 1026,
+      "skill_id": 10260907,
+      "slot": 0,
+      "kind": "common",
+      "name": "선배의 잔소리",
+      "description": "대상의 안정 지수가 자신보다 낮을 경우 주는 피해 +7%.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 7,
+          "when": "lowerStability",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10260907,
+      "alias": "Veteran's Wisdom"
+    },
+    {
+      "doll_id": 1027,
+      "skill_id": 10270907,
+      "slot": 0,
+      "kind": "common",
+      "name": "완고한 담판",
+      "description": "자신의 행동 턴 외에서 주는 피해 +7%.",
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 7,
+          "when": "out",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10270907,
+      "alias": "완고한 담판"
+    },
+    {
+      "doll_id": 1028,
+      "skill_id": 10280907,
+      "slot": 0,
+      "kind": "common",
+      "name": "온음료 준비는 필수",
+      "description": "행동 종료 시, 가장 가까운 온열 회복이 없는 아군 유닛에게 온열 회복을 부여한다. 쿨타임 2턴.",
+      "effects": [
+        {
+          "stat": "panelHp",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10280907,
+      "alias": "Essential Hot Beverages"
+    },
+    {
+      "doll_id": 1029,
+      "skill_id": 10290907,
+      "slot": 0,
+      "kind": "common",
+      "name": "고온유 방호",
+      "description": "단일 피해를 줄 때, 대상에게 이동 감소II 효과를 1턴 간 부여한다.",
+      "effects": [
+        {
+          "stat": "panelDef",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10290907,
+      "alias": "Hot Oil Protection"
+    },
+    {
+      "doll_id": 1032,
+      "skill_id": 10320907,
+      "slot": 0,
+      "kind": "common",
+      "name": "청명하고 날카롭게",
+      "description": "행동 시작 시, 이동 상승I 효과를 1턴 간 얻는다. 쿨타임 1턴.",
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10320907,
+      "alias": "Shattering Stone and Silk"
+    },
+    {
+      "doll_id": 1033,
+      "skill_id": 10330907,
+      "slot": 0,
+      "kind": "common",
+      "name": "날카로운 간파",
+      "description": "통찰 보유 시 주는 피해 +7%.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 7,
+          "when": "insight",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10330907,
+      "alias": "All Seeing Eye"
+    },
+    {
+      "doll_id": 1034,
+      "skill_id": 10340907,
+      "slot": 0,
+      "kind": "common",
+      "name": "생존본능",
+      "description": "행동 시작 시 자신의 체력이 80%보다 높을 경우, 공격 받을 시 받는 안정 피해 -2점, 턴당 최대 1회 적용.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10340907,
+      "alias": "Survival Instinct"
+    },
+    {
+      "doll_id": 1035,
+      "skill_id": 10350907,
+      "slot": 0,
+      "kind": "common",
+      "name": "설득 (물리)",
+      "description": "안정 붕괴된 적에게 주는 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "broken",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10050907,
+      "alias": "설득 (물리)"
+    },
+    {
+      "doll_id": 1036,
+      "skill_id": 10360907,
+      "slot": 0,
+      "kind": "common",
+      "name": "활활 타올라",
+      "description": "연소계 버프를 부여할 때 50% 확률로 대상에게 버프 1개를 1턴 간 부여한다.",
+      "effects": [
+        {
+          "stat": "panelHp",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10360907,
+      "alias": "Blazing Inferno"
+    },
+    {
+      "doll_id": 1037,
+      "skill_id": 10370907,
+      "slot": 0,
+      "kind": "common",
+      "name": "상처 찢기",
+      "description": "공격 전 대상의 체력이 최대치가 아닐 경우 주는 피해 +7%.",
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 7,
+          "when": "hurt",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10370907,
+      "alias": "상처 찢기"
+    },
+    {
+      "doll_id": 1038,
+      "skill_id": 10380907,
+      "slot": 0,
+      "kind": "common",
+      "name": "약점 격파",
+      "description": "방어 디버프를 가진 적에게 주는 피해 +7%.",
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 7,
+          "when": "armor",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10380907,
+      "alias": "Vulnerability Exploit"
+    },
+    {
+      "doll_id": 1039,
+      "skill_id": 10390907,
+      "slot": 0,
+      "kind": "common",
+      "name": "사명의 가호",
+      "description": "체력이 80% 미만일 때 자신의 최대 체력 15%를 회복하고 방어 상승III 효과를 2턴 간 얻는다. 전투마다 최대 1회 적용.",
+      "effects": [
+        {
+          "stat": "panelDef",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10390907,
+      "alias": "Mission's Blessing"
+    },
+    {
+      "doll_id": 1040,
+      "skill_id": 10400907,
+      "slot": 0,
+      "kind": "common",
+      "name": "화려한 훈장",
+      "description": "자신 이외의 아군 유닛이 지원 공격으로 주는 피해 +10%. 턴당 최대 1회 적용.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "support+first",
+          "scope": "others",
+          "group": "papasha"
+        }
+      ],
+      "source": "reference",
+      "game_id": 10400907,
+      "alias": "Brilliant Medal"
+    },
+    {
+      "doll_id": 1041,
+      "skill_id": 10410907,
+      "slot": 0,
+      "kind": "common",
+      "name": "사냥 함정",
+      "description": "이동 디버프를 가진 적에게 주는 피해 +7%.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 7,
+          "when": "slow",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10410907,
+      "alias": "Hunting Trap"
+    },
+    {
+      "doll_id": 1042,
+      "skill_id": 10420907,
+      "slot": 0,
+      "kind": "common",
+      "name": "감성 자기장",
+      "description": "턴 시작 시 필드에 존재하는 전도계 디버프 하나마다 자신이 주는 피해 +5%, 최대 +10%. 전체턴 종료 시까지 지속.",
+      "effects": [
+        {
+          "stat": "panelDef",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 5,
+          "when": "volt",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 5,
+          "when": "volt+echo",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10420907,
+      "alias": "Inductive Field"
+    },
+    {
+      "doll_id": 1043,
+      "skill_id": 10430907,
+      "slot": 0,
+      "kind": "common",
+      "name": "사투",
+      "description": "자신 주위 반경 3칸 안의 적 유닛이 받는 물리 피해 +5%.",
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 5,
+          "when": "near+e6",
+          "scope": "party",
+          "group": "faye"
+        }
+      ],
+      "source": "reference",
+      "game_id": 10430907,
+      "alias": "Holmgang"
+    },
+    {
+      "doll_id": 1044,
+      "skill_id": 10440907,
+      "slot": 0,
+      "kind": "common",
+      "name": "장례의 종",
+      "description": "턴 시작 시 필드에 연소계 디버프를 가진 적 유닛이 존재할 경우 공격력 +8%.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "atk",
+          "value": 8,
+          "when": "burnStart",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10440907,
+      "alias": "장례의 종"
+    },
+    {
+      "doll_id": 1045,
+      "skill_id": 10450907,
+      "slot": 0,
+      "kind": "common",
+      "name": "총애 쟁탈전",
+      "description": "이동력을 소모한 직후 공격으로 주는 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "moving",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10450907,
+      "alias": "The Will to Fight for Favor"
+    },
+    {
+      "doll_id": 1047,
+      "skill_id": 10470907,
+      "slot": 0,
+      "kind": "common",
+      "name": "빈틈없이",
+      "description": "턴 시작 시, 자신의 안정 지수가 가득 차 있지 않을 경우 지속 안정화II 효과를 1턴 간 얻는다.",
+      "effects": [
+        {
+          "stat": "panelHp",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10470907,
+      "alias": "Meticulous Attention"
+    },
+    {
+      "doll_id": 1048,
+      "skill_id": 10480907,
+      "slot": 0,
+      "kind": "common",
+      "name": "정성 가득한 미식",
+      "description": "턴 외 공격으로 연소 피해를 줄 때, 주는 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "out+e1",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10480907,
+      "alias": "Delicious Cooking"
+    },
+    {
+      "doll_id": 1049,
+      "skill_id": 10490907,
+      "slot": 0,
+      "kind": "common",
+      "name": "믿음직한 기술력",
+      "description": "디버프 효과를 부여한 후, 1개 전체턴 동안 주는 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "applied",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10490907,
+      "alias": "Reliable Technology"
+    },
+    {
+      "doll_id": 1050,
+      "skill_id": 10500907,
+      "slot": 0,
+      "kind": "common",
+      "name": "소나 음역",
+      "description": "턴 시작 시 다음 액티브 공격의 치명피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "cd",
+          "value": 10,
+          "when": "first+active",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10500907,
+      "alias": "Suona's Realm"
+    },
+    {
+      "doll_id": 1051,
+      "skill_id": 10510907,
+      "slot": 0,
+      "kind": "common",
+      "name": "게임할 시간이야",
+      "description": "일반공격이 주는 피해 +20%.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 20,
+          "when": "basic",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10510907,
+      "alias": "Gaming Time"
+    },
+    {
+      "doll_id": 1052,
+      "skill_id": 10520907,
+      "slot": 0,
+      "kind": "common",
+      "name": "반복되는 살의",
+      "description": "턴 시작 시, 자신의 리몰딩 지수가 가득 찬 경우 다음 액티브 공격으로 주는 범위 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "full+first+active+aoe",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10520907,
+      "alias": "Murderous Return"
+    },
+    {
+      "doll_id": 1053,
+      "skill_id": 10530907,
+      "slot": 0,
+      "kind": "common",
+      "name": "꾸준히 성장 중",
+      "description": "같은 적을 여러 번 공격할 때 주는 위상 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelHp",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "phase+repeat",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10530907,
+      "alias": "Still Growing"
+    },
+    {
+      "doll_id": 1054,
+      "skill_id": 10540907,
+      "slot": 0,
+      "kind": "common",
+      "name": "메인 댄서의 실력",
+      "description": "탄종 피해를 줄 때, 주는 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "ammo",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10540907,
+      "alias": "Main Dancer's Might"
+    },
+    {
+      "doll_id": 1055,
+      "skill_id": 10550907,
+      "slot": 0,
+      "kind": "common",
+      "name": "바른 길의 수호자",
+      "description": "자신이 탁류 버프를 가진 경우 치명률 +10%.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "cr",
+          "value": 10,
+          "when": "waterUp",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10550907,
+      "alias": "Defender"
+    },
+    {
+      "doll_id": 1056,
+      "skill_id": 10560907,
+      "slot": 0,
+      "kind": "common",
+      "name": "에이스 요원",
+      "description": "전도계 디버프를 가진 적에게 주는 피해 +7%.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 7,
+          "when": "volt",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10560907,
+      "alias": "Elite Agent"
+    },
+    {
+      "doll_id": 1057,
+      "skill_id": 10570907,
+      "slot": 0,
+      "kind": "common",
+      "name": "정의의 수호",
+      "description": "자신이 보호막계 효과를 보유 중일 경우 주는 위상 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "shield+phase",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10570907,
+      "alias": "Justice Is My Strength"
+    },
+    {
+      "doll_id": 1058,
+      "skill_id": 10580907,
+      "slot": 0,
+      "kind": "common",
+      "name": "완전 해방",
+      "description": "방어력이 0 이하인 적에게 주는 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "defZero",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10580907,
+      "alias": "Complete Liberation"
+    },
+    {
+      "doll_id": 1059,
+      "skill_id": 10590907,
+      "slot": 0,
+      "kind": "common",
+      "name": "긴 밤은 끝나지 않고",
+      "description": "디버프를 가진 적 유닛을 공격할 때 주는 위상 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "debuff+phase",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10590907,
+      "alias": "Endless Night"
+    },
+    {
+      "doll_id": 1060,
+      "skill_id": 10600907,
+      "slot": 0,
+      "kind": "common",
+      "name": "무에서 유를",
+      "description": "현재 전체 턴에 리몰딩 지수가 0이 된 이후, 주는 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "empty",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10600907,
+      "alias": "Ex Nihilo"
+    },
+    {
+      "doll_id": 1061,
+      "skill_id": 10610907,
+      "slot": 0,
+      "kind": "common",
+      "name": "숙련 장인",
+      "description": "자신의 실체 소환물의 방어력 +7%.",
+      "effects": [
+        {
+          "stat": "panelHp",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "def",
+          "value": 7,
+          "when": "always",
+          "scope": "summon",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10610907,
+      "alias": "Adept Smith"
+    },
+    {
+      "doll_id": 1062,
+      "skill_id": 10620907,
+      "slot": 0,
+      "kind": "common",
+      "name": "미라클 슈퍼파워",
+      "description": "결전기로 주는 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "ult",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10620907,
+      "alias": "Mighty Miracle"
+    },
+    {
+      "doll_id": 1063,
+      "skill_id": 10630907,
+      "slot": 0,
+      "kind": "common",
+      "name": "반 다인 수칙",
+      "description": "공격 시 자신의 체력 비율이 목표 이상이라면 주는 위상 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelHp",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "lessHP+phase",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10630907,
+      "alias": "Van Dine's Rules"
+    },
+    {
+      "doll_id": 1064,
+      "skill_id": 10640907,
+      "slot": 0,
+      "kind": "common",
+      "name": "주인님의 명령",
+      "description": "자신의 실체 소환물의 공격력 +7%.",
+      "effects": [
+        {
+          "stat": "panelHp",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "atk",
+          "value": 7,
+          "when": "always",
+          "scope": "summon",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10640907,
+      "alias": "Master's Command"
+    },
+    {
+      "doll_id": 1065,
+      "skill_id": 10650907,
+      "slot": 0,
+      "kind": "common",
+      "name": "심안",
+      "description": "보호막을 가진 적에게 주는 위상 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "enemyShield+phase",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10650907,
+      "alias": "Mind's Eye"
+    },
+    {
+      "doll_id": 1066,
+      "skill_id": 10660907,
+      "slot": 0,
+      "kind": "common",
+      "name": "파열의 레가토",
+      "description": "근접 피해를 줄 때, 1개 전체 턴 동안 물리 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "melee+e6",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10660907,
+      "alias": "Shredding Legato"
+    },
+    {
+      "doll_id": 1067,
+      "skill_id": 10670907,
+      "slot": 0,
+      "kind": "common",
+      "name": "부동의 방어선",
+      "description": "자신의 방어력이 대상의 방어력 이상일 경우, 주는 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelDef",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "strongDef",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10670907,
+      "alias": "Unwavering Defense"
+    },
+    {
+      "doll_id": 1068,
+      "skill_id": 10680907,
+      "slot": 0,
+      "kind": "common",
+      "name": "에이스 택배원",
+      "description": "디버프를 가진 적에게 주는 범위 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "aoe+debuff",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10680907,
+      "alias": "에이스 택배원"
+    },
+    {
+      "doll_id": 1069,
+      "skill_id": 10690907,
+      "slot": 0,
+      "kind": "common",
+      "name": "만족스러운 입김",
+      "description": "자신이 연소계 버프를 가진 경우, 치명률 +10%.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "cr",
+          "value": 10,
+          "when": "burnUp",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10690907,
+      "alias": "Satisfied Sigh"
+    },
+    {
+      "doll_id": 1070,
+      "skill_id": 10700907,
+      "slot": 0,
+      "kind": "common",
+      "name": "사랑은 그리운 재회",
+      "description": "현재 체력이 자신보다 높은 대상에게 주는 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "higher",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10700907,
+      "alias": "사랑은 그리운 재회"
+    },
+    {
+      "doll_id": 1071,
+      "skill_id": 10710907,
+      "slot": 0,
+      "kind": "common",
+      "name": "치명적인 독점욕",
+      "description": "산성계 타일에 있는 적에게 주는 위상 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "phase+acidTile",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10710907,
+      "alias": "Fatal Possessiveness"
+    },
+    {
+      "doll_id": 1072,
+      "skill_id": 10720907,
+      "slot": 0,
+      "kind": "common",
+      "name": "남다른 자본력",
+      "description": "자신의 실체 소환물이 주는 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelHp",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "always",
+          "scope": "summon",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10720907,
+      "alias": "Big Money Girl"
+    },
+    {
+      "doll_id": 1073,
+      "skill_id": 10730907,
+      "slot": 0,
+      "kind": "common",
+      "name": "손바닥의 성흔",
+      "description": "주는 근접 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "melee",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10730907,
+      "alias": "Stigmata"
+    },
+    {
+      "doll_id": 1074,
+      "skill_id": 10740907,
+      "slot": 0,
+      "kind": "common",
+      "name": "자부심의 기원",
+      "description": "자신이 주는 고정 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "fixed",
+          "value": 10,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10740907,
+      "alias": "Source of Pride"
+    },
+    {
+      "doll_id": 1075,
+      "skill_id": 10750907,
+      "slot": 0,
+      "kind": "common",
+      "name": "복수의 의지",
+      "description": "전투 시작 시, 필드 위에 저격소총을 사용하는 아군 인형이 2기 또는 산성 아군 인형이 2기 존재할 경우, 자신이 주는 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "pair",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10750907,
+      "alias": "Will To Revengeance"
+    },
+    {
+      "doll_id": 1076,
+      "skill_id": 10760907,
+      "slot": 0,
+      "kind": "common",
+      "name": "야성의 부름",
+      "description": "빙결 또는 연소계 타일 위에 있는 적 유닛을 공격 시, 주는 위상 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "phase+iceTile|phase+burnTile",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10760907,
+      "alias": "Call of the Wild"
+    },
+    {
+      "doll_id": 1077,
+      "skill_id": 10770907,
+      "slot": 0,
+      "kind": "common",
+      "name": "영리한 미틸",
+      "description": "피해를 줄 때 자신이 탁류 타일 위에 있을 경우, 주는 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "wet",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10770907,
+      "alias": "Stuart Mityl"
+    },
+    {
+      "doll_id": 1078,
+      "skill_id": 10780907,
+      "slot": 0,
+      "kind": "common",
+      "name": "크르릉 위협",
+      "description": "턴 시작 시 자신이 3레벨 위상 타일 위에 있을 경우, 1개 전체턴 동안 주는 범위 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "third+aoe",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10780907,
+      "alias": "Rustling Awe"
+    },
+    {
+      "doll_id": 1079,
+      "skill_id": 10790907,
+      "slot": 0,
+      "kind": "common",
+      "name": "킬링 비전",
+      "description": "자신 또는 자신의 실체 소환물의 이동력이 대상 이상이라면 주는 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "fast",
+          "scope": "both",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10790907,
+      "alias": "킬링 비전"
+    },
+    {
+      "doll_id": 1080,
+      "skill_id": 10800907,
+      "slot": 0,
+      "kind": "common",
+      "name": "하늘을 바라보는 자",
+      "description": "결전기 사용 시, 이번 턴 동안 주는 피해 +10%.",
+      "effects": [
+        {
+          "stat": "panelAtk",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCd",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "panelCr",
+          "value": 5,
+          "when": "always",
+          "scope": "self",
+          "group": ""
+        },
+        {
+          "stat": "dmg",
+          "value": 10,
+          "when": "ult|echo",
+          "scope": "self",
+          "group": ""
+        }
+      ],
+      "source": "reference",
+      "game_id": 10800907,
+      "alias": "One Who Looks Up to the Sky"
+    }
+  ],
+  "fixed": {
+    "995120": [
+      1400203,
+      2400402
+    ],
+    "995121": [
+      1200303,
+      2200502
+    ],
+    "995122": [
+      1300203,
+      2300703
+    ],
+    "995123": [
+      1100103,
+      2100603
+    ],
+    "995124": [
+      1300103,
+      2300802
+    ],
+    "995125": [
+      1100403,
+      2100802
+    ],
+    "995126": [
+      1400103,
+      2400403
+    ],
+    "995127": [
+      1200303,
+      2200603
+    ],
+    "995128": [
+      1400403,
+      2400502
+    ],
+    "995129": [
+      1200103,
+      2200102
+    ],
+    "995150": [
+      1400103,
+      2400103
+    ],
+    "995151": [
+      1400103,
+      2400203
+    ],
+    "995152": [
+      1400103,
+      2400303
+    ],
+    "995153": [
+      1400103,
+      2400403
+    ],
+    "995154": [
+      1400103,
+      2400503
+    ],
+    "995155": [
+      1400103,
+      2400603
+    ],
+    "995156": [
+      1400103,
+      2400703
+    ],
+    "995157": [
+      1400103,
+      2400803
+    ],
+    "995158": [
+      1200103,
+      2200703
+    ],
+    "995159": [
+      1200103,
+      2200803
+    ],
+    "995160": [
+      1300103,
+      2300803
+    ],
+    "995161": [
+      1300403,
+      2300703
+    ],
+    "9951101": [
+      1400103,
+      2400203
+    ],
+    "9951102": [
+      1200203,
+      2200503
+    ],
+    "9951103": [
+      1400303,
+      2400802
+    ],
+    "9951104": [
+      1200103,
+      2400702
+    ],
+    "9951105": [
+      1300303,
+      2300103
+    ],
+    "9951106": [
+      1100203,
+      2100703
+    ],
+    "9951107": [
+      1300403,
+      2300702
+    ],
+    "9951108": [
+      1100303,
+      2100602
+    ],
+    "995101": [
+      1400103,
+      2400703
+    ],
+    "995102": [
+      1400103,
+      2400503
+    ],
+    "995103": [
+      1200103,
+      2200103
+    ],
+    "995104": [
+      1400203,
+      2400402
+    ],
+    "995105": [
+      1200403,
+      2400702
+    ],
+    "995106": [
+      1300103,
+      2300103
+    ],
+    "995107": [
+      1100303,
+      2100803
+    ],
+    "995108": [
+      1300303,
+      2300502
+    ],
+    "995109": [
+      1100103,
+      2100402
+    ],
+    "994120": [
+      1100302,
+      2100802
+    ],
+    "994121": [
+      1400102,
+      2400102
+    ],
+    "994122": [
+      1200302,
+      2200202
+    ],
+    "994123": [
+      1300202,
+      2300302
+    ],
+    "994124": [
+      1100202,
+      2100702
+    ],
+    "995140": [
+      1300303,
+      2300202
+    ],
+    "995141": [
+      1100103,
+      2100702
+    ],
+    "995142": [
+      1400103,
+      2400103
+    ],
+    "995143": [
+      1200403,
+      2200303
+    ],
+    "995144": [
+      1400203,
+      2400502
+    ],
+    "995145": [
+      1200303,
+      2200602
+    ],
+    "995146": [
+      1300103,
+      2300203
+    ],
+    "995147": [
+      1100103,
+      2100603
+    ],
+    "995148": [
+      1300403,
+      2300102
+    ],
+    "995149": [
+      1100303,
+      2100302
+    ],
+    "994101": [
+      1400402,
+      2400502
+    ],
+    "994102": [
+      1200302,
+      2200102
+    ],
+    "994103": [
+      1300402,
+      2300402
+    ],
+    "994104": [
+      1100402,
+      2100702
+    ],
+    "994105": [
+      1400202,
+      2400202
+    ],
+    "994106": [
+      1200102,
+      2200602
+    ],
+    "994107": [
+      1300102,
+      2300202
+    ],
+    "994108": [
+      1100102,
+      2100802
+    ],
+    "994109": [
+      1400102,
+      2400302
+    ],
+    "995110": [
+      1400103,
+      2400203
+    ],
+    "995111": [
+      1200203,
+      2200503
+    ],
+    "995112": [
+      1400303,
+      2400802
+    ],
+    "995113": [
+      1200103,
+      2400702
+    ],
+    "995114": [
+      1300303,
+      2300103
+    ],
+    "995115": [
+      1100203,
+      2100703
+    ],
+    "995116": [
+      1300403,
+      2300702
+    ],
+    "995117": [
+      1100303,
+      2100602
+    ],
+    "995118": [
+      1400103,
+      2400603
+    ],
+    "995119": [
+      1200403,
+      2200303
+    ],
+    "994110": [
+      1200102,
+      2200702
+    ],
+    "994111": [
+      1300302,
+      2300502
+    ],
+    "994112": [
+      1100302,
+      2100602
+    ],
+    "994113": [
+      1400102,
+      2400502
+    ],
+    "994114": [
+      1200102,
+      2200102
+    ],
+    "994115": [
+      1300102,
+      2300402
+    ],
+    "994116": [
+      1100402,
+      2100702
+    ],
+    "994117": [
+      1400102,
+      2400302
+    ],
+    "994118": [
+      1200302,
+      2200402
+    ],
+    "994119": [
+      1300402,
+      2300102
+    ],
+    "995130": [
+      1300403,
+      2300403
+    ],
+    "995131": [
+      1100303,
+      2100803
+    ],
+    "995132": [
+      1300303,
+      2300602
+    ],
+    "995133": [
+      1100203,
+      2100602
+    ],
+    "995134": [
+      1400103,
+      2400303
+    ],
+    "995135": [
+      1200403,
+      2200103
+    ],
+    "995136": [
+      1400303,
+      2400202
+    ],
+    "995137": [
+      1200203,
+      2200402
+    ],
+    "995138": [
+      1300103,
+      2300303
+    ],
+    "995139": [
+      1100203,
+      2100603
+    ]
+  }
+}

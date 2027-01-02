@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'unsafe-inline' blob:; worker-src blob:; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <link rel="icon" href="data:," />
+    <title>GF2Sim · 편성 연구실</title>
+    <style>
+      /*style*/
+    </style>
+  </head>
+  <body>
+    <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+      <symbol id="mark" viewBox="0 0 32 32">
+        <path fill="currentColor" d="M16 1 30 9 16 17 2 9zM2 14l14 8 14-8v5l-14 8-14-8z" />
+        <path stroke="currentColor" stroke-width="2" d="M9 25l7 4 7-4" fill="none" />
+      </symbol>
+      <symbol id="add" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" /></symbol>
+      <symbol id="remove" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" /></symbol>
+      <symbol id="tick" viewBox="0 0 24 24"><path d="m5 13 4 4L19 7" /></symbol>
+      <symbol id="search" viewBox="0 0 24 24">
+        <circle cx="10" cy="10" r="6.5" />
+        <path d="m15 15 6 6" />
+      </symbol>
+      <symbol id="load" viewBox="0 0 24 24"><path d="M12 15V3m-5 5 5-5 5 5M4 14v6h16v-6" /></symbol>
+      <symbol id="save" viewBox="0 0 24 24"><path d="M12 15V3m-5 7 5 5 5-5M4 15v5h16v-5" /></symbol>
+      <symbol id="go" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6" /></symbol>
+      <symbol id="back" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6" /></symbol>
+      <symbol id="pin" viewBox="0 0 24 24">
+        <rect x="5" y="10" height="11" width="14" rx="2" />
+        <path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3" />
+      </symbol>
+      <symbol id="undoIcon" viewBox="0 0 24 24"><path d="M4 9h10a6 6 0 0 1 0 12H9M9 4 4 9l5 5" /></symbol>
+      <symbol id="team" viewBox="0 0 24 24">
+        <circle cx="9" cy="8" r="4" />
+        <path d="M2 20v-1a7 6 0 0 1 14 0v1m0-16a4 4 0 0 1 0 8m2 2a6 6 0 0 1 4 6" />
+      </symbol>
+      <symbol id="user" viewBox="0 0 24 24">
+        <circle cx="12" cy="7" r="4" />
+        <path d="M4 21v-2a8 6 0 0 1 16 0v2" />
+      </symbol>
+      <symbol id="reset" viewBox="0 0 24 24"><path d="M4 4v6h6M4 10a8 8 0 1 1 2 8" /></symbol>
+    </svg>
+    <header>
+      <div class="bar wrap">
+        <div class="brand">
+          <svg aria-hidden="true"><use href="#mark" /></svg>
+          GF2Sim
+        </div>
+        <h1>편성 연구실</h1>
+        <div class="right actions">
+          <span id="origin"></span>
+          <button id="change">
+            <svg class="ico"><use href="#load" /></svg>
+            불러오기
+          </button>
+          <button id="backup" hidden>
+            <svg class="ico"><use href="#save" /></svg>
+            보유 저장
+          </button>
+        </div>
+      </div>
+    </header>
+    <nav id="tabs" hidden aria-label="주요 메뉴"><div class="wrap" id="navList"></div></nav>
+    <input id="commonFile" type="file" accept=".json,application/json" hidden />
+    <input type="file" accept=".json,application/json" id="inventoryFile" hidden />
+    <input type="file" accept=".json,application/json" id="partyFile" hidden />
+    <main class="wrap">
+      <div role="alert" id="error" hidden></div>
+      <div role="status" id="notice" hidden></div>
+      <section id="start" hidden>
+        <div class="startbox" id="drop">
+          <svg class="ico"><use href="#load" /></svg>
+          <h2>내 보유 목록으로 편성하기</h2>
+          <p>
+            추출한
+            <b>inventory_import.json</b>
+            또는 저장한 보유 파일을 여기에 놓으세요.
+          </p>
+          <button class="primary" id="choose">보유 파일 선택</button>
+          <p class="muted">브라우저에서만 처리합니다. 추출 형식 1.2.0 지원</p>
+        </div>
+        <div class="intro">
+          <h2>직접 입력하기</h2>
+          <p>
+            인형을 최대 6기 선택하세요. 장착할 무기를 지정하면 파츠만, 비워 두면 무기와 파츠를 함께
+            추천합니다.
+          </p>
+          <p>
+            리몰딩은 모든 인형의 여섯 칸을 별도로 계산합니다. 같은 장비와 성장 데이터는 한 편성에서 한 번만
+            사용합니다.
+          </p>
+          <div class="actions">
+            <button id="manual" class="primary">빈 목록으로 시작</button>
+            <button id="demo">예시로 체험</button>
+          </div>
+        </div>
+      </section>
+      <div id="workspace" hidden>
+        <div id="inventoryLine"></div>
+        <section id="library" hidden aria-label="보유 편집">
+          <div class="between libtitle">
+            <div>
+              <h2 id="listHeading"></h2>
+              <p id="listHint"></p>
+            </div>
+            <div class="actions">
+              <button id="undo">
+                <svg class="ico"><use href="#undoIcon" /></svg>
+                되돌리기
+              </button>
+              <button id="keyPreset" hidden>v8 예시 적용</button>
+              <button id="keyOpen" hidden>키 불러오기</button>
+              <button id="keySave" hidden>키 JSON 저장</button>
+              <button id="newItem" class="primary">
+                <svg class="ico"><use href="#add" /></svg>
+                추가
+              </button>
+            </div>
+          </div>
+          <div class="libgrid">
+            <section class="panel listPanel" aria-label="항목 목록">
+              <div class="libtools">
+                <label class="findbox">
+                  <svg class="ico"><use href="#search" /></svg>
+                  <input type="search" id="find" aria-label="보유 목록 검색" />
+                </label>
+                <select id="statusFilter" aria-label="보유 세부 상태"></select>
+                <select id="filter" aria-label="분류"></select>
+                <select id="extra" aria-label="상세 조건"></select>
+                <button
+                  id="clearFilters"
+                  class="plain"
+                  aria-label="검색과 필터 초기화"
+                  title="검색과 필터 초기화"
+                >
+                  <svg class="ico"><use href="#reset" /></svg>
+                </button>
+              </div>
+              <div id="inventoryRows"></div>
+              <div class="between pages">
+                <span id="found"></span>
+                <div class="actions">
+                  <button id="prevPage">이전</button>
+                  <span id="pageNo"></span>
+                  <button id="nextPage">다음</button>
+                </div>
+              </div>
+            </section>
+            <aside class="panel inspector" id="inspector"><div id="record"></div></aside>
+          </div>
+        </section>
+        <div id="editor">
+          <section class="panel form">
+            <div class="sectionTop">
+              <h2>
+                편성 구성
+                <span id="size"></span>
+              </h2>
+              <div class="actions">
+                <button class="plain" id="openTeam">편성 열기</button>
+                <button class="plain" id="saveTeam">편성 저장</button>
+                <button class="plain" id="clear">
+                  <svg class="ico"><use href="#reset" /></svg>
+                  비우기
+                </button>
+              </div>
+            </div>
+            <div id="presets" hidden></div>
+            <div class="columns fields">
+              <span>위치</span>
+              <span>인형</span>
+              <span>
+                장착 무기
+                <small>선택 사항</small>
+              </span>
+              <span>추천 항목</span>
+            </div>
+            <div id="lineup"></div>
+            <div class="keySetting">
+              <label>
+                <input id="includeKeys" type="checkbox" />
+                공용키 배분
+              </label>
+              <span id="keyHint"></span>
+              <button class="plain" id="manageKeys">수량 관리</button>
+            </div>
+            <div class="run">
+              <p id="summary" aria-live="polite"></p>
+              <button id="calculate" class="primary">
+                추천 계산
+                <svg class="ico"><use href="#go" /></svg>
+              </button>
+            </div>
+            <div id="loading" hidden role="status">
+              <div class="between">
+                <b id="phase"></b>
+                <button id="cancel">계산 취소</button>
+              </div>
+              <progress id="progress" max="1" value="0"></progress>
+            </div>
+          </section>
+          <aside id="rosterPanel" class="panel">
+            <div class="sectionTop">
+              <h2>
+                보유 인형
+                <span id="avail"></span>
+              </h2>
+            </div>
+            <div class="finder">
+              <label>
+                <svg class="ico"><use href="#search" /></svg>
+                <input id="query" placeholder="이름 검색" type="search" aria-label="인형 이름 검색" />
+              </label>
+              <select id="type" aria-label="무기군 필터"></select>
+            </div>
+            <div id="roster"></div>
+          </aside>
+        </div>
+        <section id="results" hidden>
+          <div class="between resulthead">
+            <button id="edit">
+              <svg class="ico"><use href="#back" /></svg>
+              편성 수정
+            </button>
+            <h2 tabindex="-1" id="resTitle">추천 결과</h2>
+            <div class="actions right">
+              <button id="export">장착표 TXT</button>
+              <button id="exportJson" class="primary">
+                <svg class="ico"><use href="#save" /></svg>
+                결과 JSON
+              </button>
+            </div>
+          </div>
+          <div id="totals"></div>
+          <div id="warnings" role="alert" hidden></div>
+          <div id="overview" class="panel"></div>
+          <div id="focus" aria-live="polite"></div>
+        </section>
+      </div>
+      <details class="notes">
+        <summary>계산 기준과 제한 사항</summary>
+        <p>
+          흙먼지 전선 단일 대형 보스에 제자리에서 공격하는 상황입니다. 인형은 일반 레벨 60을 가정하고
+          돌파·리몰딩 레벨, 무기 레벨·재련, 파츠 옵션은 불러온 값을 씁니다. 현재 장착 여부와 관계없이 보유품
+          전체를 사용합니다.
+        </p>
+        <p>
+          장비는 안정 유지와 안정 붕괴에서의 파티 공격 기여를 비교합니다. GF2Sim v8 티폰 약점 가정에 방어력
+          4,000을 적용하며, 서클·전선 지원·별도 방어 감소는 제외합니다. 스바로그 디버프는 4개로 방어 무시
+          20%를 적용합니다. 비터 캐러멜은 기본 10%에 빙결 조건을 반영합니다.
+        </p>
+        <p>
+          리몰딩은 무기와 파츠를 제외한 인형별 공격 유형·속성·지원·소환 비중, 성장 효과와 코어 단계를
+          평가합니다. 같은 협동은 파티 최고 레벨 한 번만 적용하며 서포트 꽃봉오리 효과는 4·7·9%로 가정합니다.
+          한 편성에서 사용한 보유품은 다음 편성에서 다시 쓸 수 있습니다.
+        </p>
+        <p>
+          공용키 배분을 켜면 확정된 장비 기준으로 등록한 공용키를 최대 진화로 가정해 인형당 최대 3개
+          배분합니다. 고유키·도약키와 호감도는 제외합니다. 일부 무기 패시브와 스킬의 발동 횟수·유지 시간은
+          근사치입니다. 결과는 화력 위주 후보 비교이며 실제 전투 피해량과 전역 최적해를 보장하지 않습니다.
+        </p>
+      </details>
+    </main>
+    <footer class="wrap">
+      <span>GF2Sim · 6인 편성 연구실</span>
+      <span>게임 내 장착 상태는 변경되지 않습니다.</span>
+    </footer>
+    <noscript>이 시뮬레이터를 사용하려면 브라우저의 JavaScript를 켜세요.</noscript>
+    <script id="catalog" type="application/json">
+      /*db*/
+    </script>
+    <script id="owned" type="application/json">
+      /*owned*/
+    </script>
+    <script id="workers" type="text/plain">
+      /*worker*/
+    </script>
+    <script>
+      /*main*/
+    </script>
+    <!-- /*license*/ -->
+  </body>
+</html>

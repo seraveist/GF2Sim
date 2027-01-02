@@ -1,0 +1,3530 @@
+{
+  "categories": {
+    "4": {
+      "slots": [
+        2011,
+        1011,
+        12011,
+        3011
+      ],
+      "name": "AR",
+      "labels": [
+        "총구",
+        "조준기",
+        "그립",
+        "총열덮개"
+      ]
+    },
+    "1": {
+      "slots": [
+        2041,
+        1032,
+        9012,
+        11012
+      ],
+      "name": "HG",
+      "labels": [
+        "총구",
+        "조준기",
+        "이음쇠",
+        "걸쇠"
+      ]
+    },
+    "2": {
+      "slots": [
+        2012,
+        1012,
+        12012,
+        3012
+      ],
+      "name": "SMG",
+      "labels": [
+        "총구",
+        "조준기",
+        "그립",
+        "총열덮개"
+      ]
+    },
+    "6": {
+      "slots": [
+        2031,
+        1031,
+        9011,
+        11011
+      ],
+      "name": "SG",
+      "labels": [
+        "총구",
+        "조준기",
+        "이음쇠",
+        "걸쇠"
+      ]
+    },
+    "7": {
+      "slots": [
+        4011,
+        8011,
+        9013,
+        11013
+      ],
+      "name": "BLD",
+      "labels": [
+        "칼끝",
+        "튜닝",
+        "이음쇠",
+        "걸쇠"
+      ]
+    },
+    "5": {
+      "slots": [
+        2021,
+        1013,
+        13011,
+        3013
+      ],
+      "name": "MG",
+      "labels": [
+        "총구",
+        "조준기",
+        "양각대",
+        "총열덮개"
+      ]
+    },
+    "3": {
+      "slots": [
+        2022,
+        1021,
+        13012,
+        3014
+      ],
+      "name": "RF",
+      "labels": [
+        "총구",
+        "조준기",
+        "양각대",
+        "총열덮개"
+      ]
+    }
+  },
+  "templates": {
+    "11052": {
+      "base": {
+        "Pow": 35
+      },
+      "trait": 5110379,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10433": {
+      "base": {
+        "Pow": 49,
+        "panelCd": 250
+      },
+      "trait": 5104329,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10442": {
+      "base": {
+        "Pow": 36
+      },
+      "trait": 5110379,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10523": {
+      "base": {
+        "Pow": 56,
+        "panelAtk": 150
+      },
+      "trait": 5105239,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10482": {
+      "base": {
+        "Pow": 36
+      },
+      "trait": 5104839,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10131": {
+      "base": {
+        "Pow": 22
+      },
+      "trait": null,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10662": {
+      "base": {
+        "Pow": 40
+      },
+      "trait": 5105839,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10351": {
+      "base": {
+        "Pow": 25
+      },
+      "trait": null,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10423": {
+      "base": {
+        "Pow": 47,
+        "panelAtk": 150
+      },
+      "trait": 5104229,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10603": {
+      "base": {
+        "Pow": 53,
+        "panelCd": 250
+      },
+      "trait": 5106039,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10652": {
+      "base": {
+        "Pow": 36
+      },
+      "trait": 5110379,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10443": {
+      "base": {
+        "Pow": 50,
+        "panelAtk": 150
+      },
+      "trait": 5110379,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "11016": {
+      "base": {
+        "Pow": 46,
+        "confectance": 300
+      },
+      "trait": 5110479,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "11007": {
+      "base": {
+        "Pow": 35
+      },
+      "trait": 5110079,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10622": {
+      "base": {
+        "Pow": 40
+      },
+      "trait": 5106239,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10483": {
+      "base": {
+        "Pow": 50,
+        "panelCd": 250
+      },
+      "trait": 5104839,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "11046": {
+      "base": {
+        "Pow": 33
+      },
+      "trait": 5110479,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10005": {
+      "base": {
+        "Pow": 45,
+        "panelAtk": 150
+      },
+      "trait": 5110079,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10003": {
+      "base": {
+        "Pow": 47,
+        "panelAtk": 150
+      },
+      "trait": 5110149,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10333": {
+      "base": {
+        "Pow": 55,
+        "panelCd": 250
+      },
+      "trait": 5110149,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10562": {
+      "base": {
+        "Pow": 40
+      },
+      "trait": 5105639,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10232": {
+      "base": {
+        "Pow": 36
+      },
+      "trait": 5102339,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "11020": {
+      "base": {
+        "Pow": 50,
+        "panelCr": 250
+      },
+      "trait": 5110209,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "11055": {
+      "base": {
+        "Pow": 33
+      },
+      "trait": 5110569,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10403": {
+      "base": {
+        "Pow": 53,
+        "panelAtk": 150
+      },
+      "trait": 5101329,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10592": {
+      "base": {
+        "Pow": 40
+      },
+      "trait": 5105939,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10613": {
+      "base": {
+        "Pow": 45,
+        "panelAtk": 150
+      },
+      "trait": 5105839,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "11021": {
+      "base": {
+        "Pow": 33
+      },
+      "trait": 5110479,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10432": {
+      "base": {
+        "Pow": 35
+      },
+      "trait": 5104329,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10512": {
+      "base": {
+        "Pow": 35
+      },
+      "trait": 5110449,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10671": {
+      "base": {
+        "Pow": 22
+      },
+      "trait": null,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "11043": {
+      "base": {
+        "Pow": 38
+      },
+      "trait": 5110449,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10522": {
+      "base": {
+        "Pow": 40
+      },
+      "trait": 5105239,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "11044": {
+      "base": {
+        "Pow": 53,
+        "panelAtk": 150
+      },
+      "trait": 5110449,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10001": {
+      "base": {
+        "Pow": 41,
+        "panelAtk": 150
+      },
+      "trait": 5100019,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "11049": {
+      "base": {
+        "Pow": 35
+      },
+      "trait": 5110499,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10004": {
+      "base": {
+        "Pow": 46,
+        "panelAtk": 150
+      },
+      "trait": 5110379,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10513": {
+      "base": {
+        "Pow": 49,
+        "panelAtk": 150
+      },
+      "trait": 5105139,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "11038": {
+      "base": {
+        "Pow": 54,
+        "panelCd": 250
+      },
+      "trait": 5110389,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10393": {
+      "base": {
+        "Pow": 45,
+        "panelAtk": 150
+      },
+      "trait": 5100029,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "11015": {
+      "base": {
+        "Pow": 30
+      },
+      "trait": 5100019,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "11023": {
+      "base": {
+        "Pow": 31
+      },
+      "trait": 5110239,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10452": {
+      "base": {
+        "Pow": 36
+      },
+      "trait": 5104529,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10663": {
+      "base": {
+        "Pow": 56,
+        "panelCd": 250
+      },
+      "trait": 5105839,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10002": {
+      "base": {
+        "Pow": 42,
+        "panelAtk": 150
+      },
+      "trait": 5100029,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10681": {
+      "base": {
+        "Pow": 26
+      },
+      "trait": null,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10362": {
+      "base": {
+        "Pow": 31
+      },
+      "trait": 5100019,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10006": {
+      "base": {
+        "Pow": 47,
+        "panelAtk": 150
+      },
+      "trait": 5100069,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10343": {
+      "base": {
+        "Pow": 56,
+        "panelCd": 250
+      },
+      "trait": 5103439,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10373": {
+      "base": {
+        "Pow": 49,
+        "panelCr": 250
+      },
+      "trait": 5103729,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10332": {
+      "base": {
+        "Pow": 39
+      },
+      "trait": 5110149,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10233": {
+      "base": {
+        "Pow": 50,
+        "panelAtk": 150
+      },
+      "trait": 5102339,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "11031": {
+      "base": {
+        "Pow": 39
+      },
+      "trait": 5110379,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10473": {
+      "base": {
+        "Pow": 46,
+        "panelAtk": 150
+      },
+      "trait": 5110569,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10501": {
+      "base": {
+        "Pow": 25
+      },
+      "trait": null,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10602": {
+      "base": {
+        "Pow": 38
+      },
+      "trait": 5106039,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10382": {
+      "base": {
+        "Pow": 38
+      },
+      "trait": 5100069,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10542": {
+      "base": {
+        "Pow": 36
+      },
+      "trait": 5110379,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10572": {
+      "base": {
+        "Pow": 40
+      },
+      "trait": 5110379,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "11053": {
+      "base": {
+        "Pow": 49,
+        "panelCd": 250
+      },
+      "trait": 5110379,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10007": {
+      "base": {
+        "Pow": 44,
+        "panelAtk": 150
+      },
+      "trait": 5110479,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "11009": {
+      "base": {
+        "Pow": 28
+      },
+      "trait": null,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "11047": {
+      "base": {
+        "Pow": 47,
+        "panelAtk": 150
+      },
+      "trait": 5110479,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "11026": {
+      "base": {
+        "Pow": 36
+      },
+      "trait": 5100069,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10653": {
+      "base": {
+        "Pow": 50,
+        "panelCd": 250
+      },
+      "trait": 5110379,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10422": {
+      "base": {
+        "Pow": 32
+      },
+      "trait": 5104229,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10412": {
+      "base": {
+        "Pow": 40
+      },
+      "trait": 5110479,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10623": {
+      "base": {
+        "Pow": 56,
+        "panelAtk": 150
+      },
+      "trait": 5106239,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10543": {
+      "base": {
+        "Pow": 50,
+        "panelAtk": 150
+      },
+      "trait": 5110379,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10582": {
+      "base": {
+        "Pow": 40
+      },
+      "trait": 5105839,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "11037": {
+      "base": {
+        "Pow": 39
+      },
+      "trait": 5110379,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10342": {
+      "base": {
+        "Pow": 40
+      },
+      "trait": 5103439,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10372": {
+      "base": {
+        "Pow": 35
+      },
+      "trait": 5103729,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10492": {
+      "base": {
+        "Pow": 36
+      },
+      "trait": 5106039,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10491": {
+      "base": {
+        "Pow": 25
+      },
+      "trait": null,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "11040": {
+      "base": {
+        "Pow": 34
+      },
+      "trait": 5100029,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10721": {
+      "base": {
+        "MaxHp": 68
+      },
+      "trait": null,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10701": {
+      "base": {
+        "Pow": 29
+      },
+      "trait": null,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10643": {
+      "base": {
+        "Pow": 51,
+        "panelAtk": 150
+      },
+      "trait": 5106439,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10493": {
+      "base": {
+        "Pow": 50,
+        "panelCd": 250
+      },
+      "trait": 5106039,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10732": {
+      "base": {
+        "Pow": 35
+      },
+      "trait": 5107339,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10733": {
+      "base": {
+        "Pow": 49,
+        "panelAtk": 150
+      },
+      "trait": 5107339,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10742": {
+      "base": {
+        "Pow": 38
+      },
+      "trait": 5107439,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10743": {
+      "base": {
+        "Pow": 53,
+        "panelCd": 250
+      },
+      "trait": 5107439,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10402": {
+      "base": {
+        "Pow": 38
+      },
+      "trait": 5101329,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10761": {
+      "base": {
+        "Pow": 28
+      },
+      "trait": null,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10771": {
+      "base": {
+        "Pow": 27
+      },
+      "trait": null,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10753": {
+      "base": {
+        "Pow": 55,
+        "panelCd": 250
+      },
+      "trait": 5107539,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10631": {
+      "base": {
+        "Pow": 22
+      },
+      "trait": null,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10782": {
+      "base": {
+        "Pow": 39
+      },
+      "trait": 5107839,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10783": {
+      "base": {
+        "Pow": 55,
+        "panelCd": 250
+      },
+      "trait": 5107839,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10693": {
+      "base": {
+        "Pow": 53,
+        "panelAtk": 150
+      },
+      "trait": 5106939,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10792": {
+      "base": {
+        "Pow": 37
+      },
+      "trait": 5107939,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10793": {
+      "base": {
+        "Pow": 52,
+        "panelAtk": 150
+      },
+      "trait": 5107939,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10801": {
+      "base": {
+        "Pow": 25
+      },
+      "trait": null,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10802": {
+      "base": {
+        "Pow": 35
+      },
+      "trait": 5108039,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "11045": {
+      "base": {
+        "Pow": 23
+      },
+      "trait": null,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "10331": {
+      "base": {
+        "Pow": 27
+      },
+      "trait": null,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    "11048": {
+      "base": {
+        "Pow": 25
+      },
+      "trait": null,
+      "ranks": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ]
+    }
+  },
+  "factors": {
+    "4": [
+      {
+        "Pow": 1000,
+        "MaxHp": 1000,
+        "ShieldArmor": 1000,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1050,
+        "MaxHp": 1050,
+        "ShieldArmor": 1050,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1100,
+        "MaxHp": 1100,
+        "ShieldArmor": 1100,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1150,
+        "MaxHp": 1150,
+        "ShieldArmor": 1150,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1200,
+        "MaxHp": 1200,
+        "ShieldArmor": 1200,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1250,
+        "MaxHp": 1250,
+        "ShieldArmor": 1250,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1300,
+        "MaxHp": 1300,
+        "ShieldArmor": 1300,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1350,
+        "MaxHp": 1350,
+        "ShieldArmor": 1350,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1400,
+        "MaxHp": 1400,
+        "ShieldArmor": 1400,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1450,
+        "MaxHp": 1450,
+        "ShieldArmor": 1450,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1520,
+        "MaxHp": 1520,
+        "ShieldArmor": 1520,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1590,
+        "MaxHp": 1590,
+        "ShieldArmor": 1590,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1660,
+        "MaxHp": 1660,
+        "ShieldArmor": 1660,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1730,
+        "MaxHp": 1730,
+        "ShieldArmor": 1730,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1800,
+        "MaxHp": 1800,
+        "ShieldArmor": 1800,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1870,
+        "MaxHp": 1870,
+        "ShieldArmor": 1870,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1940,
+        "MaxHp": 1940,
+        "ShieldArmor": 1940,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2010,
+        "MaxHp": 2010,
+        "ShieldArmor": 2010,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2080,
+        "MaxHp": 2080,
+        "ShieldArmor": 2080,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2150,
+        "MaxHp": 2150,
+        "ShieldArmor": 2150,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2240,
+        "MaxHp": 2240,
+        "ShieldArmor": 2240,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2330,
+        "MaxHp": 2330,
+        "ShieldArmor": 2330,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2420,
+        "MaxHp": 2420,
+        "ShieldArmor": 2420,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2510,
+        "MaxHp": 2510,
+        "ShieldArmor": 2510,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2600,
+        "MaxHp": 2600,
+        "ShieldArmor": 2600,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2690,
+        "MaxHp": 2690,
+        "ShieldArmor": 2690,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2780,
+        "MaxHp": 2780,
+        "ShieldArmor": 2780,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2870,
+        "MaxHp": 2870,
+        "ShieldArmor": 2870,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2960,
+        "MaxHp": 2960,
+        "ShieldArmor": 2960,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3050,
+        "MaxHp": 3050,
+        "ShieldArmor": 3050,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3160,
+        "MaxHp": 3160,
+        "ShieldArmor": 3160,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3270,
+        "MaxHp": 3270,
+        "ShieldArmor": 3270,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3380,
+        "MaxHp": 3380,
+        "ShieldArmor": 3380,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3490,
+        "MaxHp": 3490,
+        "ShieldArmor": 3490,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3600,
+        "MaxHp": 3600,
+        "ShieldArmor": 3600,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3710,
+        "MaxHp": 3710,
+        "ShieldArmor": 3710,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3820,
+        "MaxHp": 3820,
+        "ShieldArmor": 3820,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3930,
+        "MaxHp": 3930,
+        "ShieldArmor": 3930,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 4040,
+        "MaxHp": 4040,
+        "ShieldArmor": 4040,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 4150,
+        "MaxHp": 4150,
+        "ShieldArmor": 4150,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 4280,
+        "MaxHp": 4280,
+        "ShieldArmor": 4280,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 4410,
+        "MaxHp": 4410,
+        "ShieldArmor": 4410,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 4540,
+        "MaxHp": 4540,
+        "ShieldArmor": 4540,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 4670,
+        "MaxHp": 4670,
+        "ShieldArmor": 4670,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 4800,
+        "MaxHp": 4800,
+        "ShieldArmor": 4800,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 4930,
+        "MaxHp": 4930,
+        "ShieldArmor": 4930,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 5060,
+        "MaxHp": 5060,
+        "ShieldArmor": 5060,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 5190,
+        "MaxHp": 5190,
+        "ShieldArmor": 5190,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 5320,
+        "MaxHp": 5320,
+        "ShieldArmor": 5320,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 5450,
+        "MaxHp": 5450,
+        "ShieldArmor": 5450,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 5600,
+        "MaxHp": 5600,
+        "ShieldArmor": 5600,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 5750,
+        "MaxHp": 5750,
+        "ShieldArmor": 5750,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 5900,
+        "MaxHp": 5900,
+        "ShieldArmor": 5900,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 6050,
+        "MaxHp": 6050,
+        "ShieldArmor": 6050,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 6200,
+        "MaxHp": 6200,
+        "ShieldArmor": 6200,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 6350,
+        "MaxHp": 6350,
+        "ShieldArmor": 6350,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 6500,
+        "MaxHp": 6500,
+        "ShieldArmor": 6500,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 6650,
+        "MaxHp": 6650,
+        "ShieldArmor": 6650,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 6800,
+        "MaxHp": 6800,
+        "ShieldArmor": 6800,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 6950,
+        "MaxHp": 6950,
+        "ShieldArmor": 6950,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      }
+    ],
+    "5": [
+      {
+        "Pow": 1000,
+        "MaxHp": 1000,
+        "ShieldArmor": 1000,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1050,
+        "MaxHp": 1050,
+        "ShieldArmor": 1050,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1100,
+        "MaxHp": 1100,
+        "ShieldArmor": 1100,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1150,
+        "MaxHp": 1150,
+        "ShieldArmor": 1150,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1200,
+        "MaxHp": 1200,
+        "ShieldArmor": 1200,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1250,
+        "MaxHp": 1250,
+        "ShieldArmor": 1250,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1300,
+        "MaxHp": 1300,
+        "ShieldArmor": 1300,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1350,
+        "MaxHp": 1350,
+        "ShieldArmor": 1350,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1400,
+        "MaxHp": 1400,
+        "ShieldArmor": 1400,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1450,
+        "MaxHp": 1450,
+        "ShieldArmor": 1450,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1520,
+        "MaxHp": 1520,
+        "ShieldArmor": 1520,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1590,
+        "MaxHp": 1590,
+        "ShieldArmor": 1590,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1660,
+        "MaxHp": 1660,
+        "ShieldArmor": 1660,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1730,
+        "MaxHp": 1730,
+        "ShieldArmor": 1730,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1800,
+        "MaxHp": 1800,
+        "ShieldArmor": 1800,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1870,
+        "MaxHp": 1870,
+        "ShieldArmor": 1870,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1940,
+        "MaxHp": 1940,
+        "ShieldArmor": 1940,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2010,
+        "MaxHp": 2010,
+        "ShieldArmor": 2010,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2080,
+        "MaxHp": 2080,
+        "ShieldArmor": 2080,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2150,
+        "MaxHp": 2150,
+        "ShieldArmor": 2150,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2240,
+        "MaxHp": 2240,
+        "ShieldArmor": 2240,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2330,
+        "MaxHp": 2330,
+        "ShieldArmor": 2330,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2420,
+        "MaxHp": 2420,
+        "ShieldArmor": 2420,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2510,
+        "MaxHp": 2510,
+        "ShieldArmor": 2510,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2600,
+        "MaxHp": 2600,
+        "ShieldArmor": 2600,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2690,
+        "MaxHp": 2690,
+        "ShieldArmor": 2690,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2780,
+        "MaxHp": 2780,
+        "ShieldArmor": 2780,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2870,
+        "MaxHp": 2870,
+        "ShieldArmor": 2870,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2960,
+        "MaxHp": 2960,
+        "ShieldArmor": 2960,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3050,
+        "MaxHp": 3050,
+        "ShieldArmor": 3050,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3160,
+        "MaxHp": 3160,
+        "ShieldArmor": 3160,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3270,
+        "MaxHp": 3270,
+        "ShieldArmor": 3270,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3380,
+        "MaxHp": 3380,
+        "ShieldArmor": 3380,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3490,
+        "MaxHp": 3490,
+        "ShieldArmor": 3490,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3600,
+        "MaxHp": 3600,
+        "ShieldArmor": 3600,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3710,
+        "MaxHp": 3710,
+        "ShieldArmor": 3710,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3820,
+        "MaxHp": 3820,
+        "ShieldArmor": 3820,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3930,
+        "MaxHp": 3930,
+        "ShieldArmor": 3930,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 4040,
+        "MaxHp": 4040,
+        "ShieldArmor": 4040,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 4150,
+        "MaxHp": 4150,
+        "ShieldArmor": 4150,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 4280,
+        "MaxHp": 4280,
+        "ShieldArmor": 4280,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 4410,
+        "MaxHp": 4410,
+        "ShieldArmor": 4410,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 4540,
+        "MaxHp": 4540,
+        "ShieldArmor": 4540,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 4670,
+        "MaxHp": 4670,
+        "ShieldArmor": 4670,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 4800,
+        "MaxHp": 4800,
+        "ShieldArmor": 4800,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 4930,
+        "MaxHp": 4930,
+        "ShieldArmor": 4930,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 5060,
+        "MaxHp": 5060,
+        "ShieldArmor": 5060,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 5190,
+        "MaxHp": 5190,
+        "ShieldArmor": 5190,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 5320,
+        "MaxHp": 5320,
+        "ShieldArmor": 5320,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 5450,
+        "MaxHp": 5450,
+        "ShieldArmor": 5450,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 5600,
+        "MaxHp": 5600,
+        "ShieldArmor": 5600,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 5750,
+        "MaxHp": 5750,
+        "ShieldArmor": 5750,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 5900,
+        "MaxHp": 5900,
+        "ShieldArmor": 5900,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 6050,
+        "MaxHp": 6050,
+        "ShieldArmor": 6050,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 6200,
+        "MaxHp": 6200,
+        "ShieldArmor": 6200,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 6350,
+        "MaxHp": 6350,
+        "ShieldArmor": 6350,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 6500,
+        "MaxHp": 6500,
+        "ShieldArmor": 6500,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 6650,
+        "MaxHp": 6650,
+        "ShieldArmor": 6650,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 6800,
+        "MaxHp": 6800,
+        "ShieldArmor": 6800,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 6950,
+        "MaxHp": 6950,
+        "ShieldArmor": 6950,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      }
+    ],
+    "3": [
+      {
+        "Pow": 1000,
+        "MaxHp": 1000,
+        "ShieldArmor": 1000,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1050,
+        "MaxHp": 1050,
+        "ShieldArmor": 1050,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1100,
+        "MaxHp": 1100,
+        "ShieldArmor": 1100,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1150,
+        "MaxHp": 1150,
+        "ShieldArmor": 1150,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1200,
+        "MaxHp": 1200,
+        "ShieldArmor": 1200,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1250,
+        "MaxHp": 1250,
+        "ShieldArmor": 1250,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1300,
+        "MaxHp": 1300,
+        "ShieldArmor": 1300,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1350,
+        "MaxHp": 1350,
+        "ShieldArmor": 1350,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1400,
+        "MaxHp": 1400,
+        "ShieldArmor": 1400,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1450,
+        "MaxHp": 1450,
+        "ShieldArmor": 1450,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1520,
+        "MaxHp": 1520,
+        "ShieldArmor": 1520,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1590,
+        "MaxHp": 1590,
+        "ShieldArmor": 1590,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1660,
+        "MaxHp": 1660,
+        "ShieldArmor": 1660,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1730,
+        "MaxHp": 1730,
+        "ShieldArmor": 1730,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1800,
+        "MaxHp": 1800,
+        "ShieldArmor": 1800,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1870,
+        "MaxHp": 1870,
+        "ShieldArmor": 1870,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 1940,
+        "MaxHp": 1940,
+        "ShieldArmor": 1940,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2010,
+        "MaxHp": 2010,
+        "ShieldArmor": 2010,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2080,
+        "MaxHp": 2080,
+        "ShieldArmor": 2080,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2150,
+        "MaxHp": 2150,
+        "ShieldArmor": 2150,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2240,
+        "MaxHp": 2240,
+        "ShieldArmor": 2240,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2330,
+        "MaxHp": 2330,
+        "ShieldArmor": 2330,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2420,
+        "MaxHp": 2420,
+        "ShieldArmor": 2420,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2510,
+        "MaxHp": 2510,
+        "ShieldArmor": 2510,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2600,
+        "MaxHp": 2600,
+        "ShieldArmor": 2600,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2690,
+        "MaxHp": 2690,
+        "ShieldArmor": 2690,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2780,
+        "MaxHp": 2780,
+        "ShieldArmor": 2780,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2870,
+        "MaxHp": 2870,
+        "ShieldArmor": 2870,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 2960,
+        "MaxHp": 2960,
+        "ShieldArmor": 2960,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3050,
+        "MaxHp": 3050,
+        "ShieldArmor": 3050,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3160,
+        "MaxHp": 3160,
+        "ShieldArmor": 3160,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3270,
+        "MaxHp": 3270,
+        "ShieldArmor": 3270,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3380,
+        "MaxHp": 3380,
+        "ShieldArmor": 3380,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3490,
+        "MaxHp": 3490,
+        "ShieldArmor": 3490,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3600,
+        "MaxHp": 3600,
+        "ShieldArmor": 3600,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3710,
+        "MaxHp": 3710,
+        "ShieldArmor": 3710,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3820,
+        "MaxHp": 3820,
+        "ShieldArmor": 3820,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 3930,
+        "MaxHp": 3930,
+        "ShieldArmor": 3930,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 4040,
+        "MaxHp": 4040,
+        "ShieldArmor": 4040,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 4150,
+        "MaxHp": 4150,
+        "ShieldArmor": 4150,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 4280,
+        "MaxHp": 4280,
+        "ShieldArmor": 4280,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 4410,
+        "MaxHp": 4410,
+        "ShieldArmor": 4410,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 4540,
+        "MaxHp": 4540,
+        "ShieldArmor": 4540,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 4670,
+        "MaxHp": 4670,
+        "ShieldArmor": 4670,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 4800,
+        "MaxHp": 4800,
+        "ShieldArmor": 4800,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 4930,
+        "MaxHp": 4930,
+        "ShieldArmor": 4930,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 5060,
+        "MaxHp": 5060,
+        "ShieldArmor": 5060,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 5190,
+        "MaxHp": 5190,
+        "ShieldArmor": 5190,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 5320,
+        "MaxHp": 5320,
+        "ShieldArmor": 5320,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 5450,
+        "MaxHp": 5450,
+        "ShieldArmor": 5450,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 5600,
+        "MaxHp": 5600,
+        "ShieldArmor": 5600,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 5750,
+        "MaxHp": 5750,
+        "ShieldArmor": 5750,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 5900,
+        "MaxHp": 5900,
+        "ShieldArmor": 5900,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 6050,
+        "MaxHp": 6050,
+        "ShieldArmor": 6050,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 6200,
+        "MaxHp": 6200,
+        "ShieldArmor": 6200,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 6350,
+        "MaxHp": 6350,
+        "ShieldArmor": 6350,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 6500,
+        "MaxHp": 6500,
+        "ShieldArmor": 6500,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 6650,
+        "MaxHp": 6650,
+        "ShieldArmor": 6650,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 6800,
+        "MaxHp": 6800,
+        "ShieldArmor": 6800,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      },
+      {
+        "Pow": 6950,
+        "MaxHp": 6950,
+        "ShieldArmor": 6950,
+        "panelCr": 1000,
+        "panelCd": 1000,
+        "panelAtk": 1000,
+        "panelHp": 1000,
+        "panelDef": 1000,
+        "confectance": 1000
+      }
+    ]
+  },
+  "flat": [
+    "Pow",
+    "MaxHp",
+    "ShieldArmor"
+  ]
+}

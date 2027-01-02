@@ -1,0 +1,701 @@
+/* Account navigation, list and inspector share one layout on file:// and HTTPS. */
+:root {
+  --blue: #1b54c7;
+  --ink: #14283e;
+  --base: #f1f4f8;
+  --radius: 10px;
+}
+header {
+  background: #12273f;
+  border: 0;
+  color: white;
+}
+.brand {
+  color: white;
+  letter-spacing: -0.045em;
+}
+.brand svg {
+  color: #78bbff;
+}
+h1 {
+  color: #d2e0ef;
+  border-color: #45607e;
+  font-size: 16px;
+}
+header button {
+  background: #203c58;
+  color: #f6fbff;
+  border-color: #496179;
+  font-size: 13px;
+}
+header button:hover:enabled {
+  color: white;
+  background: #2d4e73;
+}
+header button.primary {
+  background: #d4e8ff;
+  color: #0b4284;
+  border-color: #d4e8ff;
+}
+header button.primary:hover:enabled {
+  background: white;
+  color: #0b4284;
+}
+#origin {
+  color: #a7e6d7;
+}
+#origin.sample {
+  color: #ffdba9;
+}
+#tabs {
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+#navList {
+  display: flex;
+  gap: clamp(12px, 3vw, 38px);
+  align-items: center;
+}
+#navList button {
+  padding: 0 3px;
+  min-height: 54px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--muted);
+  gap: 8px;
+  font-size: 15px;
+  position: relative;
+}
+#navList button:hover,
+#navList button[aria-current="page"] {
+  color: var(--blue);
+}
+#navList button[aria-current="page"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -1px;
+  height: 3px;
+  background: var(--blue);
+}
+#navList span {
+  font-size: 12px;
+  background: #edf2f7;
+  letter-spacing: 0;
+  min-width: 22px;
+  padding: 1px 6px;
+  border-radius: 5px;
+}
+#navList [aria-current="page"] span {
+  background: var(--wash);
+}
+#inventoryLine {
+  margin: 16px 0;
+  font-size: 12px;
+}
+#dirty {
+  font-weight: 600;
+  color: var(--warn);
+}
+#notice {
+  position: fixed;
+  z-index: 5;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: 94%;
+  width: max-content;
+  color: white;
+  pointer-events: none;
+  background: #12273f;
+  padding: 12px 20px;
+  box-shadow: 0 4px 22px #132d5124;
+  border-radius: 7px;
+}
+#demo {
+  margin: 0;
+}
+.intro .actions {
+  margin-top: 22px;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+.keySetting,
+.keySetting label,
+.locked {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.keySetting {
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+  padding: 7px 22px;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.keySetting span {
+  color: var(--muted);
+  font-size: 12px;
+}
+.keySetting label,
+.locked {
+  cursor: pointer;
+  font-weight: 600;
+}
+.keySetting button {
+  color: var(--blue);
+  margin-left: auto;
+}
+input[type="checkbox"] {
+  accent-color: var(--blue);
+  width: 17px;
+  height: 17px;
+  min-height: 0;
+  margin: 0;
+}
+.libtitle {
+  margin: 22px 0 18px;
+  flex-wrap: wrap;
+}
+#listHeading {
+  font-size: 24px;
+}
+#listHeading span {
+  font-size: 16px;
+  color: var(--blue);
+  margin-left: 5px;
+}
+#listHint {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 5px;
+}
+.libtitle .actions {
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.libgrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(363px, 34%);
+  gap: 20px;
+  align-items: start;
+}
+.listPanel {
+  min-width: 0;
+}
+.libtools {
+  display: flex;
+  padding: 15px;
+  gap: 9px;
+  border-bottom: 1px solid var(--line);
+}
+.libtools select,
+.libtools input {
+  font-size: 13px;
+}
+.libtools select {
+  max-width: 26%;
+  padding-inline: 7px;
+}
+.findbox {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+}
+.findbox .ico {
+  position: absolute;
+  left: 11px;
+  top: 11px;
+  color: var(--muted);
+}
+.findbox input {
+  width: 100%;
+  padding-left: 34px;
+}
+#clearFilters {
+  color: var(--muted);
+  width: 34px;
+}
+.entry {
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr) auto;
+  gap: 15px;
+  width: 100%;
+  align-items: center;
+  text-align: left;
+  padding: 10px 20px;
+  min-height: 63px;
+  border: 0;
+  border-bottom: 1px solid #e3eaf1;
+  border-radius: 0;
+}
+.entry:focus-visible {
+  outline-offset: -3px;
+}
+.entry[aria-pressed="true"] {
+  background: var(--wash);
+  box-shadow: inset 4px 0 var(--blue);
+}
+.entry[aria-pressed="true"] b {
+  color: var(--blue);
+}
+.entry[aria-pressed="true"] .weaponCode {
+  background: white;
+  color: var(--blue);
+}
+.entry small {
+  display: block;
+  font-size: 12px;
+  margin-top: 2px;
+}
+.entryMeta {
+  text-align: right;
+  font-size: 13px;
+}
+.entryMeta small {
+  font-family: Consolas, monospace;
+  letter-spacing: 0;
+  font-size: 11px;
+}
+.emptyList {
+  padding: 54px 20px;
+  color: var(--muted);
+  text-align: center;
+}
+.pages {
+  padding: 13px 19px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.pages .actions {
+  gap: 12px;
+}
+.pages button {
+  padding: 4px 9px;
+  min-height: 32px;
+}
+.inspector {
+  max-height: calc(100vh - 28px);
+  overflow: auto;
+  position: sticky;
+  top: 14px;
+  scroll-margin-top: 14px;
+  min-width: 0;
+}
+#record {
+  padding: 20px 22px 21px;
+}
+.recordHead {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+}
+.recordHead small:first-child {
+  color: var(--blue);
+  font-weight: 600;
+}
+.recordHead h3 {
+  font-size: 21px;
+  grid-column: 1/-1;
+  grid-row: 2;
+  margin-top: 4px;
+}
+.recordInfo {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+.recordInfo b {
+  color: var(--ink);
+  display: block;
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+.recordInfo .opts {
+  margin-top: 12px;
+  gap: 2px 10px;
+  color: var(--teal);
+}
+#fields,
+#properties {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: minmax(0, 1fr);
+}
+#fields label,
+.slotPreview {
+  font-size: 13px;
+  font-weight: 600;
+  min-width: 0;
+}
+#fields :is(input:not([type="checkbox"]), select) {
+  display: block;
+  width: 100%;
+  font-size: 14px;
+  font-weight: 500;
+  margin-top: 5px;
+  padding: 8px 10px;
+  text-overflow: ellipsis;
+}
+#fields :disabled {
+  color: #4b6178;
+  background: #f2f6fa;
+  opacity: 1;
+}
+.formPair,
+.optionRow {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.optionRow {
+  grid-template-columns: 1.65fr 1fr;
+}
+.optionRow + .optionRow {
+  margin-top: -4px;
+}
+.formPair:has(#mount:empty) {
+  grid-template-columns: 1fr;
+}
+#mount:empty {
+  display: none;
+}
+.help {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.65;
+}
+.slotPreview div {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px 4px;
+  margin-top: 10px;
+}
+.pointBreakdown {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.formActions {
+  margin-top: 19px;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+#deleteItem {
+  color: #aa3243;
+  margin-right: auto;
+  border: 0;
+  padding-inline: 5px;
+}
+#apply {
+  flex: 1;
+  order: 1;
+}
+#duplicate {
+  order: 0;
+}
+#formError {
+  font-size: 13px;
+  margin-top: 12px;
+  color: #a02e30;
+}
+.keyResults {
+  margin-top: 18px;
+}
+.keyResults ol {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 12px;
+}
+.keyResults .opts {
+  margin: 5px 0;
+}
+@media (min-width: 921px) and (max-height: 850px) {
+  #inventoryLine {
+    margin: 10px 0;
+  }
+  #navList button {
+    min-height: 46px;
+  }
+  .row {
+    min-height: 62px;
+    padding-block: 4px;
+  }
+  .empty.row {
+    min-height: 54px;
+  }
+  .keySetting {
+    padding-block: 3px;
+  }
+  .run {
+    padding-block: 9px;
+  }
+  #record {
+    padding: 15px 18px;
+  }
+  #fields,
+  #properties {
+    gap: 10px;
+  }
+  #fields :is(input:not([type="checkbox"]), select) {
+    padding-block: 5px;
+    min-height: 34px;
+    margin-top: 3px;
+  }
+  .recordHead {
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+  }
+  .formActions {
+    padding-top: 12px;
+    margin-top: 12px;
+  }
+}
+@media (max-width: 1100px) {
+  .libgrid {
+    gap: 14px;
+  }
+  #record {
+    padding: 16px;
+  }
+  .libtools {
+    gap: 6px;
+    padding: 12px;
+  }
+  .entry {
+    gap: 10px;
+    padding-inline: 13px;
+  }
+}
+@media (max-width: 920px) {
+  #navList {
+    gap: 12px;
+    justify-content: space-between;
+  }
+  #navList button {
+    font-size: 14px;
+    gap: 5px;
+  }
+  .libgrid {
+    grid-template-columns: 1fr;
+  }
+  .inspector {
+    position: static;
+    max-height: none;
+  }
+  #inventoryRows {
+    max-height: 360px;
+    overflow-y: auto;
+  }
+  .keyResults ol {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
+@media (max-width: 740px) {
+  #navList {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0;
+  }
+  #navList button {
+    font-size: 13px;
+    min-height: 41px;
+    padding: 0;
+    gap: 4px;
+  }
+  #navList span {
+    font-size: 11px;
+    padding-inline: 4px;
+    min-width: 17px;
+  }
+  #navList .ico,
+  #origin {
+    display: none;
+  }
+  #backup,
+  #change {
+    font-size: 12px;
+    min-height: 36px;
+    padding: 6px 8px;
+  }
+  .keySetting {
+    padding: 9px 12px;
+    gap: 4px 8px;
+  }
+  #keyHint {
+    order: 1;
+    width: 100%;
+  }
+  #inventoryLine {
+    font-size: 11px;
+    gap: 4px;
+    margin: 12px 0;
+  }
+  .libtitle {
+    margin: 12px 0;
+    gap: 12px;
+  }
+  #listHeading {
+    font-size: 20px;
+  }
+  #listHint {
+    font-size: 12px;
+  }
+  .libtitle .actions {
+    gap: 5px;
+    width: 100%;
+  }
+  .libtitle button {
+    padding-inline: 8px;
+    font-size: 12px;
+  }
+  #newItem,
+  #keySave {
+    margin-left: auto;
+  }
+  .entry {
+    grid-template-columns: 45px minmax(0, 1fr);
+    font-size: 13px;
+    padding: 11px 12px;
+    gap: 4px 9px;
+  }
+  .entry small {
+    font-size: 11px;
+    margin-top: 1px;
+  }
+  .entryMeta {
+    grid-column: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: left;
+    gap: 8px;
+    font-size: 12px;
+    flex-wrap: wrap;
+  }
+  .entry .weaponCode {
+    align-self: start;
+    font-size: 11px;
+  }
+  .entryMeta small {
+    font-size: 10px;
+  }
+  .libtools {
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+  .libtools select {
+    max-width: none;
+    flex: 1;
+  }
+  .findbox {
+    flex: 1 0 100%;
+  }
+  #inventoryRows {
+    max-height: 300px;
+  }
+  .pages {
+    padding: 9px 12px;
+  }
+  #notice {
+    font-size: 13px;
+    top: 9px;
+    padding: 10px 14px;
+  }
+}
+@media (max-width: 360px) {
+  header .ico,
+  #undo .ico {
+    display: none;
+  }
+  .libtitle button {
+    padding-inline: 6px;
+  }
+  .slotPreview div {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+#statusFilter {
+  order: 2;
+}
+#clearFilters {
+  order: 3;
+}
+.help p + p {
+  margin-top: 8px;
+}
+
+@media (max-width: 1100px) {
+  .libtools {
+    flex-wrap: wrap;
+  }
+  .findbox {
+    flex-basis: 100%;
+  }
+  .libtools select {
+    flex: 1;
+    max-width: none;
+  }
+}
+@media (max-width: 740px) {
+  .libtools select {
+    padding-inline: 3px;
+    font-size: 12px;
+  }
+  .libtitle .actions:has(#keyOpen:not([hidden])) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7px;
+  }
+  #keySave {
+    margin: 0;
+  }
+  #clearFilters {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    min-height: 32px;
+  }
+  .libtools {
+    position: relative;
+  }
+  .findbox input {
+    padding-right: 38px;
+  }
+  .entry .weaponCode {
+    white-space: nowrap;
+  }
+}
+
+.effectBox {
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  padding-top: 5px;
+}
+.effectRow {
+  padding-block: 12px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 8px;
+  display: grid;
+  gap: 8px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.effectRow button.plain {
+  color: #9e3039;
+  justify-self: end;
+}
+.effectBox .between {
+  margin-top: 12px;
+}

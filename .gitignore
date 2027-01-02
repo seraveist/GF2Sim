@@ -17,3 +17,13 @@ Thumbs.db
 /history/보유현황_v7.1.md
 /소녀전선2_*
 /gfl2logger_*
+
+# Local GF2Sim inventories, personal builds and simulator exports
+GF2Sim-개인용.html
+inventory_import.json
+active_formations.json
+GF2Sim_보유목록_*.json
+GF2Sim_공용키.json
+*_장착표.txt
+*_추천.json
+*_편성.json
